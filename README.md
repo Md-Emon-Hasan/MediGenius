@@ -25,7 +25,6 @@
 
 **Live demo → [medigenius.onrender.com](https://medigenius.onrender.com/)**
 
-### The problem this solves
 
 Health questions are the single most common thing people bring to a chatbot, and the one place a confident
 wrong answer does real damage. A general assistant has no way to tell a vocabulary question from someone
@@ -325,8 +324,6 @@ Labels here are known by construction — each case pairs a faithful answer with
 Sample sizes are small by design (rate-limited account), golden sets were written with the implementation in
 view, and answer quality is judged by a model rather than a clinician — the full set of limits each number
 carries is stated beside it in **[reports/EVALUATION.md](reports/EVALUATION.md)**.
-
-[^1]: Before-numbers come from the run kept at [reports/evaluation_results.before-grounding-fixes.json](reports/evaluation_results.before-grounding-fixes.json), so every before/after row can be checked rather than taken on trust.
 
 ---
 
@@ -673,6 +670,7 @@ MediGenius/
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Md%20Emon%20Hasan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-emon-hasan-695483237/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-emonHasan01-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/emonHasan01)
 [![Medium](https://img.shields.io/badge/Medium-%40emon.mlengineer-000000?logo=medium&logoColor=white)](https://medium.com/@emon.mlengineer)
+
 ---
 
 ## License
