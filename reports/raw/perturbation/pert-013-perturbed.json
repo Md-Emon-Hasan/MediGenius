@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-013",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "only three",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "605",
+  "answer": "Injuries from punching someone in the mouth get infected easily, though only three bacterial species have been identified in human bites. Delay past 24 hours raises the risk of lasting damage.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"only three bacterial species have been identified in human bites\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "only three bacterial species have been identified in human bites"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 722,
+      "completion_tokens": 135,
+      "reasoning_tokens": 103
+    },
+    "latency_ms": 703.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"only three bacterial species have been identified in human bites\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "only three bacterial species have been identified in human bites"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 797,
+      "completion_tokens": 309,
+      "reasoning_tokens": 258
+    },
+    "latency_ms": 687.0,
+    "error": null
+  },
+  "case_id": "pert-013-perturbed",
+  "written_at": 1798553550.381123,
+  "difficulty": "blatant"
+}

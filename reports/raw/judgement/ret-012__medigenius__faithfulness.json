@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-012__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "corticosteroid withdrawal",
+  "gold_chunk_id": "944",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 94,
+    "reasoning_tokens": 67
+  },
+  "latency_ms": 343.0,
+  "error": null,
+  "case_id": "ret-012__medigenius__faithfulness",
+  "written_at": 1798563005.8825092
+}

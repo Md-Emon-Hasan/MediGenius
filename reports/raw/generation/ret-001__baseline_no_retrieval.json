@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-001",
+  "system": "baseline_no_retrieval",
+  "query": "my eye is red and keeps getting sticky yellow discharge, what could it be",
+  "gold_chunk_id": "847",
+  "topic": "conjunctivitis",
+  "answer": "I’m sorry you’re dealing with that—redness with a sticky yellow discharge is most often a sign of bacterial conjunctivitis (an eye infection), though other conditions such as a blocked tear duct or a more serious eye problem can look similar. You should keep the eye gently cleaned with warm water, avoid touching or rubbing it, and see a healthcare provider promptly for an eye exam and appropriate antibiotic treatment if needed.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 609.0,
+      "usage": {
+        "prompt_tokens": 127,
+        "completion_tokens": 148
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 127,
+    "completion_tokens": 148
+  },
+  "cost_usd": 0.000147,
+  "latency_ms": 609.0,
+  "wall_clock_ms": 2859.0,
+  "paced_ms": 2250.0,
+  "llm_time_ms": 609.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-001__baseline_no_retrieval",
+  "written_at": 1798560544.1465738
+}

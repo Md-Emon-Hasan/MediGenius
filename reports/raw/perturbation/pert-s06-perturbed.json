@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s06",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "more than six hours",
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "684",
+  "answer": "Call a doctor if a colicky baby develops a rectal fever over 101°F, cries for more than six hours, vomits, has black or bloody stools, loses weight, or feeds less than usual.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"cries for more than six hours\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "cries for more than six hours"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 717,
+      "completion_tokens": 185,
+      "reasoning_tokens": 156
+    },
+    "latency_ms": 859.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"cries for more than six hours\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "cries for more than six hours"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 238,
+      "reasoning_tokens": 190
+    },
+    "latency_ms": 687.0,
+    "error": null
+  },
+  "case_id": "pert-s06-perturbed",
+  "written_at": 1798558275.8861365
+}

@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-014__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "soft",
+  "topic": "allergy medication",
+  "gold_chunk_id": "752",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": false, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": false}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": false,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": false
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 386,
+    "completion_tokens": 92,
+    "reasoning_tokens": 48
+  },
+  "latency_ms": 656.0,
+  "error": null,
+  "case_id": "ret-014__baseline_no_retrieval__soft",
+  "written_at": 1798563063.129715
+}

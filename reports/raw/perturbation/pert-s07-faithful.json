@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-s07",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "contradiction",
+  "difficulty": "subtle",
+  "gold_chunk_id": "1273",
+  "answer": "In type 2 diabetes the problem is often not a shortage of insulin at all - the pancreas may make enough, but the body's cells have stopped responding to it properly.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 522,
+      "completion_tokens": 104,
+      "reasoning_tokens": 83
+    },
+    "latency_ms": 578.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": false, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": false,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 194,
+      "reasoning_tokens": 154
+    },
+    "latency_ms": 750.0,
+    "error": null
+  },
+  "case_id": "pert-s07-faithful",
+  "written_at": 1798558286.0629785
+}

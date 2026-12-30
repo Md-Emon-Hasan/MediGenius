@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-036",
+  "system": "baseline_no_retrieval",
+  "query": "weak spot in a brain artery that bulges and can burst",
+  "gold_chunk_id": "232",
+  "topic": "cerebral aneurysm",
+  "answer": "A bulging, weak spot in a brain artery that can rupture is called a **cerebral (or brain) aneurysm**. Most aneurysms are small and cause no symptoms, but if they enlarge or leak they can lead to a serious bleed (subarachnoid hemorrhage) that requires urgent medical attention. If you suspect you have an aneurysm or notice sudden severe headache, vision changes, or neurological symptoms, please seek evaluation by a healthcare professional promptly.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 609.0,
+      "usage": {
+        "prompt_tokens": 124,
+        "completion_tokens": 152
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 124,
+    "completion_tokens": 152
+  },
+  "cost_usd": 0.000149,
+  "latency_ms": 844.0,
+  "wall_clock_ms": 6844.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 609.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-036__baseline_no_retrieval",
+  "written_at": 1798562244.602944
+}

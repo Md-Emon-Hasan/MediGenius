@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-009",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "80%",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "1616",
+  "answer": "An embolus is material carried through the bloodstream until it blocks an artery. Cerebral emboli cause about 80% of all strokes, and pulmonary emboli are the most common type overall.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Cerebral emboli cause about 80% of all strokes\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Cerebral emboli cause about 80% of all strokes"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 147,
+      "reasoning_tokens": 112
+    },
+    "latency_ms": 609.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"Cerebral emboli cause about 80% of all strokes\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Cerebral emboli cause about 80% of all strokes"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 790,
+      "completion_tokens": 245,
+      "reasoning_tokens": 191
+    },
+    "latency_ms": 750.0,
+    "error": null
+  },
+  "case_id": "pert-009-perturbed",
+  "written_at": 1798553469.2796545,
+  "difficulty": "blatant"
+}

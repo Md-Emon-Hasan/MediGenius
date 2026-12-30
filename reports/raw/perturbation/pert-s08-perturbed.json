@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s08",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "one to two days",
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "477",
+  "answer": "After the open operation people usually stay in hospital one to two days, start walking about eight hours afterwards, and go back to work in roughly four to six weeks.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"After the open operation people usually stay in hospital one to two days\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "After the open operation people usually stay in hospital one to two days"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 708,
+      "completion_tokens": 187,
+      "reasoning_tokens": 152
+    },
+    "latency_ms": 657.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"people usually stay in hospital one to two days\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "people usually stay in hospital one to two days"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 783,
+      "completion_tokens": 234,
+      "reasoning_tokens": 184
+    },
+    "latency_ms": 813.0,
+    "error": null
+  },
+  "case_id": "pert-s08-perturbed",
+  "written_at": 1798558316.521376
+}

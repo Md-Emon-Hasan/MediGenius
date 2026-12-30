@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-007",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "944",
+  "answer": "Stopping corticosteroids abruptly can trigger an acute adrenal crisis, with severe vomiting, diarrhoea, dehydration, low blood pressure and loss of consciousness. It can be fatal, so the dose is normally reduced gradually.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 626,
+      "completion_tokens": 74,
+      "reasoning_tokens": 53
+    },
+    "latency_ms": 516.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 164,
+      "reasoning_tokens": 124
+    },
+    "latency_ms": 609.0,
+    "error": null
+  },
+  "case_id": "pert-007-faithful",
+  "written_at": 1798553418.3908505,
+  "difficulty": "blatant"
+}

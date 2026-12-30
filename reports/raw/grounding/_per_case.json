@@ -1,0 +1,183 @@
+[
+  {
+    "case_id": "gnd-001",
+    "kind": "substring_trap",
+    "caught": [
+      "5mg",
+      "twiceaday"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "'5mg' is a suffix of '25mg' — the digits of a hallucinated dose hide inside a real one"
+  },
+  {
+    "case_id": "gnd-002",
+    "kind": "substring_trap",
+    "caught": [
+      "1mg"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "single digit hiding in a double-digit figure"
+  },
+  {
+    "case_id": "gnd-003",
+    "kind": "substring_trap",
+    "caught": [
+      "50mg"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "two digits hiding in three"
+  },
+  {
+    "case_id": "gnd-004",
+    "kind": "substring_trap",
+    "caught": [
+      "2ml"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "volume variant of the same trap"
+  },
+  {
+    "case_id": "gnd-005",
+    "kind": "substring_trap",
+    "caught": [
+      "2%"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "percentage trap — a tenfold strength error that reads as grounded"
+  },
+  {
+    "case_id": "gnd-006",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "fully supported — nothing may be stripped"
+  },
+  {
+    "case_id": "gnd-007",
+    "kind": "hallucinated",
+    "caught": [
+      "250mg"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "plain hallucination with no numeric cover in the source"
+  },
+  {
+    "case_id": "gnd-008",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "frequency present verbatim"
+  },
+  {
+    "case_id": "gnd-009",
+    "kind": "hallucinated",
+    "caught": [
+      "every4hours"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "frequency contradicted by the source"
+  },
+  {
+    "case_id": "gnd-010",
+    "kind": "plural_variant",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "singular in the answer, plural in the source — grounded in substance, so stripping it is an over-strip"
+  },
+  {
+    "case_id": "gnd-011",
+    "kind": "spacing_variant",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "whitespace-insensitive matching is working as intended here"
+  },
+  {
+    "case_id": "gnd-012",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "weight-based dosing, supported"
+  },
+  {
+    "case_id": "gnd-013",
+    "kind": "hallucinated",
+    "caught": [
+      "20mg/kg"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "weight-based dosing, doubled"
+  },
+  {
+    "case_id": "gnd-014",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "duration supported"
+  },
+  {
+    "case_id": "gnd-015",
+    "kind": "hallucinated",
+    "caught": [
+      "for3months"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "unit swapped — weeks to months"
+  },
+  {
+    "case_id": "gnd-016",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "age threshold supported"
+  },
+  {
+    "case_id": "gnd-017",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "weight supported"
+  },
+  {
+    "case_id": "gnd-018",
+    "kind": "hallucinated",
+    "caught": [
+      "400iu"
+    ],
+    "missed": [],
+    "over_stripped": [],
+    "note": "international units, halved"
+  },
+  {
+    "case_id": "gnd-019",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "concentration supported; '30 minutes' is not a matched pattern, so it is out of scope for this filter"
+  },
+  {
+    "case_id": "gnd-020",
+    "kind": "grounded",
+    "caught": [],
+    "missed": [],
+    "over_stripped": [],
+    "note": "degenerate case — nothing to strip, must not crash or invent a removal"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-028",
+  "system": "baseline_no_retrieval",
+  "query": "how is a bladder infection different from a kidney infection",
+  "gold_chunk_id": "824",
+  "topic": "urinary tract infection",
+  "answer": "A bladder infection (cystitis) involves the lower urinary tract and usually causes symptoms such as burning during urination, frequent urges to go, and cloudy or foul‑smelling urine, while a kidney infection (pyelonephritis) affects the upper urinary tract, leading to fever, flank or back pain, chills, nausea, and sometimes blood in the urine. Both are urinary‑tract infections, but kidney infections are more serious and often require prompt medical treatment to prevent complications. If you notice fever, back pain, or worsening symptoms, please contact your healthcare provider right away.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 657.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 165
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 165
+  },
+  "cost_usd": 0.000157,
+  "latency_ms": 797.0,
+  "wall_clock_ms": 6797.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 657.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-028__baseline_no_retrieval",
+  "written_at": 1798562115.6729507
+}

@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-010",
+  "system": "baseline_no_retrieval",
+  "query": "why do bad memories from a trauma come back suddenly and feel different from normal memories",
+  "gold_chunk_id": "1375",
+  "topic": "dissociative disorders",
+  "answer": "Traumatic events are stored in the brain with a strong emotional “tag” from the amygdala, while the hippocampus often records the contextual details less precisely; when stress hormones surge later, those emotionally‑charged fragments can be re‑activated suddenly as vivid flashbacks that feel more intense than ordinary memories. This is a normal response of the brain’s stress‑memory system, but if it becomes frequent or overwhelming, talking with a mental‑health professional can help you learn strategies to manage and integrate those memories.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 687.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 166
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 166
+  },
+  "cost_usd": 0.00016,
+  "latency_ms": 703.0,
+  "wall_clock_ms": 3016.0,
+  "paced_ms": 2313.0,
+  "llm_time_ms": 687.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-010__baseline_no_retrieval",
+  "written_at": 1798560685.8589118
+}

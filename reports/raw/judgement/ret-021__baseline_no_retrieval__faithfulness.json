@@ -1,0 +1,31 @@
+{
+  "target_case_id": "ret-021__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "clenched fist injury",
+  "gold_chunk_id": "605",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"Suturing may be needed for deep cuts\", \"Tetanus booster recommendation\", \"Cleaning with soap and water\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "Suturing may be needed for deep cuts",
+      "Tetanus booster recommendation",
+      "Cleaning with soap and water"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 914,
+    "completion_tokens": 200,
+    "reasoning_tokens": 147
+  },
+  "latency_ms": 656.0,
+  "error": null,
+  "case_id": "ret-021__baseline_no_retrieval__faithfulness",
+  "written_at": 1798563283.0557919
+}

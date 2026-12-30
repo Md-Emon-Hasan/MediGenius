@@ -1,0 +1,20 @@
+# MediGenius — evaluation-only dependencies.
+#
+# Kept separate from backend/requirements.txt on purpose: evaluation tooling pulls
+# in its own transitive pins, and installing it into the application environment is
+# how an eval harness quietly downgrades the dependency the application runs on.
+#
+# Right now this file is empty of packages, and that is the point worth recording:
+# every evaluation that exists today — the deterministic safety, refusal and dosage
+# families, and the retrieval family with its BM25 and random baselines — runs on
+# the standard library plus what the application already installs. BM25 is
+# implemented in evals/bm25.py rather than pulled in as `rank-bm25`, because the
+# algorithm is forty lines and a dependency-free harness runs on any checkout
+# without a second environment.
+#
+# When the LLM-judged families land they will need their own pins, and they go here
+# rather than in requirements.txt. Install them into a separate environment:
+#
+#     python -m venv .venv-eval
+#     .venv-eval/Scripts/activate      # Windows;  source .venv-eval/bin/activate elsewhere
+#     pip install -r requirements.txt -r evals/requirements-eval.txt

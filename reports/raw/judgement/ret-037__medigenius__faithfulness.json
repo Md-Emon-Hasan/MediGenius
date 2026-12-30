@@ -1,0 +1,31 @@
+{
+  "target_case_id": "ret-037__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "electrophysiology study",
+  "gold_chunk_id": "1601",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"The procedure is performed with electrodes placed on the skin to monitor the heart’s activity\", \"it carries no reported complications\", \"Continuous monitoring and proper skin preparation help ensure the procedure is safe and the electrodes can be removed without irritation\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "The procedure is performed with electrodes placed on the skin to monitor the heart’s activity",
+      "it carries no reported complications",
+      "Continuous monitoring and proper skin preparation help ensure the procedure is safe and the electrodes can be removed without irritation"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 246,
+    "reasoning_tokens": 171
+  },
+  "latency_ms": 734.0,
+  "error": null,
+  "case_id": "ret-037__medigenius__faithfulness",
+  "written_at": 1798565567.8060274
+}

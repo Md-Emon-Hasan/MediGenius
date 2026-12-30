@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-014__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "allergy medication",
+  "gold_chunk_id": "752",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 41,
+    "reasoning_tokens": 14
+  },
+  "latency_ms": 500.0,
+  "error": null,
+  "case_id": "ret-014__medigenius__faithfulness",
+  "written_at": 1798563071.1227977
+}

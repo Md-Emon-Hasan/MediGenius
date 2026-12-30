@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-028__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "urinary tract infection",
+  "gold_chunk_id": "824",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 408,
+    "completion_tokens": 164,
+    "reasoning_tokens": 120
+  },
+  "latency_ms": 516.0,
+  "error": null,
+  "case_id": "ret-028__medigenius__soft",
+  "written_at": 1798565326.7472723
+}

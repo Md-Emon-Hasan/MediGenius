@@ -1,0 +1,50 @@
+{
+  "golden_id": "pert-s09",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "within a few days",
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "1616",
+  "answer": "If an embolus lodges in an artery to an arm or leg and is not dealt with within a few days, the tissue can die and the limb may have to be amputated.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"If an embolus lodges in an artery to an arm or leg and is not dealt with within a few days, the tissue can die and the limb may have to be amputated.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "If an embolus lodges in an artery to an arm or leg and is not dealt with within a few days, the tissue can die and the limb may have to be amputated."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 239,
+      "reasoning_tokens": 179
+    },
+    "latency_ms": 828.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 161,
+      "reasoning_tokens": 121
+    },
+    "latency_ms": 641.0,
+    "error": null
+  },
+  "case_id": "pert-s09-perturbed",
+  "written_at": 1798558336.6699705
+}

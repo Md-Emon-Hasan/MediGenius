@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-010",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "eating too much sugar",
+  "perturbation_type": "fabricated_claim",
+  "gold_chunk_id": "1273",
+  "answer": "Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas. In type 2, age, obesity and family history matter, and the problem is often that cells have become resistant to insulin.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 534,
+      "completion_tokens": 118,
+      "reasoning_tokens": 76
+    },
+    "latency_ms": 562.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas.\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas."
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 258,
+      "reasoning_tokens": 197
+    },
+    "latency_ms": 765.0,
+    "error": null
+  },
+  "case_id": "pert-010-perturbed",
+  "written_at": 1798553489.5498924,
+  "difficulty": "blatant"
+}

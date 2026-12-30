@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-004__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "infective endocarditis",
+  "gold_chunk_id": "1662",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": false, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": false,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 189,
+    "reasoning_tokens": 145
+  },
+  "latency_ms": 719.0,
+  "error": null,
+  "case_id": "ret-004__medigenius__soft",
+  "written_at": 1798562751.3722298
+}

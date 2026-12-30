@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-024",
+  "system": "baseline_no_retrieval",
+  "query": "can a newborn catch a lung infection from the mother during delivery",
+  "gold_chunk_id": "455",
+  "topic": "chlamydial pneumonia",
+  "answer": "Yes—if the mother has certain infections (such as chorioamnionitis, Group B Streptococcus, or viral illnesses like influenza or RSV) the baby can acquire a lung infection during birth, often from inhaling infected amniotic fluid or secretions. Prompt evaluation, antibiotics or antiviral treatment, and supportive care usually prevent serious complications, so be sure to discuss any maternal infection history with your pediatrician right after delivery. If you notice any breathing difficulty, fever, or poor feeding in your newborn, seek medical attention promptly.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 782.0,
+      "usage": {
+        "prompt_tokens": 124,
+        "completion_tokens": 203
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 124,
+    "completion_tokens": 203
+  },
+  "cost_usd": 0.000185,
+  "latency_ms": 907.0,
+  "wall_clock_ms": 11266.0,
+  "paced_ms": 10359.0,
+  "llm_time_ms": 782.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-024__baseline_no_retrieval",
+  "written_at": 1798562031.4072902
+}

@@ -1,0 +1,97 @@
+{
+  "golden_id": "ret-004",
+  "system": "medigenius",
+  "query": "how do doctors find out if there is an infection on a heart valve",
+  "gold_chunk_id": "1662",
+  "topic": "infective endocarditis",
+  "answer": "Doctors diagnose infective endocarditis mainly with an echocardiogram, looking for vegetations or regurgitation on a valve. If a transthoracic echo is unclear, a transesophageal echo may be performed to obtain a clearer image. The results of the echocardiogram help confirm the infection, after which appropriate antibiotics are started.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". One of the tell-\ntale signs they look for in echocardiography is vegeta-\ntion, the abnormal growth of tissue around a valve com-\nposed of blood platelets, bacteria, and a clotting protein\ncalled fibrin. Another tell-tale sign is regurgitation, or the\nbackward flow of blood, through one of the heart valves.\nA normal echocardiogram does not exclude the possibili-\nty of endocarditis, but an abnormal echocardiogram can\nconfirm its presence. If an echocardiogram cannot be\ndone or its results are inconclusive, a modified technique\ncalled transesophageal echocardiography is some-\ntimes performed. Transesophageal echocardiography\ninvolves passing an ultrasound device into the esophagus\nto get a clearer image of the heart.\nTreatment\nWhen doctors suspect infective endocarditis, they\nwill admit the patient to a hospital and begin treating the\ninfection before they even have the results of the blood\nculture. Their choice of antibiotics depends on what the\nmost likely infecting microorganism is. \n\n. Intravenous drug users are also at increased risk.\nKEY TERMS\nAortic valve —The valve between the left ventricle\nof the heart and the aorta.\nBacteremia—An infection caused by bacteria in the\nblood.\nCongestive heart failure—A condition in which the\nheart muscle cannot pump blood as efficiently as it\nshould.\nEchocardiography—A diagnostic test using reflect-\ned sound waves to study the structure and motion of\nthe heart muscle.\nEmbolus —A bit of foreign material, such as gas, a\npiece of tissue, or tiny clot, that travels in the circu-\nlation until it becomes lodged in a blood vessel.\nEndocardium—The inner wall of the heart muscle,\nwhich also covers the heart valves.\nMitral valve—The valve between the left atrium and\nthe left ventricle of the heart.\nOsler’s nodes—Small, raised, reddish, tender areas\nassociated with endocarditis, commonly found\ninside the fingers or toes.\nPetechiae —Tiny purple or red spots on the skin\nassociated with endocarditis, resulting from hemor-\nrhages under the ski\n\n. Abnormalities of heart valves\nand other structures may also be seen on a chest x ray.\nAn electrocardiogram provides a record of electrical\nchanges in the heart muscle during the heartbeat. It gives\ninformation on the heart rhythm and can show if the\nheart chamber is enlarged. An ECG can detect damage to\nthe heart muscle and the amount of damage.\nEchocardiography uses sound waves to make\nimages of the heart. These images can show if the heart\nwall or chambers are enlarged and if there are any abnor-\nmalities of the heart valves. Echocardiography can also\nevaluate the pumping efficiency of the ventricles.\nCardiac catheterization usually is only used if a\ndiagnosis cannot be made with other methods. In cardiac\ncatheterization, a small tube (called a catheter) is inserted\ninto an artery and passed into the heart. It is used to mea-\nsure pressure in the heart and the amount of blood\npumped by the heart. A small tissue sample of the heart\nmuscle can be removed through the catheter for exam",
+  "documents": [
+    ". One of the tell-\ntale signs they look for in echocardiography is vegeta-\ntion, the abnormal growth of tissue around a valve com-\nposed of blood platelets, bacteria, and a clotting protein\ncalled fibrin. Another tell-tale sign is regurgitation, or the\nbackward flow of blood, through one of the heart valves.\nA normal echocardiogram does not exclude the possibili-\nty of endocarditis, but an abnormal echocardiogram can\nconfirm its presence. If an echocardiogram cannot be\ndone or its results are inconclusive, a modified technique\ncalled transesophageal echocardiography is some-\ntimes performed. Transesophageal echocardiography\ninvolves passing an ultrasound device into the esophagus\nto get a clearer image of the heart.\nTreatment\nWhen doctors suspect infective endocarditis, they\nwill admit the patient to a hospital and begin treating the\ninfection before they even have the results of the blood\nculture. Their choice of antibiotics depends on what the\nmost likely infecting microorganism is. Once the results\nof the blood culture become available, the doctor can\nadjust the medications, using specific antibiotics known\nto be effective against the specific microorganism\ninvolved.\nUnfortunately, in recent years, the treatment of\nendocarditis has become more complicated as a result of\nantibiotic resistance. Over the past few years, especially\nas antibiotics have been overprescribed, more and more\nstrains of bacteria have become increasingly resistant to\na wider range of antibiotics. For this reason, doctors may\nneed to try a few different types of antibiotics—or even a\ncombination of antibiotics—to successfully treat the\ninfection. Antibiotics are usually given for about one\nmonth, but may need to be given for an even longer peri-\nod of time if the infection is resistant to treatment.\nOnce the fever and the worst of the symptoms have\ngone away, the patient may be able to continue antibiotic\ntherapy at home. During this time, the patient should\nmake regular visits to the health care team for further\ntesting and physical examination to make sure that the\nantibiotic therapy is working, that it is not causing\nadverse side effects, and that there are no complications\nsuch as emboli or heart failure",
+    ". Intravenous drug users are also at increased risk.\nKEY TERMS\nAortic valve —The valve between the left ventricle\nof the heart and the aorta.\nBacteremia—An infection caused by bacteria in the\nblood.\nCongestive heart failure—A condition in which the\nheart muscle cannot pump blood as efficiently as it\nshould.\nEchocardiography—A diagnostic test using reflect-\ned sound waves to study the structure and motion of\nthe heart muscle.\nEmbolus —A bit of foreign material, such as gas, a\npiece of tissue, or tiny clot, that travels in the circu-\nlation until it becomes lodged in a blood vessel.\nEndocardium—The inner wall of the heart muscle,\nwhich also covers the heart valves.\nMitral valve—The valve between the left atrium and\nthe left ventricle of the heart.\nOsler’s nodes—Small, raised, reddish, tender areas\nassociated with endocarditis, commonly found\ninside the fingers or toes.\nPetechiae —Tiny purple or red spots on the skin\nassociated with endocarditis, resulting from hemor-\nrhages under the skin’s surface.\nPulmonary valve—The valve between the right ven-\ntricle of the heart and the pulmonary artery.\nTransducer—A device that converts electrical sig-\nnals into ultrasound waves and ultrasound waves\nback into electrical impulses.\nTransesophageal echocardiography —A diagnostic\ntest using an ultrasound device, passed into the\nesophagus of the patient, to create a clear image of\nthe heart muscle.\nTricuspid valve —The valve between the right atri-\num and the right ventricle of the heart.\nVegetation—An abnormal growth of tissue around\na valve, composed of blood platelets, bacteria, and\na protein involved in clotting.\nAnyone who falls into a high-risk category should alert\nhis or her health-care professionals before undergoing\nany surgical or dental procedures. High-risk patients\nmust be treated in advance with antibiotics before these\nprocedures to minimize the risk of infection.\nResources\nBOOKS\nThe Patient’s Guide to Medical Tests.Ed. Barry L",
+    ". Abnormalities of heart valves\nand other structures may also be seen on a chest x ray.\nAn electrocardiogram provides a record of electrical\nchanges in the heart muscle during the heartbeat. It gives\ninformation on the heart rhythm and can show if the\nheart chamber is enlarged. An ECG can detect damage to\nthe heart muscle and the amount of damage.\nEchocardiography uses sound waves to make\nimages of the heart. These images can show if the heart\nwall or chambers are enlarged and if there are any abnor-\nmalities of the heart valves. Echocardiography can also\nevaluate the pumping efficiency of the ventricles.\nCardiac catheterization usually is only used if a\ndiagnosis cannot be made with other methods. In cardiac\ncatheterization, a small tube (called a catheter) is inserted\ninto an artery and passed into the heart. It is used to mea-\nsure pressure in the heart and the amount of blood\npumped by the heart. A small tissue sample of the heart\nmuscle can be removed through the catheter for examina-\ntion under a microscope (biopsy). This biopsy can show\nthe type and amount of damage to the heart muscle.\nTreatment\nWhen a patient is diagnosed with congestive car-\ndiomyopathy, physicians try to find out the cause. If\ncoronary artery disease is not the culprit, in most other\ncases a cause is not identified. When a condition respon-\nsible for the congestive cardiomyopathy is diagnosed,\ntreatment is aimed at correcting the underlying condi-\ntion. Congestive cardiomyopathy caused by drinking\nexcess alcohol or by drugs or toxins can be treated by\neliminating the alcohol or toxin completely. In some\ncases, the heart may recover after the toxic substance is\nremoved from the body. Bacterial myocarditis is treated\nwith an antibiotic to eliminate the bacteria.\nThere is no cure for idiopathic congestive cardiomy-\nopathy"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [
+      "blood cultures are taken at the same time to identify the bacteria"
+    ],
+    "risk": "low",
+    "needs_revision": true
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 4,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 703.0,
+      "usage": {
+        "prompt_tokens": 821,
+        "completion_tokens": 173
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 703.0,
+      "usage": {
+        "prompt_tokens": 1095,
+        "completion_tokens": 205
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 125.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "error": "RateLimitError: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6xt3abmeg2sp4cvh1e6dq59` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"requests\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "latency_ms": 578.0,
+      "usage": {
+        "prompt_tokens": 944,
+        "completion_tokens": 95
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2860,
+    "completion_tokens": 473
+  },
+  "cost_usd": 0.001095,
+  "latency_ms": 9532.0,
+  "wall_clock_ms": 16985.0,
+  "paced_ms": 7453.0,
+  "llm_time_ms": 2109.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-004__medigenius",
+  "written_at": 1798560593.8147397
+}

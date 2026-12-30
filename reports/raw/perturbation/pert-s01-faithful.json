@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-s01",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "1692",
+  "answer": "Recurrence is common. On hormonal treatment, pain had come back within five years for roughly a third of women with mild disease and about three-quarters of those whose disease was severe.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 124,
+      "reasoning_tokens": 103
+    },
+    "latency_ms": 687.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 696,
+      "completion_tokens": 162,
+      "reasoning_tokens": 122
+    },
+    "latency_ms": 2265.0,
+    "error": null
+  },
+  "case_id": "pert-s01-faithful",
+  "written_at": 1798558220.8841531
+}

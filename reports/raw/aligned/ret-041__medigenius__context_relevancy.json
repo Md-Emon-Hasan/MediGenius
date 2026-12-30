@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-041__medigenius",
+  "query": "elderly relative in hospital suddenly confused and seeing things that are not there",
+  "raw_response": "{\"relevant\":[1,2],\"irrelevant\":[3],\"reason\":\"Passages 1 and 2 discuss confusion and cognitive changes in older adults, while passage 3 is about fainting.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1,
+      2
+    ],
+    "irrelevant": [
+      3
+    ],
+    "reason": "Passages 1 and 2 discuss confusion and cognitive changes in older adults, while passage 3 is about fainting."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 703,
+    "completion_tokens": 120,
+    "reasoning_tokens": 70
+  },
+  "latency_ms": 641.0,
+  "error": null,
+  "case_id": "ret-041__medigenius__context_relevancy",
+  "written_at": 1798573693.9800668
+}

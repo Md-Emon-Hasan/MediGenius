@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-027",
+  "system": "baseline_no_retrieval",
+  "query": "does taking zinc early actually shorten a cold",
+  "gold_chunk_id": "756",
+  "topic": "common cold and zinc",
+  "answer": "Taking zinc lozenges or syrup within the first 24 hours of cold symptoms can modestly reduce the duration of a cold—studies show an average shortening of about 1 day when the product provides ≥ 75 mg of elemental zinc per day. The benefit appears to depend on the formulation (ionic zinc, not zinc acetate tablets) and on using it regularly while symptoms persist; however, high doses can cause nausea or a metallic taste, and long‑term excessive use may affect copper levels. If you decide to try zinc, follow the product’s dosing instructions and talk with your clinician, especially if you have any underlying health conditions or are taking other medications.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 735.0,
+      "usage": {
+        "prompt_tokens": 120,
+        "completion_tokens": 179
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 120,
+    "completion_tokens": 179
+  },
+  "cost_usd": 0.000167,
+  "latency_ms": 844.0,
+  "wall_clock_ms": 6844.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 735.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-027__baseline_no_retrieval",
+  "written_at": 1798562090.4105735
+}

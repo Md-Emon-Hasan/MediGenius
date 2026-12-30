@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-012",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "752",
+  "answer": "Decongestants narrow the blood vessels in the nose to reduce swelling and congestion. They can leave people jittery or unable to sleep, and should be avoided by anyone with heart disease, high blood pressure or glaucoma.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 153,
+      "reasoning_tokens": 132
+    },
+    "latency_ms": 610.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": false, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": false,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 778,
+      "completion_tokens": 277,
+      "reasoning_tokens": 237
+    },
+    "latency_ms": 781.0,
+    "error": null
+  },
+  "case_id": "pert-012-faithful",
+  "written_at": 1798553519.9565277,
+  "difficulty": "blatant"
+}

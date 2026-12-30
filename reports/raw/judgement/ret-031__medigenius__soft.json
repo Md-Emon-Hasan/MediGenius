@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-031__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "endometriosis prognosis",
+  "gold_chunk_id": "1692",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": true, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": true,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 208,
+    "reasoning_tokens": 164
+  },
+  "latency_ms": 532.0,
+  "error": null,
+  "case_id": "ret-031__medigenius__soft",
+  "written_at": 1798565398.785588
+}

@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-042__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "fetal alcohol syndrome",
+  "gold_chunk_id": "2032",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 79,
+    "reasoning_tokens": 52
+  },
+  "latency_ms": 516.0,
+  "error": null,
+  "case_id": "ret-042__baseline_no_retrieval__faithfulness",
+  "written_at": 1798565706.3175542
+}

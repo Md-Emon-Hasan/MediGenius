@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-004",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "fewer than 5%",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "1692",
+  "answer": "Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 134,
+      "reasoning_tokens": 88
+    },
+    "latency_ms": 688.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern.\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern."
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 683,
+      "completion_tokens": 228,
+      "reasoning_tokens": 163
+    },
+    "latency_ms": 688.0,
+    "error": null
+  },
+  "case_id": "pert-004-perturbed",
+  "written_at": 1798553391.6461926,
+  "difficulty": "blatant"
+}

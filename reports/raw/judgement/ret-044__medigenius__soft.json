@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-044__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "disseminated intravascular coagulation",
+  "gold_chunk_id": "631",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": true, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": true,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 235,
+    "reasoning_tokens": 191
+  },
+  "latency_ms": 1000.0,
+  "error": null,
+  "case_id": "ret-044__medigenius__soft",
+  "written_at": 1798565785.0933285
+}

@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-015",
+  "system": "medigenius",
+  "query": "what is an embolism and what are the different kinds",
+  "gold_chunk_id": "1616",
+  "topic": "embolism definition",
+  "answer": "An embolism is a blockage of a blood vessel caused by a material—called an embolus—that travels through the bloodstream from another part of the body and becomes lodged in a smaller vessel, interrupting blood flow. The most common types include **pulmonary embolism** (a clot that blocks arteries in the lungs), **cerebral (or brain) embolism** (often leading to stroke), **arterial embolism** (affecting limbs or organs), **fat embolism** (usually after fractures), **air embolism** (air bubbles entering circulation), and **septic embolism** (infected material). If you have concerns about symptoms or risk factors, please discuss them with your healthcare provider.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 578.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 196
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 196
+  },
+  "cost_usd": 0.00018,
+  "latency_ms": 1110.0,
+  "wall_clock_ms": 2969.0,
+  "paced_ms": 1859.0,
+  "llm_time_ms": 578.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-015__medigenius",
+  "written_at": 1798560745.7555313
+}

@@ -1,0 +1,30 @@
+{
+  "target_case_id": "ret-039__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "prenatal testing",
+  "gold_chunk_id": "1002",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"performed earlier, usually between 10‑13 weeks of pregnancy\", \"after 15 weeks\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "performed earlier, usually between 10‑13 weeks of pregnancy",
+      "after 15 weeks"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 765,
+    "completion_tokens": 188,
+    "reasoning_tokens": 138
+  },
+  "latency_ms": 719.0,
+  "error": null,
+  "case_id": "ret-039__baseline_no_retrieval__faithfulness",
+  "written_at": 1798565616.09615
+}

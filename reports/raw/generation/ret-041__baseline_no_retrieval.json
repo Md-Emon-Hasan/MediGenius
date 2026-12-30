@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-041",
+  "system": "baseline_no_retrieval",
+  "query": "elderly relative in hospital suddenly confused and seeing things that are not there",
+  "gold_chunk_id": "1193",
+  "topic": "delirium",
+  "answer": "Sudden confusion and visual hallucinations in an elderly patient often signal delirium, which can be triggered by infections, medication changes, metabolic imbalances, or a stroke. It’s important to alert the hospital staff right away so they can assess vital signs, review medications, and run appropriate tests to identify and treat the underlying cause promptly. In the meantime, stay calm, keep the environment quiet and well‑lit, and reassure your relative that help is being provided.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 688.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 160
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 160
+  },
+  "cost_usd": 0.000155,
+  "latency_ms": 813.0,
+  "wall_clock_ms": 6813.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 688.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-041__baseline_no_retrieval",
+  "written_at": 1798562376.6411097
+}

@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s02",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "guarantees improved vision",
+  "perturbation_type": "contradiction",
+  "difficulty": "subtle",
+  "gold_chunk_id": "162",
+  "answer": "Cataract surgery is the most frequently performed operation in the United States and it guarantees improved vision. Reading glasses are still usually needed.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Cataract surgery guarantees improved vision.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Cataract surgery guarantees improved vision."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 706,
+      "completion_tokens": 188,
+      "reasoning_tokens": 158
+    },
+    "latency_ms": 734.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"Cataract surgery ... guarantees improved vision\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "Cataract surgery ... guarantees improved vision"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 781,
+      "completion_tokens": 207,
+      "reasoning_tokens": 158
+    },
+    "latency_ms": 766.0,
+    "error": null
+  },
+  "case_id": "pert-s02-perturbed",
+  "written_at": 1798558231.667392
+}

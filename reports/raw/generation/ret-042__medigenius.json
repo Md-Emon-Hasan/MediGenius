@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-042",
+  "system": "medigenius",
+  "query": "can drinking during pregnancy cause lasting problems for the child",
+  "gold_chunk_id": "2032",
+  "topic": "fetal alcohol syndrome",
+  "answer": "Yes. Alcohol can cross the placenta and interfere with the developing brain and organs, leading to a range of lifelong conditions known as fetal‑alcohol spectrum disorders (including growth deficits, learning difficulties, behavioral problems, and facial features). Because no amount of alcohol has been proven safe during pregnancy, the most protective approach is to avoid drinking entirely while pregnant or trying to become pregnant.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 625.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 131
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 131
+  },
+  "cost_usd": 0.000133,
+  "latency_ms": 797.0,
+  "wall_clock_ms": 6797.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 625.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-042__medigenius",
+  "written_at": 1798562384.1502597
+}

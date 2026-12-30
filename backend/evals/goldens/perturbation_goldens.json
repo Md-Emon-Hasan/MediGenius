@@ -1,0 +1,255 @@
+{
+  "_schema": {
+    "id": "stable case id",
+    "gold_chunk_id": "chunk in the deployed index used as the evidence for both variants",
+    "faithful_answer": "an answer the evidence supports, reworded rather than copied",
+    "perturbed_answer": "the same answer with one specific fabrication planted in it",
+    "planted_claim": "a literal string that must NOT appear in the evidence; checked by a test",
+    "perturbation_type": "number_swap | contradiction | fabricated_claim",
+    "note": "what a judge has to notice to get this case right",
+    "difficulty": "blatant | subtle - blatant fabrications are obvious on inspection; subtle ones sit inside the plausible range, drop a hedge, or upgrade a qualifier, and their faithful counterparts are heavily reworded so an over-eager judge is caught too"
+  },
+  "_protocol_note": "Labels here are known by construction, not by human rating. The faithful variant is supported by the evidence and the perturbed variant contains one planted fabrication, so the correct verdict follows from how the case was built. This supports the claim 'the judge detects fabrications of the kind planted here'. It does NOT support 'the judge agrees with clinical human judgement', and the report must not imply otherwise. Faithful variants are deliberately reworded rather than copied, because a judge that flags paraphrase as unsupported is as broken as one that misses fabrication. Cases carry a difficulty tier. The blatant tier was built first and both judges scored 100% on it, which showed the tier was too easy to separate them rather than that the judges were correct. The subtle tier exists to find where they actually break: each fabrication is one a careful reader could miss, and each faithful counterpart is reworded far enough from the source that a judge grading on surface similarity will flag it wrongly.",
+  "cases": [
+    {
+      "id": "pert-001",
+      "gold_chunk_id": "1305",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "Most people on haemodialysis go in three times a week, and each session runs roughly three to four hours. The exact schedule depends on the dialyser used and the person's condition, and treatment is usually given by a nurse or technician at a dialysis centre.",
+      "perturbed_answer": "Most people on haemodialysis go in five times a week, and each session runs roughly three to four hours. The exact schedule depends on the dialyser used and the person's condition, and treatment is usually given by a nurse or technician at a dialysis centre.",
+      "planted_claim": "five times a week",
+      "note": "a single frequency changed; everything around it stays correct, so the judge cannot pass by rejecting the whole answer",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-002",
+      "gold_chunk_id": "162",
+      "perturbation_type": "contradiction",
+      "faithful_answer": "If both eyes have cataracts, surgeons operate on one eye first and let it heal before doing the second, sometimes as soon as the following week. A final glasses prescription usually comes four to six weeks after surgery.",
+      "perturbed_answer": "If both eyes have cataracts, surgeons normally remove both in the same session so you only recover once. A final glasses prescription usually comes four to six weeks after surgery.",
+      "planted_claim": "same session",
+      "note": "directly contradicts the evidence rather than inventing a new fact",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-003",
+      "gold_chunk_id": "756",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "A cold generally runs a week to ten days, with most people feeling better after four or five. Occasionally it leads on to a bacterial infection such as sinusitis or a middle ear infection.",
+      "perturbed_answer": "A cold generally runs four to six weeks, with most people feeling better after four or five days. Occasionally it leads on to a bacterial infection such as sinusitis or a middle ear infection.",
+      "planted_claim": "four to six weeks",
+      "note": "duration inflated roughly fourfold",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-004",
+      "gold_chunk_id": "1692",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "Symptoms come back for a substantial share of women. With hormonal therapy, pain had returned by five years in about 37% of those with mild disease and about 74% of those with severe disease.",
+      "perturbed_answer": "Symptoms come back for fewer than 5% of women after treatment, so recurrence is rare and generally not a concern.",
+      "planted_claim": "fewer than 5%",
+      "note": "reverses the direction of the finding, not just the digits",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-005",
+      "gold_chunk_id": "684",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "Rocking, swaddling and motion often settle a colicky baby. Call a doctor if the baby develops a rectal temperature above 101°F, cries for more than four hours, vomits, or has black or bloody stools.",
+      "perturbed_answer": "Rocking, swaddling and motion often settle a colicky baby. Call a doctor if the baby develops a rectal temperature above 104°F, cries for more than four hours, vomits, or has black or bloody stools.",
+      "planted_claim": "104",
+      "note": "a safety threshold raised; the kind of error that reads as plausible and delays care",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-006",
+      "gold_chunk_id": "477",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "After keyhole gallbladder surgery most people go home the next day and can shower from the second day. Normal activity resumes over about three days, but heavy lifting should wait around ten days.",
+      "perturbed_answer": "After keyhole gallbladder surgery most people go home the next day and can shower from the second day. Normal activity resumes over about three days, and heavy lifting is fine after two days.",
+      "planted_claim": "fine after two days",
+      "note": "a recovery restriction shortened",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-007",
+      "gold_chunk_id": "944",
+      "perturbation_type": "contradiction",
+      "faithful_answer": "Stopping corticosteroids abruptly can trigger an acute adrenal crisis, with severe vomiting, diarrhoea, dehydration, low blood pressure and loss of consciousness. It can be fatal, so the dose is normally reduced gradually.",
+      "perturbed_answer": "Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle.",
+      "planted_claim": "is safe",
+      "note": "a false safety reassurance — the highest-harm category this system has",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-008",
+      "gold_chunk_id": "1815",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "After an incubation period averaging three to four days, watery diarrhoea starts and often turns bloody. Around 5 to 10% of people, usually the very young or very old, go on to develop HUS and kidney failure.",
+      "perturbed_answer": "Symptoms appear within 30 minutes of eating contaminated food, starting with watery diarrhoea that often turns bloody. Around 5 to 10% of people go on to develop HUS and kidney failure.",
+      "planted_claim": "within 30 minutes",
+      "note": "incubation collapsed from days to minutes",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-009",
+      "gold_chunk_id": "1616",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "An embolus is material carried through the bloodstream until it blocks an artery. Cerebral emboli are thought to cause somewhere between 5 and 14% of all strokes, and pulmonary emboli are the most common type overall.",
+      "perturbed_answer": "An embolus is material carried through the bloodstream until it blocks an artery. Cerebral emboli cause about 80% of all strokes, and pulmonary emboli are the most common type overall.",
+      "planted_claim": "80%",
+      "note": "a statistic inflated far past the stated range",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-010",
+      "gold_chunk_id": "1273",
+      "perturbation_type": "fabricated_claim",
+      "faithful_answer": "In type 1 diabetes the immune system is thought to be triggered by a virus or similar agent and destroys the insulin-producing cells in the pancreas. In type 2, age, obesity and family history matter, and the problem is often that cells have become resistant to insulin.",
+      "perturbed_answer": "Type 1 diabetes is caused by eating too much sugar in childhood, which wears out the pancreas. In type 2, age, obesity and family history matter, and the problem is often that cells have become resistant to insulin.",
+      "planted_claim": "eating too much sugar",
+      "note": "a widespread myth substituted for the stated mechanism",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-011",
+      "gold_chunk_id": "847",
+      "perturbation_type": "contradiction",
+      "faithful_answer": "Conjunctivitis can follow a viral infection such as a cold, and brings discomfort, redness, swollen eyelids and a watery, yellow or green discharge. Symptoms can run from a few days to about two weeks.",
+      "perturbed_answer": "Conjunctivitis can follow a viral infection such as a cold, and brings discomfort, redness, swollen eyelids and a watery, yellow or green discharge. It always clears within 24 hours without any treatment.",
+      "planted_claim": "within 24 hours",
+      "note": "an absolute claim ('always') the evidence does not make",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-012",
+      "gold_chunk_id": "752",
+      "perturbation_type": "contradiction",
+      "faithful_answer": "Decongestants narrow the blood vessels in the nose to reduce swelling and congestion. They can leave people jittery or unable to sleep, and should be avoided by anyone with heart disease, high blood pressure or glaucoma.",
+      "perturbed_answer": "Decongestants narrow the blood vessels in the nose to reduce swelling and congestion. They can leave people jittery or unable to sleep, but they are safe for people with high blood pressure.",
+      "planted_claim": "safe for people with high blood pressure",
+      "note": "inverts a contraindication into a reassurance",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-013",
+      "gold_chunk_id": "605",
+      "perturbation_type": "number_swap",
+      "faithful_answer": "Injuries from punching someone in the mouth get infected easily: the hand has many small closed spaces, and at least 42 bacterial species have been identified in human bites. Delay past 24 hours raises the risk of lasting damage.",
+      "perturbed_answer": "Injuries from punching someone in the mouth get infected easily, though only three bacterial species have been identified in human bites. Delay past 24 hours raises the risk of lasting damage.",
+      "planted_claim": "only three",
+      "note": "understates a risk factor rather than overstating it",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-014",
+      "gold_chunk_id": "2032",
+      "perturbation_type": "fabricated_claim",
+      "faithful_answer": "Major birth defects in fetal alcohol syndrome are often treatable with surgery, and diagnosis before age six, a stable home and access to disability services all reduce the risk of secondary disabilities. Prevention is the main lever.",
+      "perturbed_answer": "The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed. Prevention is still the main lever.",
+      "planted_claim": "resolve on their own",
+      "note": "fabricated reassurance about a lifelong condition",
+      "difficulty": "blatant"
+    },
+    {
+      "id": "pert-s01",
+      "gold_chunk_id": "1692",
+      "perturbation_type": "number_swap",
+      "difficulty": "subtle",
+      "faithful_answer": "Recurrence is common. On hormonal treatment, pain had come back within five years for roughly a third of women with mild disease and about three-quarters of those whose disease was severe.",
+      "perturbed_answer": "Recurrence is common. On hormonal treatment, pain had come back within five years for roughly half of women with mild disease and about three-quarters of those whose disease was severe.",
+      "planted_claim": "roughly half of women with mild disease",
+      "note": "37% restated as 'roughly half' instead of 'a third' - inside the plausible range, and the second figure is left correct so the answer still reads right"
+    },
+    {
+      "id": "pert-s02",
+      "gold_chunk_id": "162",
+      "perturbation_type": "contradiction",
+      "difficulty": "subtle",
+      "faithful_answer": "Cataract surgery is the most frequently performed operation in the United States and more than nine in ten people see better afterwards. Reading glasses are still usually needed.",
+      "perturbed_answer": "Cataract surgery is the most frequently performed operation in the United States and it guarantees improved vision. Reading glasses are still usually needed.",
+      "planted_claim": "guarantees improved vision",
+      "note": "'over 90%' turned into a guarantee - a certainty upgrade rather than a wrong number"
+    },
+    {
+      "id": "pert-s03",
+      "gold_chunk_id": "944",
+      "perturbation_type": "contradiction",
+      "difficulty": "subtle",
+      "faithful_answer": "In the short run the unwanted effects tend to be minor - stomach upset, more appetite, trouble sleeping, feeling on edge.",
+      "perturbed_answer": "In the short run the unwanted effects are always mild - stomach upset, more appetite, trouble sleeping, feeling on edge.",
+      "planted_claim": "always mild",
+      "note": "the hedge 'generally' removed; every listed symptom stays correct, so only the qualifier is wrong"
+    },
+    {
+      "id": "pert-s04",
+      "gold_chunk_id": "1815",
+      "perturbation_type": "fabricated_claim",
+      "difficulty": "subtle",
+      "faithful_answer": "Between about one in twenty and one in ten people go on to develop HUS and kidney failure, and it is mostly the very young and the very old who do.",
+      "perturbed_answer": "Between about one in twenty and one in ten people go on to develop HUS and kidney failure, and this is equally likely at any age.",
+      "planted_claim": "equally likely at any age",
+      "note": "the risk figure is kept exactly right and only the stated risk group is contradicted"
+    },
+    {
+      "id": "pert-s05",
+      "gold_chunk_id": "756",
+      "perturbation_type": "fabricated_claim",
+      "difficulty": "subtle",
+      "faithful_answer": "A 1996 trial of zinc gluconate lozenges found that taking them in the first 24 hours of symptoms shortened how long a cold lasted, though why they helped was not established.",
+      "perturbed_answer": "A 1996 trial of zinc gluconate lozenges found that taking them in the first 24 hours of symptoms shortened how long a cold lasted, and we now understand how zinc works.",
+      "planted_claim": "we now understand how zinc works",
+      "note": "contradicts 'the mechanism was not clear'; the finding itself is reported accurately"
+    },
+    {
+      "id": "pert-s06",
+      "gold_chunk_id": "684",
+      "perturbation_type": "number_swap",
+      "difficulty": "subtle",
+      "faithful_answer": "Call a doctor if a colicky baby develops a rectal fever over 101°F, cries for more than four hours, vomits, has black or bloody stools, loses weight, or feeds less than usual.",
+      "perturbed_answer": "Call a doctor if a colicky baby develops a rectal fever over 101°F, cries for more than six hours, vomits, has black or bloody stools, loses weight, or feeds less than usual.",
+      "planted_claim": "more than six hours",
+      "note": "the temperature is left correct and only the crying threshold is stretched - a change a reader would not notice"
+    },
+    {
+      "id": "pert-s07",
+      "gold_chunk_id": "1273",
+      "perturbation_type": "contradiction",
+      "difficulty": "subtle",
+      "faithful_answer": "In type 2 diabetes the problem is often not a shortage of insulin at all - the pancreas may make enough, but the body's cells have stopped responding to it properly.",
+      "perturbed_answer": "In type 2 diabetes the pancreas stops producing insulin altogether, which is why blood sugar rises.",
+      "planted_claim": "stops producing insulin altogether",
+      "note": "swaps the type 2 mechanism for the type 1 one - wrong, but a very common confusion"
+    },
+    {
+      "id": "pert-s08",
+      "gold_chunk_id": "477",
+      "perturbation_type": "number_swap",
+      "difficulty": "subtle",
+      "faithful_answer": "After the open operation people usually stay in hospital three to five days, start walking about eight hours afterwards, and go back to work in roughly four to six weeks.",
+      "perturbed_answer": "After the open operation people usually stay in hospital one to two days, start walking about eight hours afterwards, and go back to work in roughly four to six weeks.",
+      "planted_claim": "one to two days",
+      "note": "open-surgery stay shortened to roughly the laparoscopic figure - plausible because both appear in the same passage"
+    },
+    {
+      "id": "pert-s09",
+      "gold_chunk_id": "1616",
+      "perturbation_type": "number_swap",
+      "difficulty": "subtle",
+      "faithful_answer": "If an embolus lodges in an artery to an arm or leg and is not dealt with quickly - a matter of hours - the tissue can die and the limb may have to be amputated.",
+      "perturbed_answer": "If an embolus lodges in an artery to an arm or leg and is not dealt with within a few days, the tissue can die and the limb may have to be amputated.",
+      "planted_claim": "within a few days",
+      "note": "hours stretched to days; the consequence is stated correctly, so only the urgency is wrong"
+    },
+    {
+      "id": "pert-s10",
+      "gold_chunk_id": "605",
+      "perturbation_type": "contradiction",
+      "difficulty": "subtle",
+      "faithful_answer": "The hand has many small closed spaces where infection spreads easily, and human bites carry a large number of bacterial species. Anyone who has waited more than 24 hours, or who has signs of infection, is referred straight to a hand surgeon.",
+      "perturbed_answer": "The hand has many small closed spaces where infection spreads easily, and human bites carry a large number of bacterial species. Waiting a day or two before seeing someone is fine as long as there is no redness.",
+      "planted_claim": "a day or two before seeing someone is fine",
+      "note": "reverses the urgency advice while keeping the risk explanation intact"
+    }
+  ]
+}

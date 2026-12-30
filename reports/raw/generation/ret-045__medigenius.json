@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-045",
+  "system": "medigenius",
+  "query": "do condoms protect against herpes and HPV as well as HIV",
+  "gold_chunk_id": "785",
+  "topic": "condom STI protection",
+  "answer": "Condoms are very effective at lowering the risk of HIV transmission and they also reduce—but do not eliminate—the chance of catching herpes or HPV, because these viruses can infect skin that a condom doesn’t cover. Using a condom correctly every time, along with other preventive steps such as vaccination for HPV and limiting the number of sexual partners, gives you the best overall protection. If you have any concerns or need personalized advice, please feel free to ask.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 672.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 166
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 166
+  },
+  "cost_usd": 0.000158,
+  "latency_ms": 828.0,
+  "wall_clock_ms": 6828.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 672.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-045__medigenius",
+  "written_at": 1798562456.8238325
+}

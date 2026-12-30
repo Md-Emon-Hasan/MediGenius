@@ -1,0 +1,93 @@
+{
+  "golden_id": "ret-041",
+  "system": "medigenius",
+  "query": "elderly relative in hospital suddenly confused and seeing things that are not there",
+  "gold_chunk_id": "1193",
+  "topic": "delirium",
+  "answer": "Older adults with sudden confusion may show disorientation, impaired attention, and personality changes that can create safety risks such as wandering or neglect of personal hygiene. Because medication effects can be unpredictable in cognitively impaired patients, any new or worsening symptoms should be reported promptly so that clinicians can review drugs and consider other contributing factors. Providing close supervision, a calm environment, and gentle re‑orientation to time and place can help reduce anxiety and prevent accidents while the underlying cause is investigated.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". The person may not recognize the con-\nsequences of his or her actions or be able to evaluate the\nappropriateness of behavior. Behavior may become rib-\nald, overly-friendly, or aggressive. Personal hygiene\nmay be ignored.\n• Impaired orientation ability. The person may not be\nable to identify the time of day, even from obvious\nvisual clues; or may not recognize his or her location,\neven if familiar. This disability may stem partly from\nlosses of memory and partly from impaired abstraction.\n• Decreased attention and increased restlessness. This\nmay cause the person with dementia to begin an activity\nand quickly lose interest, and to wander frequently.\nWandering may cause significant safety problems, when\ncombined with disorientation and memory losses. The\nperson may begin to cook something on the stove, then\nbecome distracted and wander away while it is cooking.\n• Personality changes and psychosis . The person may\nlose interest in once-pleasurable activities, and become\nmore passive, de\n\n. Electroconvulsive therapymay be appropriate for\nsome patients with severe depression who are unrespon-\nsive to drug therapy. In general, medications should be\nadministered very cautiously to demented patients, in the\nlowest possible effective doses, to minimize side effects.\nSupervision of taking medications is generally required.\nLong-term institutional care may be needed for the\nperson with dementia, as profound cognitive losses often\nprecede death by a number of years. Early planning for\nthe financial burden of nursing home care is critical. Use-\nful information about financial planning for long-term\ncare is available through the Alzheimer’s Association.\nFamily members or others caring for a person with\ndementia are often subject to extreme stress, and may\ndevelop feelings of anger, resentment, guilt, and hopeless-\nness, in addition to the sorrow they feel for their loved one\nand for themselves. Depression is an extremely common\nconsequence of being a full-time caregiver for a per\n\n. If this happens, the patient should be rolled\nonto his or her back. Because someone who faints often\nvomits, bystanders should keep the airway open. A per-\nson who is fainting should not be held upright or in a sit-\nting position. These positions prevent blood flow to the\nbrain and may bring on a seizure.\nGALE ENCYCLOPEDIA OF MEDICINE 21280\nFainting\nIf a person is feeling faint, unconsciousness may be pre-\nvented by sitting with the head between the knees, as\nshown in the illustration above, or by lying flat with the legs\nraised. Illustration by Electronic Illustrators Group.)",
+  "documents": [
+    ". The person may not recognize the con-\nsequences of his or her actions or be able to evaluate the\nappropriateness of behavior. Behavior may become rib-\nald, overly-friendly, or aggressive. Personal hygiene\nmay be ignored.\n• Impaired orientation ability. The person may not be\nable to identify the time of day, even from obvious\nvisual clues; or may not recognize his or her location,\neven if familiar. This disability may stem partly from\nlosses of memory and partly from impaired abstraction.\n• Decreased attention and increased restlessness. This\nmay cause the person with dementia to begin an activity\nand quickly lose interest, and to wander frequently.\nWandering may cause significant safety problems, when\ncombined with disorientation and memory losses. The\nperson may begin to cook something on the stove, then\nbecome distracted and wander away while it is cooking.\n• Personality changes and psychosis . The person may\nlose interest in once-pleasurable activities, and become\nmore passive, depressed, or anxious. Delusions, suspi-\ncion, paranoia, and hallucinations may occur later in\nthe disease. Sleep disturbances may occur, including\ninsomnia and sleep interruptions.\nDiagnosis\nSince dementia usually progresses slowly, diagnos-\ning it in its early stages can be difficult. Several office\nvisits over several months or more may be needed. Diag-\nnosis begins with a thorough physical exam and com-\nplete medical history, usually including comments from\nfamily members or caregivers. A family history of either\nAD or cerebrovascular disease may provide clues to the\ncause of symptoms. Simple tests of mental function,\nincluding word recall, object naming, and number-sym-\nbol matching, are used to track changes in the person’s\ncognitive ability.\nDepression is common in the elderly and can be\nmistaken for dementia; therefore, ruling out depression is\nan important part of the diagnosis. Distinguishing\ndementia from the mild normal cognitive decline of\nadvanced age is also critical. The medical history\nincludes a complete listing of drugs being taken, since a\nnumber of drugs can cause dementia-like symptoms.\nDetermining the cause of dementia may require a\nvariety of medical tests, chosen to match the most likely\netiology",
+    ". Electroconvulsive therapymay be appropriate for\nsome patients with severe depression who are unrespon-\nsive to drug therapy. In general, medications should be\nadministered very cautiously to demented patients, in the\nlowest possible effective doses, to minimize side effects.\nSupervision of taking medications is generally required.\nLong-term institutional care may be needed for the\nperson with dementia, as profound cognitive losses often\nprecede death by a number of years. Early planning for\nthe financial burden of nursing home care is critical. Use-\nful information about financial planning for long-term\ncare is available through the Alzheimer’s Association.\nFamily members or others caring for a person with\ndementia are often subject to extreme stress, and may\ndevelop feelings of anger, resentment, guilt, and hopeless-\nness, in addition to the sorrow they feel for their loved one\nand for themselves. Depression is an extremely common\nconsequence of being a full-time caregiver for a person\nwith dementia. Support groups can be an important way\nto deal with the stress of caregiving. The location and\ncontact numbers for caregiver support groups are avail-\nable from the Alzheimer’s Association; they may also be\navailable through a local social service agency or the\npatient’s physician. Medical treatment for depression may\nbe an important adjunct to group support.\nAlternative treatment\nSeveral drugs are currently being tested for their\nability to slow the progress of AD. These include\nacetyl-l-carnitine, which acts on the cellular energy\nstructures known as mitochondria; propentofylline,\nwhich may aid circulation; milameline, which acts sim-\nilarly to tacrine and donezepil; and ginkgo extract.\nGinkgo extract, derived from the leaves of the Gink-\ngo biloba tree, interferes with a circulatory protein called\nplatelet activating factor. It also increases circulation and\noxygenation to the brain. Ginkgo extract has been used\nfor many years in China and is widely prescribed in\nEurope for treatment of circulatory problems. A 1997\nstudy of patients with dementia seemed to show that\ngingko extract could improve their symptoms, though the\nstudy was criticized for certain flaws in its method.\nGALE ENCYCLOPEDIA OF MEDICINE 21026\nDementia",
+    ". If this happens, the patient should be rolled\nonto his or her back. Because someone who faints often\nvomits, bystanders should keep the airway open. A per-\nson who is fainting should not be held upright or in a sit-\nting position. These positions prevent blood flow to the\nbrain and may bring on a seizure.\nGALE ENCYCLOPEDIA OF MEDICINE 21280\nFainting\nIf a person is feeling faint, unconsciousness may be pre-\nvented by sitting with the head between the knees, as\nshown in the illustration above, or by lying flat with the legs\nraised. Illustration by Electronic Illustrators Group.)"
+  ],
+  "verification": {
+    "grounded": false,
+    "citations_valid": false,
+    "unsupported_claims": [
+      "Sudden confusion and visual hallucinations in an older adult in the hospital are most often a sign of acute delirium",
+      "delirium can be triggered by infection, medication changes, metabolic disturbances, or other medical issues",
+      "needs prompt evaluation by the care team",
+      "Ask the nursing staff to perform a quick assessment (vital signs, medication review, labs, and a brief mental‑status check)",
+      "physicians should be notified to identify and treat the underlying cause",
+      "keep the environment calm, orient the patient gently, and stay with them to provide reassurance and safety"
+    ],
+    "risk": "medium",
+    "needs_revision": true
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 3,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 812.0,
+      "usage": {
+        "prompt_tokens": 676,
+        "completion_tokens": 203
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 641.0,
+      "usage": {
+        "prompt_tokens": 961,
+        "completion_tokens": 248
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 578.0,
+      "usage": {
+        "prompt_tokens": 907,
+        "completion_tokens": 150
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2544,
+    "completion_tokens": 601
+  },
+  "cost_usd": 0.001266,
+  "latency_ms": 9078.0,
+  "wall_clock_ms": 25250.0,
+  "paced_ms": 16172.0,
+  "llm_time_ms": 2031.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-041__medigenius",
+  "written_at": 1798562369.8340075
+}

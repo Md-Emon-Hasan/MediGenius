@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-010",
+  "system": "medigenius",
+  "query": "why do bad memories from a trauma come back suddenly and feel different from normal memories",
+  "gold_chunk_id": "1375",
+  "topic": "dissociative disorders",
+  "answer": "Traumatic memories are stored in the brain differently than ordinary events—strong emotional arousal during the trauma strengthens connections between the amygdala (the fear‑center) and the hippocampus (the memory‑center). When a cue—such as a sound, smell, or feeling—reactivates those pathways, the memory can surface suddenly, often with vivid sensory detail and intense emotion, making it feel more “real” and distressing than everyday recollections. This is a common feature of post‑traumatic stress, and learning coping strategies (e.g., grounding techniques, therapy) can help reduce the frequency and impact of these intrusive recollections.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 719.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 203
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 203
+  },
+  "cost_usd": 0.000186,
+  "latency_ms": 766.0,
+  "wall_clock_ms": 4969.0,
+  "paced_ms": 4203.0,
+  "llm_time_ms": 719.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-010__medigenius",
+  "written_at": 1798560902.2255754
+}

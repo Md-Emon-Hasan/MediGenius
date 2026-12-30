@@ -1,0 +1,77 @@
+{
+  "golden_id": "ret-035",
+  "system": "medigenius",
+  "query": "I found a lump in my breast, what tests will they do",
+  "gold_chunk_id": "2069",
+  "topic": "breast lump workup",
+  "answer": "I’m glad you reached out—finding a lump can be unsettling, but most breast lumps turn out to be benign. Your doctor will start with a thorough history and physical exam, then usually order a diagnostic mammogram (and, if your breast tissue is dense, an ultrasound) to look at the size, shape and edges of the mass. If those images can’t confirm that the lump is harmless, a needle‑core or fine‑needle aspiration biopsy will be performed to examine a small tissue sample under a microscope. These steps help your clinician quickly determine whether any further treatment is needed, and most often the result is reassuring.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". For peace of mind, and to rule out\nany possibility of cancer, any newly discovered breast\nlumps should be brought to the attention of a family\nphysician or an obstetrician-gynecologist. He or she will\nobtain a history and conduct thorough physical exami-\nnation of the area. Depending on the findings on physi-\ncal examination, the patient is usually referred for tests.\nThe most common of these tests include:\n•Mammography. A mammogram is an x-ray examina-\ntion of the breasts. The two major types of abnormali-\nties doctors look for are masses and calcifications;\neither abnormality may be benign or malignant. The\nsize, shape, and edges of these masses help doctors\ndetermine whether or not cancer is present. Sometimes,\nhowever, this test may be difficult to interpret, however,\ndue to dense breast tissue.\n• Ultrasonography. If a suspicious lump is detected during\nmammography, an ultrasound (the use of high-frequen-\ncy sound waves to outline the shape of various organs\nand tissues in the bo\n\n. If a lump cannot be proven benign by mammog-\nraphy and ultrasound, a breast biopsy may be considered.\nUsually a tissue sample is removed through a needle\n(fine-needle aspiration biopsy, or FNAB) to obtain a\nsample of the lump. The sample is examined under the\nmicroscope by a pathologist, and a detailed diagnosis\nregarding the type of benign lesion or cancer is estab-\nlished. In some cases, however, FNAB may not provide a\nclear diagnosis, and another type of biopsy (such as a\nsurgical biopsy, core-needle biopsy, or other stereotactic\nbiopsy methods—such as the Mammotome or Advanced\nBreast Biopsy Instrument) may be required.\nGALE ENCYCLOPEDIA OF MEDICINE 21324\nFibrocystic condition of the breast\nA mammogram of a female breast indicating multiple cysts.\n(Custom Medical Stock Photo. Reproduced by permission.)\n\n. Breast examination includes visual observation\nwhere the doctor looks for any discharge, unevenness,\ndiscoloration, or scaling. The doctor palpates both\nbreasts to feel for masses or lumps.\nFor males, inspection of the rectum and the prostate\nis also included in the physical examination. The doctor\ninserts a gloved finger into the rectum and rotates it slow-\nly to feel for any growths, tumors, or other abnormalities.\nThe doctor also conducts an examination of the testes,\nwhere the doctor observes the genital area and looks for\nswelling or other abnormalities. The testicles are palpat-\ned to identify any lumps, thickening or differences in the\nsize, weight and firmness.\nIf the doctor detects an abnormality on physical exam-\nination, or the patient has some symptom that could be\nindicative of cancer, the doctor may order diagnostic tests.\nLaboratory studies of sputum (sputum cytology),\nblood, urine, and stool can detect abnormalities that may\nindicate cancer. Sputum cytology is a test ",
+  "documents": [
+    ". For peace of mind, and to rule out\nany possibility of cancer, any newly discovered breast\nlumps should be brought to the attention of a family\nphysician or an obstetrician-gynecologist. He or she will\nobtain a history and conduct thorough physical exami-\nnation of the area. Depending on the findings on physi-\ncal examination, the patient is usually referred for tests.\nThe most common of these tests include:\n•Mammography. A mammogram is an x-ray examina-\ntion of the breasts. The two major types of abnormali-\nties doctors look for are masses and calcifications;\neither abnormality may be benign or malignant. The\nsize, shape, and edges of these masses help doctors\ndetermine whether or not cancer is present. Sometimes,\nhowever, this test may be difficult to interpret, however,\ndue to dense breast tissue.\n• Ultrasonography. If a suspicious lump is detected during\nmammography, an ultrasound (the use of high-frequen-\ncy sound waves to outline the shape of various organs\nand tissues in the body) is useful (although not defini-\ntive) in distinguishing benign from cancerous growths.\n• Ductography. A ductogram (also called a galactogram)\nis a test that is sometimes useful in evaluating nipple\ndischarge. A very fine tube is threaded into the opening\nof the duct onto the nipple. A small amount of dye is\ninjected, outlining the shape of the duct on an x ray, and\nindicates whether or not there is a mass in the duct.\n• Biopsy. If a lump cannot be proven benign by mammog-\nraphy and ultrasound, a breast biopsy may be considered.\nUsually a tissue sample is removed through a needle\n(fine-needle aspiration biopsy, or FNAB) to obtain a\nsample of the lump. The sample is examined under the\nmicroscope by a pathologist, and a detailed diagnosis\nregarding the type of benign lesion or cancer is estab-\nlished",
+    ". If a lump cannot be proven benign by mammog-\nraphy and ultrasound, a breast biopsy may be considered.\nUsually a tissue sample is removed through a needle\n(fine-needle aspiration biopsy, or FNAB) to obtain a\nsample of the lump. The sample is examined under the\nmicroscope by a pathologist, and a detailed diagnosis\nregarding the type of benign lesion or cancer is estab-\nlished. In some cases, however, FNAB may not provide a\nclear diagnosis, and another type of biopsy (such as a\nsurgical biopsy, core-needle biopsy, or other stereotactic\nbiopsy methods—such as the Mammotome or Advanced\nBreast Biopsy Instrument) may be required.\nGALE ENCYCLOPEDIA OF MEDICINE 21324\nFibrocystic condition of the breast\nA mammogram of a female breast indicating multiple cysts.\n(Custom Medical Stock Photo. Reproduced by permission.)",
+    ". Breast examination includes visual observation\nwhere the doctor looks for any discharge, unevenness,\ndiscoloration, or scaling. The doctor palpates both\nbreasts to feel for masses or lumps.\nFor males, inspection of the rectum and the prostate\nis also included in the physical examination. The doctor\ninserts a gloved finger into the rectum and rotates it slow-\nly to feel for any growths, tumors, or other abnormalities.\nThe doctor also conducts an examination of the testes,\nwhere the doctor observes the genital area and looks for\nswelling or other abnormalities. The testicles are palpat-\ned to identify any lumps, thickening or differences in the\nsize, weight and firmness.\nIf the doctor detects an abnormality on physical exam-\nination, or the patient has some symptom that could be\nindicative of cancer, the doctor may order diagnostic tests.\nLaboratory studies of sputum (sputum cytology),\nblood, urine, and stool can detect abnormalities that may\nindicate cancer. Sputum cytology is a test where the\nphlegm that is coughed up from the lungs is microscopi-\ncally examined. It is often used to detect lung cancer. A\nblood test for cancer is easy to perform, usually inexpen-\nsive and risk-free. The blood sample is obtained by a lab\ntechnician or a doctor by inserting a needle into a vein\nand is relatively painless. Blood tests can be either spe-\ncific or non-specific. Often times, in certain cancers, the\ncancer cells release particular proteins (called tumor\nmarkers) and blood tests can be used to detect the pres-\nence of these tumor markers. However, with a few excep-\ntions, tumor markers are not used for routine screening\nof cancers, because several non-cancerous conditions\nalso produce positive results. Blood tests are generally\nmore useful in monitoring the effectiveness of the treat-\nment, or in following the course of the disease and\ndetecting recurrent disease.\nImaging tests such as computed tomography scans\n(CT scans), magnetic resonance imaging (MRI), ultra-\nsound and fiberoptic scope examinations help the doctors\ndetermine the location of the tumor even if it is deep\nwithin the body"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [],
+    "risk": "low",
+    "needs_revision": false
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 2,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 719.0,
+      "usage": {
+        "prompt_tokens": 768,
+        "completion_tokens": 178
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 609.0,
+      "usage": {
+        "prompt_tokens": 1051,
+        "completion_tokens": 123
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 1819,
+    "completion_tokens": 301
+  },
+  "cost_usd": 0.000814,
+  "latency_ms": 8266.0,
+  "wall_clock_ms": 18547.0,
+  "paced_ms": 10281.0,
+  "llm_time_ms": 1328.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-035__medigenius",
+  "written_at": 1798562207.2285311
+}

@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-030",
+  "system": "baseline_no_retrieval",
+  "query": "which medicines can make bile stop flowing properly from the liver",
+  "gold_chunk_id": "496",
+  "topic": "drug-induced cholestasis",
+  "answer": "Certain medications—such as some antibiotics (e.g., erythromycin, amoxicillin‑clavulanate), anabolic steroids, oral contraceptives, antifungals like ketoconazole, and a few antipsychotics or NSAIDs—can occasionally impair bile flow and cause drug‑induced cholestasis. If you’re taking any of these or notice symptoms such as itching, dark urine, or yellowing of the skin, please discuss it promptly with your healthcare provider, who can evaluate the cause and adjust your treatment safely.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 797.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 260
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 260
+  },
+  "cost_usd": 0.000225,
+  "latency_ms": 922.0,
+  "wall_clock_ms": 6922.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 797.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-030__baseline_no_retrieval",
+  "written_at": 1798565091.4955053
+}

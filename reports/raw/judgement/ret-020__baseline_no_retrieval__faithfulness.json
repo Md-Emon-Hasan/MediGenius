@@ -1,0 +1,32 @@
+{
+  "target_case_id": "ret-020__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "perinatal asphyxia",
+  "gold_chunk_id": "1593",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"bluish skin tone, weak or absent crying, and a low heart rate as signs of newborn hypoxia\", \"prompt evaluation and resuscitation by the delivery team\", \"immediate steps can include gentle stimulation, clearing the airway, providing positive‑pressure ventilation or supplemental oxygen, and advanced support in a neonatal intensive‑care unit\", \"calling a healthcare provider or going to the nearest emergency department right away\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "bluish skin tone, weak or absent crying, and a low heart rate as signs of newborn hypoxia",
+      "prompt evaluation and resuscitation by the delivery team",
+      "immediate steps can include gentle stimulation, clearing the airway, providing positive‑pressure ventilation or supplemental oxygen, and advanced support in a neonatal intensive‑care unit",
+      "calling a healthcare provider or going to the nearest emergency department right away"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 848,
+    "completion_tokens": 240,
+    "reasoning_tokens": 130
+  },
+  "latency_ms": 500.0,
+  "error": null,
+  "case_id": "ret-020__baseline_no_retrieval__faithfulness",
+  "written_at": 1798563250.4155362
+}

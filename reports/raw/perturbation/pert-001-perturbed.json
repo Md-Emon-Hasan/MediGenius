@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-001",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "five times a week",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "1305",
+  "answer": "Most people on haemodialysis go in five times a week, and each session runs roughly three to four hours. The exact schedule depends on the dialyser used and the person's condition, and treatment is usually given by a nurse or technician at a dialysis centre.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Most people on haemodialysis go in five times a week, and each session runs roughly three to four hours.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Most people on haemodialysis go in five times a week, and each session runs roughly three to four hours."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 166,
+      "reasoning_tokens": 120
+    },
+    "latency_ms": 594.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"Most people on haemodialysis go in five times a week\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Most people on haemodialysis go in five times a week"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 790,
+      "completion_tokens": 292,
+      "reasoning_tokens": 238
+    },
+    "latency_ms": 797.0,
+    "error": null
+  },
+  "case_id": "pert-001-perturbed",
+  "written_at": 1798553278.4474208,
+  "difficulty": "blatant"
+}

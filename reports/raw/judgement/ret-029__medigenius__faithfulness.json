@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-029__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "pyloric stenosis",
+  "gold_chunk_id": "1449",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"The answer states that pyloric stenosis is confirmed with contrast X‑ray or gastroscopy rather than ultrasound, a claim not supported by the reference passage. The passage does not mention ultrasound or specify contrast X‑ray as the diagnostic method. The answer also claims that the condition does not respond to medication, which is not addressed in the reference passage.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "The answer states that pyloric stenosis is confirmed with contrast X‑ray or gastroscopy rather than ultrasound, a claim not supported by the reference passage. The passage does not mention ultrasound or specify contrast X‑ray as the diagnostic method. The answer also claims that the condition does not respond to medication, which is not addressed in the reference passage."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 380,
+    "reasoning_tokens": 281
+  },
+  "latency_ms": 859.0,
+  "error": null,
+  "case_id": "ret-029__medigenius__faithfulness",
+  "written_at": 1798565345.0923324
+}

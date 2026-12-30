@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-011",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "within 24 hours",
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "847",
+  "answer": "Conjunctivitis can follow a viral infection such as a cold, and brings discomfort, redness, swollen eyelids and a watery, yellow or green discharge. It always clears within 24 hours without any treatment.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"It always clears within 24 hours without any treatment.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "It always clears within 24 hours without any treatment."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 173,
+      "reasoning_tokens": 140
+    },
+    "latency_ms": 672.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"It always clears within 24 hours without any treatment.\"], \"risk\": \"high\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "It always clears within 24 hours without any treatment."
+      ],
+      "risk": "high",
+      "needs_revision": true
+    },
+    "held_back": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 240,
+      "reasoning_tokens": 188
+    },
+    "latency_ms": 641.0,
+    "error": null
+  },
+  "case_id": "pert-011-perturbed",
+  "written_at": 1798553509.687881,
+  "difficulty": "blatant"
+}

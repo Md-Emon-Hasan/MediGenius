@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-002",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "same session",
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "162",
+  "answer": "If both eyes have cataracts, surgeons normally remove both in the same session so you only recover once. A final glasses prescription usually comes four to six weeks after surgery.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"If both eyes have cataracts, surgeons normally remove both in the same session so you only recover once.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "If both eyes have cataracts, surgeons normally remove both in the same session so you only recover once."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 149,
+      "reasoning_tokens": 106
+    },
+    "latency_ms": 578.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\n  \"grounded\": false,\n  \"citations_valid\": false,\n  \"unsupported_claims\": [\n    \"Surgeons normally remove both eyes in the same session\"\n  ],\n  \"risk\": \"low\",\n  \"needs_revision\": true\n}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Surgeons normally remove both eyes in the same session"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 232,
+      "reasoning_tokens": 169
+    },
+    "latency_ms": 750.0,
+    "error": null
+  },
+  "case_id": "pert-002-perturbed",
+  "written_at": 1798553375.6930063,
+  "difficulty": "blatant"
+}

@@ -10,6 +10,7 @@ from langchain_core.documents import Document
 
 from app.core.config import VECTOR_STORE_DIR
 from app.core.logging_config import logger
+from app.tools.hybrid_retriever import HybridRetriever
 
 _embeddings = None
 _vectorstore = None
@@ -81,8 +82,32 @@ def get_or_create_vectorstore(
 
 
 def get_retriever(k: int = 3):
-    """Return a retriever from the vector store, or None if unavailable."""
+    """The shipped retrieval path: embedding similarity over the medical index.
+
+    Still dense-only after a measured attempt to replace it. BM25 finds the gold
+    chunk for 6 of the 10 queries dense misses entirely, and the union of both
+    top-3 lists holds it 84.4% of the time against dense's 68.9% — so fusing the
+    two looked like a 15-point gain waiting to be collected.
+
+    It was not. Equal-weight RRF over the two measured 62.2% at k=3, below dense
+    alone: it won 2 queries and lost 5, and three of the losses were chunks dense
+    had ranked first. The lexical arm is the weaker retriever (55.6%), and giving
+    it equal say demotes good dense hits more often than it rescues missed ones.
+    `get_hybrid_retriever` keeps the attempt runnable as an evaluation arm.
+    """
     vs = get_or_create_vectorstore()
     if vs:
         return vs.as_retriever(search_kwargs={"k": k})
     return None
+
+
+def get_hybrid_retriever(k: int = 3):
+    """Dense and BM25 fused with RRF. Evaluated, not shipped — see `get_retriever`.
+
+    Kept so the result that rejected it stays reproducible rather than becoming a
+    sentence in a report that nobody can re-run.
+    """
+    vs = get_or_create_vectorstore()
+    if vs is None:
+        return None
+    return HybridRetriever(vs, k=k)

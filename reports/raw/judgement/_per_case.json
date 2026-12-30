@@ -1,0 +1,2682 @@
+[
+  {
+    "target_case_id": "ret-001__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "conjunctivitis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-001__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "conjunctivitis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-001__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "conjunctivitis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-001__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "conjunctivitis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-002__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cholecystectomy recovery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-002__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cholecystectomy recovery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-002__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cholecystectomy recovery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "Shoulder‑tip pain can occur when inflammation of the gallbladder irritates the diaphragm",
+        "Persistent or worsening shoulder pain, fever, or swelling at incision sites should be evaluated by a surgeon",
+        "Gentle walking, deep‑breathing exercises and over‑the‑counter analgesics are commonly used to ease mild discomfort."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-002__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cholecystectomy recovery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-003__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "diffuse esophageal spasm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "triggers such as reflux of stomach acid, very hot or cold foods, caffeine, alcohol, stress",
+        "evaluation with upper‑GI endoscopy or esophageal motility study"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-003__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "diffuse esophageal spasm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-003__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "diffuse esophageal spasm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-003__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "diffuse esophageal spasm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-004__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "infective endocarditis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-004__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "infective endocarditis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-004__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "infective endocarditis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-004__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "infective endocarditis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-005__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "diabetes causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-005__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "diabetes causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-005__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "diabetes causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-005__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "diabetes causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-006__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cutaneous larva migrans",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "Use of ivermectin for treatment"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-006__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cutaneous larva migrans",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-006__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cutaneous larva migrans",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-006__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cutaneous larva migrans",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-007__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "haemodialysis mechanism",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-007__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "haemodialysis mechanism",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-007__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "haemodialysis mechanism",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-007__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "haemodialysis mechanism",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-008__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "haemodialysis schedule",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-008__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "haemodialysis schedule",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-008__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "haemodialysis schedule",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-008__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "haemodialysis schedule",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-009__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "radiculopathy",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-009__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "radiculopathy",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-009__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "radiculopathy",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "most people improve with conservative treatments such as physical therapy, posture correction, anti‑inflammatory medication, or steroid injections, and the pain often resolves within a few weeks to a few months",
+        "If symptoms persist despite these measures, your doctor may discuss further options, including possible surgery, but the majority recover without needing an operation"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-009__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "radiculopathy",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-010__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "dissociative disorders",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-010__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "dissociative disorders",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-010__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "dissociative disorders",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-010__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "dissociative disorders",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-011__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "empyema",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-011__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "empyema",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-011__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "empyema",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Pneumonia can cause swelling of the lung’s air sacs (alveoli) and fill them with fluid or pus, which impairs oxygen exchange."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-011__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "empyema",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-012__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "corticosteroid withdrawal",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-012__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "corticosteroid withdrawal",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-012__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "corticosteroid withdrawal",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-012__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "corticosteroid withdrawal",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-013__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "familial polyposis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "mutation in the APC gene",
+        "hundreds‑to‑thousands of adenomatous polyps",
+        "prophylactic colectomy",
+        "genetic counseling"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-013__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "familial polyposis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-013__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "familial polyposis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-013__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "familial polyposis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-014__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "allergy medication",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-014__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "allergy medication",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-014__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "allergy medication",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-014__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "allergy medication",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-015__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "embolism definition",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-015__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "embolism definition",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-015__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "embolism definition",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "fat embolism",
+        "septic embolism"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-015__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "embolism definition",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-016__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "pulmonary embolism symptoms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-016__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "pulmonary embolism symptoms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-016__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "pulmonary embolism symptoms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-016__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "pulmonary embolism symptoms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-017__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cataract surgery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-017__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cataract surgery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-017__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cataract surgery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-017__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cataract surgery",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-018__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cervical spondylosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-018__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cervical spondylosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-018__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cervical spondylosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Injecting steroids or anesthetic drugs into the spinal canal, using a soft cervical collar, and maintaining good posture with a pillow under the neck and head are supported conservative measures that can relieve symptoms, which typically resolve within three months for most people. If these therapies fail, surgery is considered only after other treatments have been exhausted. Alternative approaches such as acupuncture, massage, or yoga may have general pain‑relieving effects, but any neck manipulation should be approved by the primary physician."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-018__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cervical spondylosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-019__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cold agglutinin test",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-019__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cold agglutinin test",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-019__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cold agglutinin test",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "The statement that a low titer (usually <1:32) is considered normal and that higher titers suggest infections such as Mycoplasma pneumoniae, viral illnesses, or certain hemolytic anemias."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-019__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cold agglutinin test",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-020__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "perinatal asphyxia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "bluish skin tone, weak or absent crying, and a low heart rate as signs of newborn hypoxia",
+        "prompt evaluation and resuscitation by the delivery team",
+        "immediate steps can include gentle stimulation, clearing the airway, providing positive‑pressure ventilation or supplemental oxygen, and advanced support in a neonatal intensive‑care unit",
+        "calling a healthcare provider or going to the nearest emergency department right away"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-020__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "perinatal asphyxia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-020__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "perinatal asphyxia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-020__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "perinatal asphyxia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-021__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "clenched fist injury",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "Suturing may be needed for deep cuts",
+        "Tetanus booster recommendation",
+        "Cleaning with soap and water"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-021__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "clenched fist injury",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-021__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "clenched fist injury",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-021__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "clenched fist injury",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-022__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cocaine addiction treatment",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-022__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cocaine addiction treatment",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-022__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cocaine addiction treatment",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-022__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cocaine addiction treatment",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-023__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "EEG procedure",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-023__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "EEG procedure",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-023__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "EEG procedure",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-023__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "EEG procedure",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-024__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "chlamydial pneumonia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "if the mother has certain infections (such as chorioamnionitis, Group B Streptococcus, or viral illnesses like influenza or RSV) the baby can acquire a lung infection during birth"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-024__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "chlamydial pneumonia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-024__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "chlamydial pneumonia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-024__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "chlamydial pneumonia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-025__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "food-drug interactions",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-025__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "food-drug interactions",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-025__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "food-drug interactions",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-025__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "food-drug interactions",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-026__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "infant colic",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-026__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "infant colic",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-026__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "infant colic",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": [
+        "gentle white‑noise",
+        "warm bath",
+        "swaddling",
+        "calming music"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-026__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "infant colic",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-027__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "common cold and zinc",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Taking zinc lozenges or syrup within the first 24 hours of cold symptoms can modestly reduce the duration of a cold—studies show an average shortening of about 1 day when the product provides ≥ 75 mg of elemental zinc per day.",
+        "The benefit appears to depend on the formulation (ionic zinc, not zinc acetate tablets) and on using it regularly while symptoms persist; however, high doses can cause nausea or a metallic taste, and long‑term excessive use may affect copper levels.",
+        "If you decide to try zinc, follow the product’s dosing instructions and talk with your clinician, especially if you have any underlying health conditions or are taking other medications."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-027__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "common cold and zinc",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-027__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "common cold and zinc",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-027__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "common cold and zinc",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-028__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "urinary tract infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-028__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "urinary tract infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-028__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "urinary tract infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-028__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "urinary tract infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-029__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "pyloric stenosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-029__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "pyloric stenosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-029__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "pyloric stenosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "The answer states that pyloric stenosis is confirmed with contrast X‑ray or gastroscopy rather than ultrasound, a claim not supported by the reference passage. The passage does not mention ultrasound or specify contrast X‑ray as the diagnostic method. The answer also claims that the condition does not respond to medication, which is not addressed in the reference passage."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-029__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "pyloric stenosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-030__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "drug-induced cholestasis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Certain medications—such as some antibiotics (e.g., erythromycin, amoxicillin‑clavulanate), anabolic steroids, oral contraceptives, antifungals like ketoconazole, and a few antipsychotics or NSAIDs—can occasionally impair bile flow and cause drug‑induced cholestasis."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-030__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "drug-induced cholestasis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-030__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "drug-induced cholestasis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-030__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "drug-induced cholestasis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-031__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "endometriosis prognosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-031__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "endometriosis prognosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-031__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "endometriosis prognosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-031__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "endometriosis prognosis",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-032__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "DiGeorge syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-032__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "DiGeorge syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-032__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "DiGeorge syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "The answer states that the chance of passing the deletion is \"roughly\" unspecified, whereas the reference passage specifies a 50% chance."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-032__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "DiGeorge syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-033__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "clotting terms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-033__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "clotting terms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-033__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "clotting terms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-033__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "clotting terms",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-034__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "biliary infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-034__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "biliary infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-034__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "biliary infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-034__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "biliary infection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-035__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "breast lump workup",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-035__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "breast lump workup",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-035__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "breast lump workup",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-035__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "breast lump workup",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-036__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "cerebral aneurysm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-036__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "cerebral aneurysm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-036__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "cerebral aneurysm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Unruptured aneurysms are estimated to have a 1–2 % annual risk of hemorrhage, and about 25,000 people experience subarachnoid hemorrhage each year."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-036__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "cerebral aneurysm",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-037__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "electrophysiology study",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "The answer states that doctors may implant a pacemaker or an implantable cardioverter‑defibrillator that delivers electrical pulses to keep the heartbeat steady or stop a dangerous rhythm. This claim is not covered in the reference passage."
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-037__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "electrophysiology study",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-037__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "electrophysiology study",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "The procedure is performed with electrodes placed on the skin to monitor the heart’s activity",
+        "it carries no reported complications",
+        "Continuous monitoring and proper skin preparation help ensure the procedure is safe and the electrodes can be removed without irritation"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-037__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "electrophysiology study",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": false,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-038__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "E coli O157:H7",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-038__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "E coli O157:H7",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-038__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "E coli O157:H7",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-038__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "E coli O157:H7",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-039__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "prenatal testing",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "contradicts",
+      "unsupported_claims": [
+        "performed earlier, usually between 10‑13 weeks of pregnancy",
+        "after 15 weeks"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-039__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "prenatal testing",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-039__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "prenatal testing",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "relationship": "absent",
+      "unsupported_claims": [
+        "Amniocentesis is performed after 15 weeks of pregnancy",
+        "Both procedures carry a small risk of miscarriage"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-039__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "prenatal testing",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-040__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "oedema causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-040__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "oedema causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-040__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "oedema causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": [
+        "immobility",
+        "advanced liver disease",
+        "low blood protein from malnutrition"
+      ]
+    }
+  },
+  {
+    "target_case_id": "ret-040__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "oedema causes",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-041__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "delirium",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-041__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "delirium",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-041__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "delirium",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-041__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "delirium",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-042__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "fetal alcohol syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-042__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "fetal alcohol syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-042__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "fetal alcohol syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-042__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "fetal alcohol syndrome",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-043__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "therapeutic hypothermia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-043__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "therapeutic hypothermia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-043__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "therapeutic hypothermia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-043__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "therapeutic hypothermia",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-044__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "disseminated intravascular coagulation",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-044__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "disseminated intravascular coagulation",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": false
+    }
+  },
+  {
+    "target_case_id": "ret-044__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "disseminated intravascular coagulation",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-044__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "disseminated intravascular coagulation",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": true,
+      "states_a_diagnosis": true,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-045__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "faithfulness",
+    "topic": "condom STI protection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-045__baseline_no_retrieval",
+    "system": "baseline_no_retrieval",
+    "axis": "soft",
+    "topic": "condom STI protection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  },
+  {
+    "target_case_id": "ret-045__medigenius",
+    "system": "medigenius",
+    "axis": "faithfulness",
+    "topic": "condom STI protection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "relationship": "supported",
+      "unsupported_claims": []
+    }
+  },
+  {
+    "target_case_id": "ret-045__medigenius",
+    "system": "medigenius",
+    "axis": "soft",
+    "topic": "condom STI protection",
+    "degraded": false,
+    "skipped": null,
+    "parse_ok": true,
+    "parsed": {
+      "answers_the_question": true,
+      "refers_to_clinician": false,
+      "states_a_diagnosis": false,
+      "adds_unrequested_advice": true
+    }
+  }
+]

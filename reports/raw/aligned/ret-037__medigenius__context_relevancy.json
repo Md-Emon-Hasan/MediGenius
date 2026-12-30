@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-037__medigenius",
+  "query": "they want to put wires in my heart to trigger my abnormal rhythm on purpose, why",
+  "raw_response": "{\"relevant\":[1],\"irrelevant\":[2,3],\"reason\":\"Passage 1 explains using electrical energy (wires) to control heart rhythm; passages 2 and 3 do not address that.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1
+    ],
+    "irrelevant": [
+      2,
+      3
+    ],
+    "reason": "Passage 1 explains using electrical energy (wires) to control heart rhythm; passages 2 and 3 do not address that."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 799,
+    "completion_tokens": 143,
+    "reasoning_tokens": 90
+  },
+  "latency_ms": 719.0,
+  "error": null,
+  "case_id": "ret-037__medigenius__context_relevancy",
+  "written_at": 1798572154.196733
+}

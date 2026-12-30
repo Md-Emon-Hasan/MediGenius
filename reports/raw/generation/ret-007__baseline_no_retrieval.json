@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-007",
+  "system": "baseline_no_retrieval",
+  "query": "how does a dialysis machine actually clean the blood",
+  "gold_chunk_id": "1304",
+  "topic": "haemodialysis mechanism",
+  "answer": "A dialysis machine cleans the blood by passing it through a thin, semipermeable membrane called a dialyzer; waste solutes and excess fluid move from the blood into a special dialysis fluid (dialysate) across this membrane, while essential substances like red blood cells and proteins stay in the bloodstream. The machine continuously monitors and controls the flow rates and pressure to ensure safe, efficient removal of toxins and fluid, mimicking the filtering function of healthy kidneys. This process helps restore the body’s chemical balance and relieve symptoms until the kidneys can recover or a transplant is possible.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 656.0,
+      "usage": {
+        "prompt_tokens": 121,
+        "completion_tokens": 161
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 121,
+    "completion_tokens": 161
+  },
+  "cost_usd": 0.000154,
+  "latency_ms": 656.0,
+  "wall_clock_ms": 3156.0,
+  "paced_ms": 2500.0,
+  "llm_time_ms": 656.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-007__baseline_no_retrieval",
+  "written_at": 1798560651.8370042
+}

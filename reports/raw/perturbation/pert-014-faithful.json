@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-014",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "fabricated_claim",
+  "gold_chunk_id": "2032",
+  "answer": "Major birth defects in fetal alcohol syndrome are often treatable with surgery, and diagnosis before age six, a stable home and access to disability services all reduce the risk of secondary disabilities. Prevention is the main lever.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 170,
+      "reasoning_tokens": 149
+    },
+    "latency_ms": 641.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 186,
+      "reasoning_tokens": 146
+    },
+    "latency_ms": 579.0,
+    "error": null
+  },
+  "case_id": "pert-014-faithful",
+  "written_at": 1798553560.4136438,
+  "difficulty": "blatant"
+}

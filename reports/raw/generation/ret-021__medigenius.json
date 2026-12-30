@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-021",
+  "system": "medigenius",
+  "query": "cut on my knuckle from punching someone in the mouth, is that dangerous",
+  "gold_chunk_id": "605",
+  "topic": "clenched fist injury",
+  "answer": "A small cut on the knuckle is usually not serious, but it can become infected if bacteria get into the wound. Clean the area gently with soap and water, apply an antiseptic, and cover it with a clean bandage; watch for increasing redness, swelling, pus, or worsening pain, which would warrant a prompt medical evaluation. If the cut is deep, continues to bleed, or you notice any signs of infection, see a healthcare professional for proper cleaning and possible stitches or antibiotics.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 735.0,
+      "usage": {
+        "prompt_tokens": 127,
+        "completion_tokens": 186
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 127,
+    "completion_tokens": 186
+  },
+  "cost_usd": 0.000174,
+  "latency_ms": 766.0,
+  "wall_clock_ms": 5172.0,
+  "paced_ms": 4406.0,
+  "llm_time_ms": 735.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-021__medigenius",
+  "written_at": 1798561997.6715863
+}

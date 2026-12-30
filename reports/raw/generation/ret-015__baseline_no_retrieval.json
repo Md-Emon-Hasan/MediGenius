@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-015",
+  "system": "baseline_no_retrieval",
+  "query": "what is an embolism and what are the different kinds",
+  "gold_chunk_id": "1616",
+  "topic": "embolism definition",
+  "answer": "An embolism is a blockage of a blood vessel caused by a material—called an embolus—that travels through the bloodstream from another part of the body and becomes lodged in a smaller vessel, interrupting blood flow. The most common types include **pulmonary embolism** (a clot in the lung arteries), **cerebral (or brain) embolism** leading to stroke, **arterial embolism** affecting limbs or organs, and **fat, air, or amniotic fluid emboli**, which are less common but can be serious. If you have any concerns or symptoms such as sudden shortness of breath, chest pain, or neurological changes, please seek medical attention promptly.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 610.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 191
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 191
+  },
+  "cost_usd": 0.000176,
+  "latency_ms": 719.0,
+  "wall_clock_ms": 6719.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 610.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-015__baseline_no_retrieval",
+  "written_at": 1798560938.5683923
+}

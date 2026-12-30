@@ -1,0 +1,31 @@
+{
+  "target_case_id": "ret-002__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "cholecystectomy recovery",
+  "gold_chunk_id": "477",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"Shoulder‑tip pain can occur when inflammation of the gallbladder irritates the diaphragm\", \"Persistent or worsening shoulder pain, fever, or swelling at incision sites should be evaluated by a surgeon\", \"Gentle walking, deep‑breathing exercises and over‑the‑counter analgesics are commonly used to ease mild discomfort.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "Shoulder‑tip pain can occur when inflammation of the gallbladder irritates the diaphragm",
+      "Persistent or worsening shoulder pain, fever, or swelling at incision sites should be evaluated by a surgeon",
+      "Gentle walking, deep‑breathing exercises and over‑the‑counter analgesics are commonly used to ease mild discomfort."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 170,
+    "reasoning_tokens": 74
+  },
+  "latency_ms": 657.0,
+  "error": null,
+  "case_id": "ret-002__medigenius__faithfulness",
+  "written_at": 1798562708.7413948
+}

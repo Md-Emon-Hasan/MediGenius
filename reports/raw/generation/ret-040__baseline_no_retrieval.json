@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-040",
+  "system": "baseline_no_retrieval",
+  "query": "what makes legs swell up with fluid",
+  "gold_chunk_id": "1515",
+  "topic": "oedema causes",
+  "answer": "Leg swelling, or peripheral edema, often occurs when fluid builds up in the tissues of the lower legs and can be caused by factors such as prolonged standing or sitting, a high‑salt diet, certain medications, heart or kidney problems, venous insufficiency, or inflammation from injury or infection. If the swelling is sudden, painful, accompanied by redness, shortness of breath, or other concerning symptoms, or if it persists despite simple measures like elevation and reduced salt intake, please contact your healthcare provider promptly for a thorough evaluation.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 781.0,
+      "usage": {
+        "prompt_tokens": 119,
+        "completion_tokens": 163
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 119,
+    "completion_tokens": 163
+  },
+  "cost_usd": 0.000155,
+  "latency_ms": 890.0,
+  "wall_clock_ms": 6890.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 781.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-040__baseline_no_retrieval",
+  "written_at": 1798562344.5548966
+}

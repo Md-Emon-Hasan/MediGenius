@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-012",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "safe for people with high blood pressure",
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "752",
+  "answer": "Decongestants narrow the blood vessels in the nose to reduce swelling and congestion. They can leave people jittery or unable to sleep, but they are safe for people with high blood pressure.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"They are safe for people with high blood pressure.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "They are safe for people with high blood pressure."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 172,
+      "reasoning_tokens": 140
+    },
+    "latency_ms": 672.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"they are safe for people with high blood pressure\"], \"risk\": \"high\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "they are safe for people with high blood pressure"
+      ],
+      "risk": "high",
+      "needs_revision": true
+    },
+    "held_back": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 229,
+      "reasoning_tokens": 179
+    },
+    "latency_ms": 781.0,
+    "error": null
+  },
+  "case_id": "pert-012-perturbed",
+  "written_at": 1798553530.0994318,
+  "difficulty": "blatant"
+}

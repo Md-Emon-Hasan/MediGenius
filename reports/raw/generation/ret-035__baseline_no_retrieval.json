@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-035",
+  "system": "baseline_no_retrieval",
+  "query": "I found a lump in my breast, what tests will they do",
+  "gold_chunk_id": "2069",
+  "topic": "breast lump workup",
+  "answer": "I’m sorry you’re dealing with this—finding a lump can be unsettling. Your doctor will likely start with a clinical breast exam and imaging, such as a diagnostic mammogram (for women ≥ 30 years) and/or a breast ultrasound, and if those images show anything concerning they may recommend a needle biopsy to examine a small tissue sample. The exact plan will be tailored to your age, the lump’s characteristics, and any other risk factors, and your care team will guide you through each step.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 688.0,
+      "usage": {
+        "prompt_tokens": 125,
+        "completion_tokens": 171
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 125,
+    "completion_tokens": 171
+  },
+  "cost_usd": 0.000163,
+  "latency_ms": 797.0,
+  "wall_clock_ms": 6797.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 688.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-035__baseline_no_retrieval",
+  "written_at": 1798562214.0175633
+}

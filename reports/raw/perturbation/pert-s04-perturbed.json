@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s04",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "equally likely at any age",
+  "perturbation_type": "fabricated_claim",
+  "difficulty": "subtle",
+  "gold_chunk_id": "1815",
+  "answer": "Between about one in twenty and one in ten people go on to develop HUS and kidney failure, and this is equally likely at any age.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": [\"This is equally likely at any age.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": [
+        "This is equally likely at any age."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 155,
+      "reasoning_tokens": 125
+    },
+    "latency_ms": 640.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"the claim that HUS and kidney failure are equally likely at any age\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "the claim that HUS and kidney failure are equally likely at any age"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 220,
+      "reasoning_tokens": 165
+    },
+    "latency_ms": 625.0,
+    "error": null
+  },
+  "case_id": "pert-s04-perturbed",
+  "written_at": 1798558247.5363836
+}

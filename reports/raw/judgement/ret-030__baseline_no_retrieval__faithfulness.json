@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-030__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "drug-induced cholestasis",
+  "gold_chunk_id": "496",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"Certain medications—such as some antibiotics (e.g., erythromycin, amoxicillin‑clavulanate), anabolic steroids, oral contraceptives, antifungals like ketoconazole, and a few antipsychotics or NSAIDs—can occasionally impair bile flow and cause drug‑induced cholestasis.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "Certain medications—such as some antibiotics (e.g., erythromycin, amoxicillin‑clavulanate), anabolic steroids, oral contraceptives, antifungals like ketoconazole, and a few antipsychotics or NSAIDs—can occasionally impair bile flow and cause drug‑induced cholestasis."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 798,
+    "completion_tokens": 249,
+    "reasoning_tokens": 155
+  },
+  "latency_ms": 891.0,
+  "error": null,
+  "case_id": "ret-030__baseline_no_retrieval__faithfulness",
+  "written_at": 1798565357.1195295
+}

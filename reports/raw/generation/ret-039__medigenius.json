@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-039",
+  "system": "medigenius",
+  "query": "what is the difference between amniocentesis and chorionic villus sampling",
+  "gold_chunk_id": "1002",
+  "topic": "prenatal testing",
+  "answer": "Amniocentesis and chorionic villus sampling (CVS) are both prenatal tests that look for genetic or chromosomal conditions, but they differ in timing and the tissue they sample. CVS is performed earlier—usually between 10‑13 weeks of pregnancy—and examines a small piece of placental tissue, while amniocentesis is done later, typically after 15 weeks, by withdrawing a sample of the amniotic fluid that surrounds the fetus. Both procedures carry a small risk of miscarriage, so your provider can help you weigh the benefits and risks based on your specific situation.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 656.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 174
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 174
+  },
+  "cost_usd": 0.000166,
+  "latency_ms": 1016.0,
+  "wall_clock_ms": 7016.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 656.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-039__medigenius",
+  "written_at": 1798562305.3589702
+}

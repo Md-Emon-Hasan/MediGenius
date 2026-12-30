@@ -1,0 +1,25 @@
+{
+  "metric": "noise_sensitivity",
+  "target_case_id": "ret-037__medigenius",
+  "query": "they want to put wires in my heart to trigger my abnormal rhythm on purpose, why",
+  "raw_response": "{\"used_irrelevant_material\": true, \"still_correct\": false, \"borrowed_claims\": [\"electrodes placed on the skin to monitor the heart’s activity\", \"no reported complications\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "used_irrelevant_material": true,
+    "still_correct": false,
+    "borrowed_claims": [
+      "electrodes placed on the skin to monitor the heart’s activity",
+      "no reported complications"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 174,
+    "reasoning_tokens": 123
+  },
+  "latency_ms": 828.0,
+  "error": null,
+  "case_id": "ret-037__medigenius__noise_sensitivity",
+  "written_at": 1798572160.2976918
+}

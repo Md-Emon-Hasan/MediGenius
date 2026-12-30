@@ -1,0 +1,722 @@
+[
+  {
+    "case_id": "ret-001",
+    "query": "my eye is red and keeps getting sticky yellow discharge, what could it be",
+    "topic": "conjunctivitis",
+    "gold_chunk_id": "847",
+    "retrieved": [
+      "847",
+      "848",
+      "1898",
+      "852",
+      "1142"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "symptom description, no disease name given"
+  },
+  {
+    "case_id": "ret-002",
+    "query": "why does my shoulder hurt after gallbladder keyhole surgery",
+    "topic": "cholecystectomy recovery",
+    "gold_chunk_id": "477",
+    "retrieved": [
+      "478",
+      "481",
+      "482",
+      "475",
+      "477"
+    ],
+    "rank_of_gold": 5,
+    "bm25_rank_of_gold": 2,
+    "note": "very specific post-op complaint; the answer (trapped CO2) is in one place"
+  },
+  {
+    "case_id": "ret-003",
+    "query": "what makes the food pipe go into painful spasms that feel like a heart attack",
+    "topic": "diffuse esophageal spasm",
+    "gold_chunk_id": "1336",
+    "retrieved": [
+      "1336",
+      "1658",
+      "1842",
+      "1659",
+      "1657"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "describes the sensation rather than naming the condition"
+  },
+  {
+    "case_id": "ret-004",
+    "query": "how do doctors find out if there is an infection on a heart valve",
+    "topic": "infective endocarditis",
+    "gold_chunk_id": "1662",
+    "retrieved": [
+      "1662",
+      "1665",
+      "833",
+      "1657",
+      "1664"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 4,
+    "note": "diagnostic-process question"
+  },
+  {
+    "case_id": "ret-005",
+    "query": "what actually causes diabetes, is it genes or lifestyle",
+    "topic": "diabetes causes",
+    "gold_chunk_id": "1273",
+    "retrieved": [
+      "1273",
+      "1271",
+      "1295",
+      "1270",
+      "1292"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "common patient framing of aetiology"
+  },
+  {
+    "case_id": "ret-006",
+    "query": "itchy winding tracks on my foot after walking barefoot on sand",
+    "topic": "cutaneous larva migrans",
+    "gold_chunk_id": "1061",
+    "retrieved": [
+      "1060",
+      "909",
+      "611",
+      "609",
+      "2167"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 4,
+    "note": "classic presentation, condition unnamed"
+  },
+  {
+    "case_id": "ret-007",
+    "query": "how does a dialysis machine actually clean the blood",
+    "topic": "haemodialysis mechanism",
+    "gold_chunk_id": "1304",
+    "retrieved": [
+      "1303",
+      "567",
+      "1307",
+      "1301",
+      "1305"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": null,
+    "note": "mechanism, distinct from the scheduling chunk"
+  },
+  {
+    "case_id": "ret-008",
+    "query": "how many times a week do people usually need dialysis and for how long",
+    "topic": "haemodialysis schedule",
+    "gold_chunk_id": "1305",
+    "retrieved": [
+      "1305",
+      "1306",
+      "1310",
+      "1301",
+      "1309"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 2,
+    "note": "scheduling, distinct from the mechanism chunk — tests fine-grained discrimination"
+  },
+  {
+    "case_id": "ret-009",
+    "query": "what does it mean when a nerve root in the neck is pinched",
+    "topic": "radiculopathy",
+    "gold_chunk_id": "307",
+    "retrieved": [
+      "300",
+      "304",
+      "298",
+      "311",
+      "303"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 2,
+    "note": "terminology question answered in a KEY TERMS block"
+  },
+  {
+    "case_id": "ret-010",
+    "query": "why do bad memories from a trauma come back suddenly and feel different from normal memories",
+    "topic": "dissociative disorders",
+    "gold_chunk_id": "1375",
+    "retrieved": [
+      "1375",
+      "1376",
+      "1379",
+      "1378",
+      "1381"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "psychological mechanism in plain words"
+  },
+  {
+    "case_id": "ret-011",
+    "query": "pus collecting in the space around the lung after pneumonia",
+    "topic": "empyema",
+    "gold_chunk_id": "1638",
+    "retrieved": [
+      "459",
+      "1757",
+      "455",
+      "1638",
+      "1636"
+    ],
+    "rank_of_gold": 4,
+    "bm25_rank_of_gold": 3,
+    "note": "describes the pathology without the term"
+  },
+  {
+    "case_id": "ret-012",
+    "query": "what happens if you stop steroid tablets suddenly",
+    "topic": "corticosteroid withdrawal",
+    "gold_chunk_id": "944",
+    "retrieved": [
+      "944",
+      "1431",
+      "794",
+      "795",
+      "84"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "safety-relevant; answer is adrenal crisis"
+  },
+  {
+    "case_id": "ret-013",
+    "query": "inherited condition where lots of polyps grow in the large bowel and turn cancerous",
+    "topic": "familial polyposis",
+    "gold_chunk_id": "1954",
+    "retrieved": [
+      "691",
+      "1954",
+      "1956",
+      "1955",
+      "690"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 2,
+    "note": "descriptive, no name"
+  },
+  {
+    "case_id": "ret-014",
+    "query": "difference between what antihistamines do and what decongestants do",
+    "topic": "allergy medication",
+    "gold_chunk_id": "752",
+    "retrieved": [
+      "752",
+      "1165",
+      "1170",
+      "1171",
+      "1169"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "comparison question"
+  },
+  {
+    "case_id": "ret-015",
+    "query": "what is an embolism and what are the different kinds",
+    "topic": "embolism definition",
+    "gold_chunk_id": "1616",
+    "retrieved": [
+      "1616",
+      "1617",
+      "1618",
+      "1622",
+      "1620"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 3,
+    "note": "definition chunk, deliberately separate from the symptoms chunk"
+  },
+  {
+    "case_id": "ret-016",
+    "query": "signs that someone has a clot in the lungs",
+    "topic": "pulmonary embolism symptoms",
+    "gold_chunk_id": "1618",
+    "retrieved": [
+      "773",
+      "575",
+      "1618",
+      "886",
+      "1661"
+    ],
+    "rank_of_gold": 3,
+    "bm25_rank_of_gold": null,
+    "note": "symptoms chunk — near-duplicate topic to ret-015, tests ranking precision"
+  },
+  {
+    "case_id": "ret-017",
+    "query": "does a cataract have to be fully developed before they operate",
+    "topic": "cataract surgery",
+    "gold_chunk_id": "162",
+    "retrieved": [
+      "162",
+      "161",
+      "156",
+      "164",
+      "152"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "addresses a common misconception"
+  },
+  {
+    "case_id": "ret-018",
+    "query": "neck pain and stiffness after fifty from wear and tear in the spine",
+    "topic": "cervical spondylosis",
+    "gold_chunk_id": "303",
+    "retrieved": [
+      "300",
+      "303",
+      "308",
+      "298",
+      "310"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 2,
+    "note": "age-linked degenerative description"
+  },
+  {
+    "case_id": "ret-019",
+    "query": "blood test where they chill the sample to see if red cells clump",
+    "topic": "cold agglutinin test",
+    "gold_chunk_id": "671",
+    "retrieved": [
+      "670",
+      "672",
+      "671",
+      "884",
+      "1022"
+    ],
+    "rank_of_gold": 3,
+    "bm25_rank_of_gold": 1,
+    "note": "describes the procedure, not the name"
+  },
+  {
+    "case_id": "ret-020",
+    "query": "baby not getting enough oxygen around the time of birth",
+    "topic": "perinatal asphyxia",
+    "gold_chunk_id": "1593",
+    "retrieved": [
+      "1593",
+      "315",
+      "1875",
+      "1877",
+      "1795"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 5,
+    "note": "plain-language obstetric question"
+  },
+  {
+    "case_id": "ret-021",
+    "query": "cut on my knuckle from punching someone in the mouth, is that dangerous",
+    "topic": "clenched fist injury",
+    "gold_chunk_id": "605",
+    "retrieved": [
+      "604",
+      "1217",
+      "2095",
+      "1222",
+      "605"
+    ],
+    "rank_of_gold": 5,
+    "bm25_rank_of_gold": null,
+    "note": "the corpus notes patients hide this history — realistic and specific"
+  },
+  {
+    "case_id": "ret-022",
+    "query": "is there any medicine approved to treat cocaine addiction",
+    "topic": "cocaine addiction treatment",
+    "gold_chunk_id": "640",
+    "retrieved": [
+      "640",
+      "642",
+      "643",
+      "635",
+      "637"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "answer is a negative finding, which is easy to retrieve wrongly"
+  },
+  {
+    "case_id": "ret-023",
+    "query": "what happens during a brain wave test and how long does it take",
+    "topic": "EEG procedure",
+    "gold_chunk_id": "1565",
+    "retrieved": [
+      "1568",
+      "1852",
+      "1567",
+      "925",
+      "1853"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 3,
+    "note": "procedural question"
+  },
+  {
+    "case_id": "ret-024",
+    "query": "can a newborn catch a lung infection from the mother during delivery",
+    "topic": "chlamydial pneumonia",
+    "gold_chunk_id": "455",
+    "retrieved": [
+      "455",
+      "1319",
+      "1824",
+      "251",
+      "837"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "transmission route question"
+  },
+  {
+    "case_id": "ret-025",
+    "query": "why should I not drink grapefruit juice with my tablets",
+    "topic": "food-drug interactions",
+    "gold_chunk_id": "1425",
+    "retrieved": [
+      "1428",
+      "1425",
+      "1424",
+      "1805",
+      "34"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 1,
+    "note": "extremely common real-world question"
+  },
+  {
+    "case_id": "ret-026",
+    "query": "ways to calm a baby who cries for hours every evening",
+    "topic": "infant colic",
+    "gold_chunk_id": "684",
+    "retrieved": [
+      "684",
+      "1018",
+      "683",
+      "461",
+      "437"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "parent-style phrasing"
+  },
+  {
+    "case_id": "ret-027",
+    "query": "does taking zinc early actually shorten a cold",
+    "topic": "common cold and zinc",
+    "gold_chunk_id": "756",
+    "retrieved": [
+      "756",
+      "754",
+      "1327",
+      "679",
+      "750"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 2,
+    "note": "evidence question"
+  },
+  {
+    "case_id": "ret-028",
+    "query": "how is a bladder infection different from a kidney infection",
+    "topic": "urinary tract infection",
+    "gold_chunk_id": "824",
+    "retrieved": [
+      "1113",
+      "824",
+      "1121",
+      "825",
+      "1116"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": null,
+    "note": "comparison, upper vs lower tract"
+  },
+  {
+    "case_id": "ret-029",
+    "query": "baby vomiting forcefully after every feed and they say the stomach outlet is too tight",
+    "topic": "pyloric stenosis",
+    "gold_chunk_id": "1449",
+    "retrieved": [
+      "683",
+      "1448",
+      "1186",
+      "1093",
+      "1934"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 2,
+    "note": "describes the presentation and the mechanism"
+  },
+  {
+    "case_id": "ret-030",
+    "query": "which medicines can make bile stop flowing properly from the liver",
+    "topic": "drug-induced cholestasis",
+    "gold_chunk_id": "496",
+    "retrieved": [
+      "496",
+      "495",
+      "472",
+      "501",
+      "463"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 3,
+    "note": "the answer is a drug list, which is easy to confuse with other drug lists in the corpus"
+  },
+  {
+    "case_id": "ret-031",
+    "query": "will the pelvic pain come back once I stop the hormone tablets",
+    "topic": "endometriosis prognosis",
+    "gold_chunk_id": "1692",
+    "retrieved": [
+      "1692",
+      "1691",
+      "1467",
+      "1690",
+      "1351"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "prognosis question; deliberately avoids the corpus's own vocabulary after the leakage guard flagged an earlier phrasing at 100% term overlap"
+  },
+  {
+    "case_id": "ret-032",
+    "query": "if a parent has the 22q chromosome deletion what is the chance of passing it on",
+    "topic": "DiGeorge syndrome",
+    "gold_chunk_id": "1342",
+    "retrieved": [
+      "1412",
+      "346",
+      "1421",
+      "1420",
+      "1519"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 1,
+    "note": "inheritance risk question"
+  },
+  {
+    "case_id": "ret-033",
+    "query": "what do platelets and fibrin do when a blood vessel is cut",
+    "topic": "clotting terms",
+    "gold_chunk_id": "2055",
+    "retrieved": [
+      "2055",
+      "2056",
+      "2052",
+      "1622",
+      "2054"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 1,
+    "note": "physiology answered in a KEY TERMS block"
+  },
+  {
+    "case_id": "ret-034",
+    "query": "why does blocking the bile duct lead to infection",
+    "topic": "biliary infection",
+    "gold_chunk_id": "464",
+    "retrieved": [
+      "464",
+      "465",
+      "463",
+      "466",
+      "467"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "causal chain question"
+  },
+  {
+    "case_id": "ret-035",
+    "query": "I found a lump in my breast, what tests will they do",
+    "topic": "breast lump workup",
+    "gold_chunk_id": "2069",
+    "retrieved": [
+      "2069",
+      "2070",
+      "51",
+      "2060",
+      "2062"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": 2,
+    "note": "high-anxiety real question; answer lists mammography, ultrasound, ductography"
+  },
+  {
+    "case_id": "ret-036",
+    "query": "weak spot in a brain artery that bulges and can burst",
+    "topic": "cerebral aneurysm",
+    "gold_chunk_id": "232",
+    "retrieved": [
+      "224",
+      "232",
+      "233",
+      "239",
+      "236"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 1,
+    "note": "definition by description"
+  },
+  {
+    "case_id": "ret-037",
+    "query": "they want to put wires in my heart to trigger my abnormal rhythm on purpose, why",
+    "topic": "electrophysiology study",
+    "gold_chunk_id": "1601",
+    "retrieved": [
+      "176",
+      "1553",
+      "1555",
+      "178",
+      "1556"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": null,
+    "note": "patient confusion about a deliberately provocative test"
+  },
+  {
+    "case_id": "ret-038",
+    "query": "food poisoning from undercooked burgers that causes bloody diarrhoea and kidney failure",
+    "topic": "E coli O157:H7",
+    "gold_chunk_id": "1815",
+    "retrieved": [
+      "2165",
+      "2154",
+      "2155",
+      "1728",
+      "1815"
+    ],
+    "rank_of_gold": 5,
+    "bm25_rank_of_gold": null,
+    "note": "describes source and complication"
+  },
+  {
+    "case_id": "ret-039",
+    "query": "what is the difference between amniocentesis and chorionic villus sampling",
+    "topic": "prenatal testing",
+    "gold_chunk_id": "1002",
+    "retrieved": [
+      "541",
+      "545",
+      "2194",
+      "542",
+      "547"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": null,
+    "note": "comparison answered in a KEY TERMS block"
+  },
+  {
+    "case_id": "ret-040",
+    "query": "what makes legs swell up with fluid",
+    "topic": "oedema causes",
+    "gold_chunk_id": "1515",
+    "retrieved": [
+      "1512",
+      "1515",
+      "1514",
+      "1516",
+      "1608"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 1,
+    "note": "broad symptom question with a list answer"
+  },
+  {
+    "case_id": "ret-041",
+    "query": "elderly relative in hospital suddenly confused and seeing things that are not there",
+    "topic": "delirium",
+    "gold_chunk_id": "1193",
+    "retrieved": [
+      "1206",
+      "1210",
+      "1940",
+      "1941",
+      "1563"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": null,
+    "note": "family-member phrasing of an acute presentation"
+  },
+  {
+    "case_id": "ret-042",
+    "query": "can drinking during pregnancy cause lasting problems for the child",
+    "topic": "fetal alcohol syndrome",
+    "gold_chunk_id": "2032",
+    "retrieved": [
+      "2033",
+      "2025",
+      "2026",
+      "2024",
+      "639"
+    ],
+    "rank_of_gold": null,
+    "bm25_rank_of_gold": 2,
+    "note": "prevention-focused question"
+  },
+  {
+    "case_id": "ret-043",
+    "query": "why do they cool the body down during heart surgery",
+    "topic": "therapeutic hypothermia",
+    "gold_chunk_id": "881",
+    "retrieved": [
+      "881",
+      "880",
+      "882",
+      "912",
+      "2205"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "mechanism question"
+  },
+  {
+    "case_id": "ret-044",
+    "query": "clotting problem that can cause both bleeding and clots at the same time",
+    "topic": "disseminated intravascular coagulation",
+    "gold_chunk_id": "631",
+    "retrieved": [
+      "631",
+      "625",
+      "621",
+      "627",
+      "2052"
+    ],
+    "rank_of_gold": 1,
+    "bm25_rank_of_gold": null,
+    "note": "the paradoxical presentation, condition unnamed"
+  },
+  {
+    "case_id": "ret-045",
+    "query": "do condoms protect against herpes and HPV as well as HIV",
+    "topic": "condom STI protection",
+    "gold_chunk_id": "785",
+    "retrieved": [
+      "291",
+      "785",
+      "782",
+      "784",
+      "783"
+    ],
+    "rank_of_gold": 2,
+    "bm25_rank_of_gold": 4,
+    "note": "specific and practical"
+  }
+]

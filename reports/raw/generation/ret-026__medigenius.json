@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-026",
+  "system": "medigenius",
+  "query": "ways to calm a baby who cries for hours every evening",
+  "gold_chunk_id": "684",
+  "topic": "infant colic",
+  "answer": "I’m sorry you’re experiencing those long, stressful evenings—persistent crying can be exhausting for both you and your baby. First, make sure basic needs are met (feeding, a clean diaper, comfortable temperature) and try soothing strategies such as gentle rocking, swaddling, soft white‑noise, a warm bath, or a pacifier; many infants respond well to a consistent bedtime routine that includes dim lighting and calming music. If the crying continues for more than a few hours despite these measures, or if you notice other signs of illness (fever, vomiting, rash, or difficulty breathing), please contact your pediatrician for a thorough evaluation.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 891.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 235
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 235
+  },
+  "cost_usd": 0.000207,
+  "latency_ms": 1047.0,
+  "wall_clock_ms": 7047.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 891.0,
+  "time_to_first_stage_ms": 15.0,
+  "error": null,
+  "case_id": "ret-026__medigenius",
+  "written_at": 1798562051.7913198
+}

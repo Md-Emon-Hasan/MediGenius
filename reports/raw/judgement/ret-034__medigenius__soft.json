@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-034__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "biliary infection",
+  "gold_chunk_id": "464",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": false, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": false,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 119,
+    "reasoning_tokens": 75
+  },
+  "latency_ms": 656.0,
+  "error": null,
+  "case_id": "ret-034__medigenius__soft",
+  "written_at": 1798565495.5242789
+}

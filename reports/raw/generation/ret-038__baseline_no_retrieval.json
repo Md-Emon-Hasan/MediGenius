@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-038",
+  "system": "baseline_no_retrieval",
+  "query": "food poisoning from undercooked burgers that causes bloody diarrhoea and kidney failure",
+  "gold_chunk_id": "1815",
+  "topic": "E coli O157:H7",
+  "answer": "I’m really sorry you’re going through this—bloody diarrhea and signs of kidney trouble after eating undercooked burgers can be a medical emergency, often caused by a toxin‑producing E. coli infection. Please seek emergency care right away so you can receive IV fluids, close monitoring of kidney function, and the appropriate supportive treatment; avoid taking any antibiotics or anti‑diarrheal medicines until a clinician evaluates you. If you can, bring any leftover food or packaging with you, as it can help the medical team identify the source.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 469.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 196
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 196
+  },
+  "cost_usd": 0.000181,
+  "latency_ms": 578.0,
+  "wall_clock_ms": 6578.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 469.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-038__baseline_no_retrieval",
+  "written_at": 1798562298.30129
+}

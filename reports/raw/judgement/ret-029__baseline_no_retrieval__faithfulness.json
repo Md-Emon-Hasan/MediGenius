@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-029__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "pyloric stenosis",
+  "gold_chunk_id": "1449",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 877,
+    "completion_tokens": 125,
+    "reasoning_tokens": 98
+  },
+  "latency_ms": 609.0,
+  "error": null,
+  "case_id": "ret-029__baseline_no_retrieval__faithfulness",
+  "written_at": 1798565332.8312438
+}

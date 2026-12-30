@@ -1,0 +1,50 @@
+{
+  "golden_id": "pert-005",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "684",
+  "answer": "Rocking, swaddling and motion often settle a colicky baby. Call a doctor if the baby develops a rectal temperature above 101°F, cries for more than four hours, vomits, or has black or bloody stools.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": [\"swaddling\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": [
+        "swaddling"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 722,
+      "completion_tokens": 283,
+      "reasoning_tokens": 258
+    },
+    "latency_ms": 750.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 797,
+      "completion_tokens": 151,
+      "reasoning_tokens": 111
+    },
+    "latency_ms": 454.0,
+    "error": null
+  },
+  "case_id": "pert-005-faithful",
+  "written_at": 1798553395.410099,
+  "difficulty": "blatant"
+}

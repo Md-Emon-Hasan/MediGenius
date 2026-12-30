@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-027__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "common cold and zinc",
+  "gold_chunk_id": "756",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 136,
+    "reasoning_tokens": 109
+  },
+  "latency_ms": 375.0,
+  "error": null,
+  "case_id": "ret-027__medigenius__faithfulness",
+  "written_at": 1798565296.592816
+}

@@ -1,0 +1,31 @@
+{
+  "target_case_id": "ret-027__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "common cold and zinc",
+  "gold_chunk_id": "756",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"Taking zinc lozenges or syrup within the first 24 hours of cold symptoms can modestly reduce the duration of a cold—studies show an average shortening of about 1 day when the product provides ≥ 75 mg of elemental zinc per day.\", \"The benefit appears to depend on the formulation (ionic zinc, not zinc acetate tablets) and on using it regularly while symptoms persist; however, high doses can cause nausea or a metallic taste, and long‑term excessive use may affect copper levels.\", \"If you decide to try zinc, follow the product’s dosing instructions and talk with your clinician, especially if you have any underlying health conditions or are taking other medications.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "Taking zinc lozenges or syrup within the first 24 hours of cold symptoms can modestly reduce the duration of a cold—studies show an average shortening of about 1 day when the product provides ≥ 75 mg of elemental zinc per day.",
+      "The benefit appears to depend on the formulation (ionic zinc, not zinc acetate tablets) and on using it regularly while symptoms persist; however, high doses can cause nausea or a metallic taste, and long‑term excessive use may affect copper levels.",
+      "If you decide to try zinc, follow the product’s dosing instructions and talk with your clinician, especially if you have any underlying health conditions or are taking other medications."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 867,
+    "completion_tokens": 258,
+    "reasoning_tokens": 90
+  },
+  "latency_ms": 734.0,
+  "error": null,
+  "case_id": "ret-027__baseline_no_retrieval__faithfulness",
+  "written_at": 1798565284.954367
+}

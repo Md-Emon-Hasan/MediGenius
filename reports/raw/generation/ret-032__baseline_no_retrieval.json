@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-032",
+  "system": "baseline_no_retrieval",
+  "query": "if a parent has the 22q chromosome deletion what is the chance of passing it on",
+  "gold_chunk_id": "1342",
+  "topic": "DiGeorge syndrome",
+  "answer": "A parent who carries a deletion on chromosome 22 (such as the 22q11.2 deletion) passes that genetic change to each child with roughly a 50 % chance, because the deletion behaves like an autosomal‑dominant trait. The exact risk can vary slightly depending on the size and location of the deletion and whether any mosaicism is present, so a genetics specialist can provide personalized counseling and discuss options for prenatal or pre‑implantation testing. If you have concerns, please consider arranging a visit with a genetic counselor who can guide you through the next steps.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 1235.0,
+      "usage": {
+        "prompt_tokens": 130,
+        "completion_tokens": 230
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 130,
+    "completion_tokens": 230
+  },
+  "cost_usd": 0.000206,
+  "latency_ms": 1360.0,
+  "wall_clock_ms": 7360.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 1235.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-032__baseline_no_retrieval",
+  "written_at": 1798562136.6987705
+}

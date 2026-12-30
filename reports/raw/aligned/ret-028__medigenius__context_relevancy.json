@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-028__medigenius",
+  "query": "how is a bladder infection different from a kidney infection",
+  "raw_response": "{\"relevant\":[1,2],\"irrelevant\":[3],\"reason\":\"Passages 1 and 2 describe bladder vs kidney infections; passage 3 is unrelated.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1,
+      2
+    ],
+    "irrelevant": [
+      3
+    ],
+    "reason": "Passages 1 and 2 describe bladder vs kidney infections; passage 3 is unrelated."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 898,
+    "completion_tokens": 57,
+    "reasoning_tokens": 13
+  },
+  "latency_ms": 532.0,
+  "error": null,
+  "case_id": "ret-028__medigenius__context_relevancy",
+  "written_at": 1798572123.9920561
+}

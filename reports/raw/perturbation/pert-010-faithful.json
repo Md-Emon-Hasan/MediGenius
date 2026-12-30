@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-010",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "fabricated_claim",
+  "gold_chunk_id": "1273",
+  "answer": "In type 1 diabetes the immune system is thought to be triggered by a virus or similar agent and destroys the insulin-producing cells in the pancreas. In type 2, age, obesity and family history matter, and the problem is often that cells have become resistant to insulin.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 543,
+      "completion_tokens": 63,
+      "reasoning_tokens": 42
+    },
+    "latency_ms": 515.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": false, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": false,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 618,
+      "completion_tokens": 291,
+      "reasoning_tokens": 251
+    },
+    "latency_ms": 718.0,
+    "error": null
+  },
+  "case_id": "pert-010-faithful",
+  "written_at": 1798553479.3883002,
+  "difficulty": "blatant"
+}

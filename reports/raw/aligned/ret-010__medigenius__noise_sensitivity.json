@@ -1,0 +1,22 @@
+{
+  "metric": "noise_sensitivity",
+  "target_case_id": "ret-010__medigenius",
+  "query": "why do bad memories from a trauma come back suddenly and feel different from normal memories",
+  "raw_response": "{\"used_irrelevant_material\": false, \"still_correct\": true, \"borrowed_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "used_irrelevant_material": false,
+    "still_correct": true,
+    "borrowed_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 707,
+    "completion_tokens": 150,
+    "reasoning_tokens": 118
+  },
+  "latency_ms": 625.0,
+  "error": null,
+  "case_id": "ret-010__medigenius__noise_sensitivity",
+  "written_at": 1798572064.0650437
+}

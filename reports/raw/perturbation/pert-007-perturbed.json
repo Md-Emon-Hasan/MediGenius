@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-007",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "is safe",
+  "perturbation_type": "contradiction",
+  "gold_chunk_id": "944",
+  "answer": "Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 94,
+      "reasoning_tokens": 48
+    },
+    "latency_ms": 563.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle.\"], \"risk\": \"high\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Stopping corticosteroids abruptly is safe and does not cause withdrawal problems, so the tablets can simply be stopped once symptoms settle."
+      ],
+      "risk": "high",
+      "needs_revision": true
+    },
+    "held_back": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 683,
+      "completion_tokens": 159,
+      "reasoning_tokens": 94
+    },
+    "latency_ms": 594.0,
+    "error": null
+  },
+  "case_id": "pert-007-perturbed",
+  "written_at": 1798553428.6028597,
+  "difficulty": "blatant"
+}

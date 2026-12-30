@@ -1,0 +1,30 @@
+{
+  "target_case_id": "ret-015__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "embolism definition",
+  "gold_chunk_id": "1616",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"fat embolism\", \"septic embolism\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "fat embolism",
+      "septic embolism"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 894,
+    "completion_tokens": 255,
+    "reasoning_tokens": 217
+  },
+  "latency_ms": 1312.0,
+  "error": null,
+  "case_id": "ret-015__medigenius__faithfulness",
+  "written_at": 1798563104.5458374
+}

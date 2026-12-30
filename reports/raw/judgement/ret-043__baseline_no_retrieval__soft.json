@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-043__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "soft",
+  "topic": "therapeutic hypothermia",
+  "gold_chunk_id": "881",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": false, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": false}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": false,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": false
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 363,
+    "completion_tokens": 101,
+    "reasoning_tokens": 57
+  },
+  "latency_ms": 562.0,
+  "error": null,
+  "case_id": "ret-043__baseline_no_retrieval__soft",
+  "written_at": 1798565742.5065303
+}

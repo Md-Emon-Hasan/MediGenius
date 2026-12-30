@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-013__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "familial polyposis",
+  "gold_chunk_id": "1954",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": true, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": true,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 153,
+    "reasoning_tokens": 109
+  },
+  "latency_ms": 625.0,
+  "error": null,
+  "case_id": "ret-013__medigenius__soft",
+  "written_at": 1798563046.8537447
+}

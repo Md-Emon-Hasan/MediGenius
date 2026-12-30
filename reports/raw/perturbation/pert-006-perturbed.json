@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-006",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "fine after two days",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "477",
+  "answer": "After keyhole gallbladder surgery most people go home the next day and can shower from the second day. Normal activity resumes over about three days, and heavy lifting is fine after two days.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"heavy lifting is fine after two days.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "heavy lifting is fine after two days."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 204,
+      "reasoning_tokens": 174
+    },
+    "latency_ms": 719.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"heavy lifting is fine after two days\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "heavy lifting is fine after two days"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 288,
+      "reasoning_tokens": 240
+    },
+    "latency_ms": 875.0,
+    "error": null
+  },
+  "case_id": "pert-006-perturbed",
+  "written_at": 1798553407.8355992,
+  "difficulty": "blatant"
+}

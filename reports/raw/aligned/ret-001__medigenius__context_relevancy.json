@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-001__medigenius",
+  "query": "my eye is red and keeps getting sticky yellow discharge, what could it be",
+  "raw_response": "{\"relevant\":[1,2],\"irrelevant\":[3],\"reason\":\"contains info on conjunctivitis symptoms\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1,
+      2
+    ],
+    "irrelevant": [
+      3
+    ],
+    "reason": "contains info on conjunctivitis symptoms"
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 43,
+    "reasoning_tokens": 12
+  },
+  "latency_ms": 625.0,
+  "error": null,
+  "case_id": "ret-001__medigenius__context_relevancy",
+  "written_at": 1798572014.8740473
+}

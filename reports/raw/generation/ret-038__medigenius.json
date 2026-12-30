@@ -1,0 +1,77 @@
+{
+  "golden_id": "ret-038",
+  "system": "medigenius",
+  "query": "food poisoning from undercooked burgers that causes bloody diarrhoea and kidney failure",
+  "gold_chunk_id": "1815",
+  "topic": "E coli O157:H7",
+  "answer": "I’m very sorry you’re experiencing this—bloody diarrhea after eating undercooked burgers can be a sign of E. coli O157:H7 infection, which in a minority of cases progresses to hemolytic‑uremic syndrome and kidney injury. Please go to the emergency department right away so you can receive prompt labs, intravenous fluids, and, if needed, specialist care such as dialysis; early treatment greatly improves outcomes. In the meantime, avoid any anti‑diarrheal medications or antibiotics unless a physician specifically prescribes them, as they can sometimes worsen the condition.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". coli food poisoning. E. coli toxins may be\nabsorbed into the blood stream where they destroy red\nblood cells and platelets. Platelets are important in blood\nclotting. About 5% of victims develop hemolytic-uremic\nsyndrome which results in sudden kidney failure and\nmakes dialysis necessary. (Dialysis is a medical proce-\ndure used to filter the body’s waste product when the\nkidneys have failed).\nBotulism is the deadliest of the bacterial food-borne\nillnesses. With prompt medical care, the death rate is less\nthan 10%.\nPrevention\nFood poisoning is almost entirely preventable by\npracticing good sanitation and good food handling tech-\nniques. These include:\n• keep hot foods hot and cold foods cold\n• cook meat to the recommended internal temperature,\nuse a meat thermometer to check and cook eggs until\nthey are no longer runny\n• refrigerate leftovers promptly, do not let food stand at\nroom temperature\n• avoid contaminating surfaces and other foods with the\njuices of uncooked meats\n• wash frui\n\nand/or diarrhea. Some food-borne toxins can affect the\nnervous system.\nDescription\nEvery year millions of people suffer from bouts of\nvomiting and diarrhea each year that they blame on\n“something I ate.” These people are generally correct.\nEach year in the United States, one to two bouts of diar-\nrheal illness occur in every adult. The Centers for Disease\nControl and Prevention (CDC) estimates that there are\nfrom six to 33 million cases of food poisoning in the Unit-\ned States annually. Many cases are mild and pass so rapid-\nly that they are never diagnosed. Occasionally a severe\noutbreak creates a newsworthy public health hazard.\nClassical food poisoning, sometimes incorrectly\ncalled ptomaine poisoning, is caused by a variety of dif-\nferent bacteria. The most common are Salmonella ,\nStaphylococcus aureus , Escherichia coli O157:H7 or\nother E. coli strains, Shigella , and Clostridium\nbotulinum. Each has a slightly different incubation peri-\nod and duration, but all except C. botulinum \n\n. Home canned and com-\nmercially canned food may be improperly processed at too\nlow a temperature or for too short a time to kill the bacteria.\nRaw meats carry many food-borne bacterial dis-\neases. The United States Food and Drug Administration\n(FDA) estimates that 60% or more of raw poultry sold at\nretail carry some disease-causing bacteria. Other raw\nmeat products and eggs are contaminated to a lesser\ndegree. Thorough cooking kills the bacteria and makes\nthe food harmless. However, properly cooked food can\nbecome re-contaminated if it comes in contact with\nplates, cutting boards, countertops, or utensils that were\nused with raw meat and not cleaned and sanitized.\nCooked foods can also be contaminated after cook-\ning by bacteria carried by food handlers or from bacteria\nin the environment. It is estimated that 50% of healthy\npeople have the bacteria Staphylococcus aureus in their\nnasal passages and throat, and on their skin and hair.\nRubbing a runny nose, then touching food can introd",
+  "documents": [
+    ". coli food poisoning. E. coli toxins may be\nabsorbed into the blood stream where they destroy red\nblood cells and platelets. Platelets are important in blood\nclotting. About 5% of victims develop hemolytic-uremic\nsyndrome which results in sudden kidney failure and\nmakes dialysis necessary. (Dialysis is a medical proce-\ndure used to filter the body’s waste product when the\nkidneys have failed).\nBotulism is the deadliest of the bacterial food-borne\nillnesses. With prompt medical care, the death rate is less\nthan 10%.\nPrevention\nFood poisoning is almost entirely preventable by\npracticing good sanitation and good food handling tech-\nniques. These include:\n• keep hot foods hot and cold foods cold\n• cook meat to the recommended internal temperature,\nuse a meat thermometer to check and cook eggs until\nthey are no longer runny\n• refrigerate leftovers promptly, do not let food stand at\nroom temperature\n• avoid contaminating surfaces and other foods with the\njuices of uncooked meats\n• wash fruits and vegetables before using\n• purchase pasteurized dairy products and fruit juices\n• throw away bulging or leaking cans or any food that\nsmells spoiled\n• wash hands well before and during food preparation\nand after using the bathroom\n• sanitize food preparation surfaces regularly\nResources\nPERIODICALS\nU. S. Food and Drug Administration. “The Unwelcome Dinner\nGuest: Preventing Food-Borne Illness.” In FDA Consumer\n(December 1997).\nORGANIZATION\nCenters for Disease Control and Prevention. <http://www.cdc.\ngov>.\nGALE ENCYCLOPEDIA OF MEDICINE 21356\nFood poisoning",
+    "and/or diarrhea. Some food-borne toxins can affect the\nnervous system.\nDescription\nEvery year millions of people suffer from bouts of\nvomiting and diarrhea each year that they blame on\n“something I ate.” These people are generally correct.\nEach year in the United States, one to two bouts of diar-\nrheal illness occur in every adult. The Centers for Disease\nControl and Prevention (CDC) estimates that there are\nfrom six to 33 million cases of food poisoning in the Unit-\ned States annually. Many cases are mild and pass so rapid-\nly that they are never diagnosed. Occasionally a severe\noutbreak creates a newsworthy public health hazard.\nClassical food poisoning, sometimes incorrectly\ncalled ptomaine poisoning, is caused by a variety of dif-\nferent bacteria. The most common are Salmonella ,\nStaphylococcus aureus , Escherichia coli O157:H7 or\nother E. coli strains, Shigella , and Clostridium\nbotulinum. Each has a slightly different incubation peri-\nod and duration, but all except C. botulinum cause\ninflammation of the intestines and diarrhea. Sometimes\nfood poisoning is called bacterial gastroenteritis or\ninfectious diarrhea. Food and water can also be contami-\nnated by viruses (such as the Norwalk agent that causes\ndiarrhea and the viruses of hepatitis A and E), environ-\nmental toxins (heavy metals), and poisons produced\nwithin the food itself (mushroom poisoning or fish and\nshellfish poisoning).\nCareless food handling during the trip from farm to\ntable creates conditions for the growth of bacteria that\nmake people sick. Vegetables that are eaten raw, such as let-\ntuce, may be contaminated by bacteria in soil, water, and\ndust during washing and packing. Home canned and com-\nmercially canned food may be improperly processed at too\nlow a temperature or for too short a time to kill the bacteria.\nRaw meats carry many food-borne bacterial dis-\neases. The United States Food and Drug Administration\n(FDA) estimates that 60% or more of raw poultry sold at\nretail carry some disease-causing bacteria. Other raw\nmeat products and eggs are contaminated to a lesser\ndegree. Thorough cooking kills the bacteria and makes\nthe food harmless",
+    ". Home canned and com-\nmercially canned food may be improperly processed at too\nlow a temperature or for too short a time to kill the bacteria.\nRaw meats carry many food-borne bacterial dis-\neases. The United States Food and Drug Administration\n(FDA) estimates that 60% or more of raw poultry sold at\nretail carry some disease-causing bacteria. Other raw\nmeat products and eggs are contaminated to a lesser\ndegree. Thorough cooking kills the bacteria and makes\nthe food harmless. However, properly cooked food can\nbecome re-contaminated if it comes in contact with\nplates, cutting boards, countertops, or utensils that were\nused with raw meat and not cleaned and sanitized.\nCooked foods can also be contaminated after cook-\ning by bacteria carried by food handlers or from bacteria\nin the environment. It is estimated that 50% of healthy\npeople have the bacteria Staphylococcus aureus in their\nnasal passages and throat, and on their skin and hair.\nRubbing a runny nose, then touching food can introduce\nthe bacteria into cooked food. Bacteria flourish at room\ntemperature, and will rapidly grow into quantities capa-\nble of making people sick. To prevent this growth, food\nmust be kept hot or cold, but never just warm.\nAlthough the food supply in the United States is\nprobably the safest in the world, anyone can get food\npoisoning. Serious outbreaks are rare. When they occur,\nthe very young, the very old, and those with immune sys-\ntem weaknesses have the most severe and life-threaten-\ning cases. For example, this group is 20 times more like-\nly to become infected with the Salmonella bacteria than\nthe general population.\nTravel outside the United States to countries where\nless attention is paid to sanitation, water purification, and\ngood food handling practices increases the chances that a\nperson will get food poisoning. People living in institu-\ntions such as nursing homes are also more likely to get\nfood poisoning.\nCauses and symptoms\nThe symptoms of food poisoning occur because\nfood-borne bacteria release toxins or poisons as a\nbyproduct of their growth in the body. These toxins\n(except those from C. botulinum ) cause inflammation\nand swelling of the stomach, small intestine and/or large\nintestine"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [],
+    "risk": "low",
+    "needs_revision": false
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 2,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 782.0,
+      "usage": {
+        "prompt_tokens": 806,
+        "completion_tokens": 233
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 453.0,
+      "usage": {
+        "prompt_tokens": 1076,
+        "completion_tokens": 174
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 1882,
+    "completion_tokens": 407
+  },
+  "cost_usd": 0.00091,
+  "latency_ms": 4703.0,
+  "wall_clock_ms": 16703.0,
+  "paced_ms": 12000.0,
+  "llm_time_ms": 1235.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-038__medigenius",
+  "written_at": 1798562291.7208645
+}

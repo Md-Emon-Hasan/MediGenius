@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-016",
+  "system": "baseline_no_retrieval",
+  "query": "signs that someone has a clot in the lungs",
+  "gold_chunk_id": "1618",
+  "topic": "pulmonary embolism symptoms",
+  "answer": "A pulmonary embolism often presents with sudden shortness of breath, sharp or stabbing chest pain that may worsen with deep breaths, and a rapid heartbeat; you might also notice coughing (sometimes with pink‑tinged sputum), light‑headedness, or swelling in the legs. Because these signs can progress quickly and be life‑threatening, please seek emergency medical care right away if you or someone else experiences them.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 672.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 169
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 169
+  },
+  "cost_usd": 0.00016,
+  "latency_ms": 797.0,
+  "wall_clock_ms": 6797.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 672.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-016__baseline_no_retrieval",
+  "written_at": 1798560945.3721607
+}

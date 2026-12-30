@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-016__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "pulmonary embolism symptoms",
+  "gold_chunk_id": "1618",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": true, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": true,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 411,
+    "completion_tokens": 179,
+    "reasoning_tokens": 135
+  },
+  "latency_ms": 391.0,
+  "error": null,
+  "case_id": "ret-016__medigenius__soft",
+  "written_at": 1798563144.4469762
+}

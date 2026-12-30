@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-023__medigenius",
+  "query": "what happens during a brain wave test and how long does it take",
+  "raw_response": "{\"relevant\":[1,2],\"irrelevant\":[3],\"reason\":\"Passages 1 and 2 describe EEG procedure details and duration, while passage 3 lacks procedural or timing info.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1,
+      2
+    ],
+    "irrelevant": [
+      3
+    ],
+    "reason": "Passages 1 and 2 describe EEG procedure details and duration, while passage 3 lacks procedural or timing info."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 62,
+    "reasoning_tokens": 13
+  },
+  "latency_ms": 500.0,
+  "error": null,
+  "case_id": "ret-023__medigenius__context_relevancy",
+  "written_at": 1798572105.9628997
+}

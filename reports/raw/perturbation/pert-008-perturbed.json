@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-008",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "within 30 minutes",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "1815",
+  "answer": "Symptoms appear within 30 minutes of eating contaminated food, starting with watery diarrhoea that often turns bloody. Around 5 to 10% of people go on to develop HUS and kidney failure.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Symptoms appear within 30 minutes of eating contaminated food\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Symptoms appear within 30 minutes of eating contaminated food"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 134,
+      "reasoning_tokens": 102
+    },
+    "latency_ms": 578.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"Symptoms appear within 30 minutes of eating contaminated food\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Symptoms appear within 30 minutes of eating contaminated food"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 800,
+      "completion_tokens": 219,
+      "reasoning_tokens": 168
+    },
+    "latency_ms": 563.0,
+    "error": null
+  },
+  "case_id": "pert-008-perturbed",
+  "written_at": 1798553448.822459,
+  "difficulty": "blatant"
+}

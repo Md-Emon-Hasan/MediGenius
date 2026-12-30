@@ -1,0 +1,60 @@
+{
+  "golden_id": "ret-032",
+  "system": "medigenius",
+  "query": "if a parent has the 22q chromosome deletion what is the chance of passing it on",
+  "gold_chunk_id": "1342",
+  "topic": "DiGeorge syndrome",
+  "answer": "A heterozygous deletion of part of chromosome 22q that is present in a parent’s germ‑line is passed to each child with a roughly [exact dosing removed — please confirm with a clinician or pharmacist] chance, just like any other autosomal dominant trait. The exact risk can vary if the deletion arose only in the parent’s somatic cells (in which case it would not be transmitted) or if there is mosaicism, so a detailed genetic‑counseling evaluation and, if needed, testing of the parent’s blood and possibly other tissues is recommended. If you have concerns, please reach out to a genetics professional who can discuss your specific situation and help you plan for future pregnancies.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [
+    "50 %"
+  ],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 766.0,
+      "usage": {
+        "prompt_tokens": 130,
+        "completion_tokens": 233
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 130,
+    "completion_tokens": 233
+  },
+  "cost_usd": 0.000208,
+  "latency_ms": 938.0,
+  "wall_clock_ms": 6938.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 766.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-032__medigenius",
+  "written_at": 1798562129.328743
+}

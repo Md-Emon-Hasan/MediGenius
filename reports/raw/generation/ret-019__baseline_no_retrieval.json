@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-019",
+  "system": "baseline_no_retrieval",
+  "query": "blood test where they chill the sample to see if red cells clump",
+  "gold_chunk_id": "671",
+  "topic": "cold agglutinin test",
+  "answer": "The test you’re describing is the **cold‑agglutinin assay**. A small amount of the patient’s blood is cooled (usually to 4 °C) and the laboratory watches to see whether the red blood cells clump together; a positive result suggests the presence of cold‑reactive antibodies that can cause a type of autoimmune hemolytic anemia. If your doctor ordered this test, they are likely evaluating unexplained anemia, jaundice, or symptoms that worsen with cold exposure, and the results will help guide any needed treatment.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 688.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 194
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 194
+  },
+  "cost_usd": 0.000179,
+  "latency_ms": 688.0,
+  "wall_clock_ms": 5063.0,
+  "paced_ms": 4375.0,
+  "llm_time_ms": 688.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-019__baseline_no_retrieval",
+  "written_at": 1798561982.5630178
+}

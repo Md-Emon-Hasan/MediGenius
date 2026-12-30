@@ -1,0 +1,30 @@
+{
+  "target_case_id": "ret-009__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "radiculopathy",
+  "gold_chunk_id": "307",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"most people improve with conservative treatments such as physical therapy, posture correction, anti‑inflammatory medication, or steroid injections, and the pain often resolves within a few weeks to a few months\", \"If symptoms persist despite these measures, your doctor may discuss further options, including possible surgery, but the majority recover without needing an operation\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "most people improve with conservative treatments such as physical therapy, posture correction, anti‑inflammatory medication, or steroid injections, and the pain often resolves within a few weeks to a few months",
+      "If symptoms persist despite these measures, your doctor may discuss further options, including possible surgery, but the majority recover without needing an operation"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 189,
+    "reasoning_tokens": 95
+  },
+  "latency_ms": 688.0,
+  "error": null,
+  "case_id": "ret-009__medigenius__faithfulness",
+  "written_at": 1798562906.567861
+}

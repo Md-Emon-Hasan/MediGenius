@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-044",
+  "system": "baseline_no_retrieval",
+  "query": "clotting problem that can cause both bleeding and clots at the same time",
+  "gold_chunk_id": "631",
+  "topic": "disseminated intravascular coagulation",
+  "answer": "A condition that can produce both excessive bleeding and abnormal clot formation at the same time is **disseminated intravascular coagulation (DIC)**. In DIC, widespread activation of the clotting system uses up platelets and clotting factors, leading to bleeding, while simultaneously forming tiny clots that can block small blood vessels. If you’re experiencing these symptoms, it’s important to seek prompt medical evaluation so the underlying cause can be identified and treated.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 672.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 186
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 186
+  },
+  "cost_usd": 0.000174,
+  "latency_ms": 781.0,
+  "wall_clock_ms": 6781.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 672.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-044__baseline_no_retrieval",
+  "written_at": 1798562449.9732237
+}

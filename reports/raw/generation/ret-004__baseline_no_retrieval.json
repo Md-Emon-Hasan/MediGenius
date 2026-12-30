@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-004",
+  "system": "baseline_no_retrieval",
+  "query": "how do doctors find out if there is an infection on a heart valve",
+  "gold_chunk_id": "1662",
+  "topic": "infective endocarditis",
+  "answer": "Doctors look for an infection of a heart valve (infective endocarditis) by combining several clues: they draw multiple blood cultures to see if bacteria are present in the bloodstream, and they use an echocardiogram—usually a trans‑esophageal ultrasound—to visualize the valve and spot any abnormal growths or damage. Additional clues come from a physical exam (e.g., new heart murmurs) and blood tests that show inflammation, but the culture results and imaging are the key tests that confirm the diagnosis.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 750.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 178
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 178
+  },
+  "cost_usd": 0.000168,
+  "latency_ms": 750.0,
+  "wall_clock_ms": 3156.0,
+  "paced_ms": 2406.0,
+  "llm_time_ms": 750.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-004__baseline_no_retrieval",
+  "written_at": 1798560596.9713502
+}

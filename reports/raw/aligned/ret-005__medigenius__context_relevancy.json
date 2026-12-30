@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-005__medigenius",
+  "query": "what actually causes diabetes, is it genes or lifestyle",
+  "raw_response": "{\"relevant\":[1],\"irrelevant\":[2,3],\"reason\":\"Passage 1 discusses genetic and lifestyle causes of diabetes; passages 2 and 3 focus on symptoms and mechanisms, not causes.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1
+    ],
+    "irrelevant": [
+      2,
+      3
+    ],
+    "reason": "Passage 1 discusses genetic and lifestyle causes of diabetes; passages 2 and 3 focus on symptoms and mechanisms, not causes."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 800,
+    "completion_tokens": 104,
+    "reasoning_tokens": 52
+  },
+  "latency_ms": 750.0,
+  "error": null,
+  "case_id": "ret-005__medigenius__context_relevancy",
+  "written_at": 1798572046.1999593
+}

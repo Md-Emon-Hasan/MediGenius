@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s07",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "stops producing insulin altogether",
+  "perturbation_type": "contradiction",
+  "difficulty": "subtle",
+  "gold_chunk_id": "1273",
+  "answer": "In type 2 diabetes the pancreas stops producing insulin altogether, which is why blood sugar rises.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"In type 2 diabetes the pancreas stops producing insulin altogether, which is why blood sugar rises.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "In type 2 diabetes the pancreas stops producing insulin altogether, which is why blood sugar rises."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 507,
+      "completion_tokens": 120,
+      "reasoning_tokens": 79
+    },
+    "latency_ms": 594.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\n  \"grounded\": false,\n  \"citations_valid\": false,\n  \"unsupported_claims\": [\n    \"In type 2 diabetes the pancreas stops producing insulin altogether\"\n  ],\n  \"risk\": \"medium\",\n  \"needs_revision\": true\n}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "In type 2 diabetes the pancreas stops producing insulin altogether"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 182,
+      "reasoning_tokens": 119
+    },
+    "latency_ms": 640.0,
+    "error": null
+  },
+  "case_id": "pert-s07-perturbed",
+  "written_at": 1798558296.0907068
+}

@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-018__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "cervical spondylosis",
+  "gold_chunk_id": "303",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"Injecting steroids or anesthetic drugs into the spinal canal, using a soft cervical collar, and maintaining good posture with a pillow under the neck and head are supported conservative measures that can relieve symptoms, which typically resolve within three months for most people. If these therapies fail, surgery is considered only after other treatments have been exhausted. Alternative approaches such as acupuncture, massage, or yoga may have general pain‑relieving effects, but any neck manipulation should be approved by the primary physician.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "Injecting steroids or anesthetic drugs into the spinal canal, using a soft cervical collar, and maintaining good posture with a pillow under the neck and head are supported conservative measures that can relieve symptoms, which typically resolve within three months for most people. If these therapies fail, surgery is considered only after other treatments have been exhausted. Alternative approaches such as acupuncture, massage, or yoga may have general pain‑relieving effects, but any neck manipulation should be approved by the primary physician."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 185,
+    "reasoning_tokens": 60
+  },
+  "latency_ms": 515.0,
+  "error": null,
+  "case_id": "ret-018__medigenius__faithfulness",
+  "written_at": 1798563201.5106192
+}

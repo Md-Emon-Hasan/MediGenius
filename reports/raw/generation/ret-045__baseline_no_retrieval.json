@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-045",
+  "system": "baseline_no_retrieval",
+  "query": "do condoms protect against herpes and HPV as well as HIV",
+  "gold_chunk_id": "785",
+  "topic": "condom STI protection",
+  "answer": "Condoms are very effective at lowering the risk of HIV transmission and they also reduce—but do not eliminate—the chance of catching herpes (simplex) and HPV, because these viruses can be present on skin areas not covered by the condom. Using condoms consistently and correctly, combined with other strategies such as HPV vaccination, regular STI screening, and, when appropriate, antiviral suppressive therapy, offers the best overall protection. If you have any concerns or need personalized advice, please let me know—I’m here to help.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 703.0,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 188
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 123,
+    "completion_tokens": 188
+  },
+  "cost_usd": 0.000174,
+  "latency_ms": 797.0,
+  "wall_clock_ms": 6797.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 703.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-045__baseline_no_retrieval",
+  "written_at": 1798562463.634139
+}

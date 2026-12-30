@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-036__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "cerebral aneurysm",
+  "gold_chunk_id": "232",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"Unruptured aneurysms are estimated to have a 1–2 % annual risk of hemorrhage, and about 25,000 people experience subarachnoid hemorrhage each year.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "Unruptured aneurysms are estimated to have a 1–2 % annual risk of hemorrhage, and about 25,000 people experience subarachnoid hemorrhage each year."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 848,
+    "completion_tokens": 124,
+    "reasoning_tokens": 55
+  },
+  "latency_ms": 625.0,
+  "error": null,
+  "case_id": "ret-036__medigenius__faithfulness",
+  "written_at": 1798565543.6820154
+}

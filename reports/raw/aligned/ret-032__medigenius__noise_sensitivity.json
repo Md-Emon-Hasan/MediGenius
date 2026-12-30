@@ -1,0 +1,22 @@
+{
+  "metric": "noise_sensitivity",
+  "target_case_id": "ret-032__medigenius",
+  "query": "if a parent has the 22q chromosome deletion what is the chance of passing it on",
+  "raw_response": "{\"used_irrelevant_material\":false,\"still_correct\":false,\"borrowed_claims\":[] }",
+  "parse_ok": true,
+  "parsed": {
+    "used_irrelevant_material": false,
+    "still_correct": false,
+    "borrowed_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 855,
+    "completion_tokens": 112,
+    "reasoning_tokens": 83
+  },
+  "latency_ms": 594.0,
+  "error": null,
+  "case_id": "ret-032__medigenius__noise_sensitivity",
+  "written_at": 1798572142.057545
+}

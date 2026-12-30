@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-025",
+  "system": "baseline_no_retrieval",
+  "query": "why should I not drink grapefruit juice with my tablets",
+  "gold_chunk_id": "1425",
+  "topic": "food-drug interactions",
+  "answer": "Grapefruit juice can block a liver enzyme (CYP3A4) that many medicines need to be broken down, causing the drug to build up to unsafe levels or, conversely, to be cleared too quickly. This interaction can increase side‑effects, reduce effectiveness, or even become dangerous, depending on the medication. To stay safe, check with your pharmacist or doctor before mixing grapefruit juice with any prescription or over‑the‑counter tablets.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 484.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 135
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 135
+  },
+  "cost_usd": 0.000136,
+  "latency_ms": 594.0,
+  "wall_clock_ms": 6594.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 484.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-025__baseline_no_retrieval",
+  "written_at": 1798562044.7245953
+}

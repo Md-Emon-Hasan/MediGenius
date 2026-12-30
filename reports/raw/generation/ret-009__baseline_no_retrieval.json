@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-009",
+  "system": "baseline_no_retrieval",
+  "query": "what does it mean when a nerve root in the neck is pinched",
+  "gold_chunk_id": "307",
+  "topic": "radiculopathy",
+  "answer": "A “pinched” nerve root in the neck means that one of the spinal nerves exiting the cervical spine is being compressed or irritated—often by a herniated disc, bone spur, or thickened ligaments. This pressure can cause pain, numbness, tingling, or weakness that radiates from the neck into the shoulder, arm, or hand, depending on which nerve is affected. If symptoms are persistent or worsening, it’s important to see a healthcare provider for evaluation and appropriate treatment.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 703.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 149
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 149
+  },
+  "cost_usd": 0.000147,
+  "latency_ms": 703.0,
+  "wall_clock_ms": 3031.0,
+  "paced_ms": 2328.0,
+  "llm_time_ms": 703.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-009__baseline_no_retrieval",
+  "written_at": 1798560676.8138366
+}

@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-025",
+  "system": "medigenius",
+  "query": "why should I not drink grapefruit juice with my tablets",
+  "gold_chunk_id": "1425",
+  "topic": "food-drug interactions",
+  "answer": "Grapefruit juice can block an enzyme (CYP 3A4) in your gut that normally helps break down many medicines, so the drugs may stay in your bloodstream at higher levels than intended and cause unwanted side effects or toxicity. Because the interaction varies with each medication, it’s safest to avoid grapefruit juice unless your doctor tells you it’s okay. If you’re unsure, please check with your prescriber or pharmacist for guidance specific to your prescriptions.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 516.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 161
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 161
+  },
+  "cost_usd": 0.000155,
+  "latency_ms": 672.0,
+  "wall_clock_ms": 6672.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 516.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-025__medigenius",
+  "written_at": 1798562038.1265693
+}

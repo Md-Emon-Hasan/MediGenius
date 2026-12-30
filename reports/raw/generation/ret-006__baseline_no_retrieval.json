@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-006",
+  "system": "baseline_no_retrieval",
+  "query": "itchy winding tracks on my foot after walking barefoot on sand",
+  "gold_chunk_id": "1061",
+  "topic": "cutaneous larva migrans",
+  "answer": "The winding, itchy tracks on your foot are classic for cutaneous larva migrans—a skin reaction caused by hookworm larvae that can be picked up from sand or soil. It typically clears with a short course of anti‑parasitic medication (e.g., albendazole or ivermectin), so please keep the area clean and covered and contact your healthcare provider promptly for evaluation and treatment.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 891.0,
+      "usage": {
+        "prompt_tokens": 124,
+        "completion_tokens": 340
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 124,
+    "completion_tokens": 340
+  },
+  "cost_usd": 0.000282,
+  "latency_ms": 891.0,
+  "wall_clock_ms": 2578.0,
+  "paced_ms": 1687.0,
+  "llm_time_ms": 891.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-006__baseline_no_retrieval",
+  "written_at": 1798560634.0730605
+}

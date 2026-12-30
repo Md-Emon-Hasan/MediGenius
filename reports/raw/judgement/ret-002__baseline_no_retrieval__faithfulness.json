@@ -1,0 +1,27 @@
+{
+  "target_case_id": "ret-002__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "cholecystectomy recovery",
+  "gold_chunk_id": "477",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 861,
+    "completion_tokens": 56,
+    "reasoning_tokens": 29
+  },
+  "latency_ms": 469.0,
+  "error": null,
+  "case_id": "ret-002__baseline_no_retrieval__faithfulness",
+  "written_at": 1798562704.5548646
+}

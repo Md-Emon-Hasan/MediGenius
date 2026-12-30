@@ -1,0 +1,31 @@
+{
+  "target_case_id": "ret-040__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "oedema causes",
+  "gold_chunk_id": "1515",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": [\"immobility\", \"advanced liver disease\", \"low blood protein from malnutrition\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": [
+      "immobility",
+      "advanced liver disease",
+      "low blood protein from malnutrition"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 840,
+    "completion_tokens": 191,
+    "reasoning_tokens": 147
+  },
+  "latency_ms": 640.0,
+  "error": null,
+  "case_id": "ret-040__medigenius__faithfulness",
+  "written_at": 1798565664.31076
+}

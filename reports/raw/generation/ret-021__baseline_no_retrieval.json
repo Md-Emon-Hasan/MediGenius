@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-021",
+  "system": "baseline_no_retrieval",
+  "query": "cut on my knuckle from punching someone in the mouth, is that dangerous",
+  "gold_chunk_id": "605",
+  "topic": "clenched fist injury",
+  "answer": "A cut on the knuckle from a punch can range from a minor abrasion to a deeper laceration that may involve the joint capsule or tendon, so it’s important to clean the wound thoroughly with soap and water, apply gentle pressure to stop any bleeding, and keep it covered with a clean dressing. Watch for signs of infection (redness, swelling, warmth, pus) or persistent pain, limited motion, or numbness, which could indicate a more serious injury such as a fracture or joint involvement; if any of these occur, seek medical evaluation promptly. If the cut is deep, gaping, or you haven’t had a tetanus booster in the past five years, a healthcare professional should assess it for possible suturing and a tetanus update.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 453.0,
+      "usage": {
+        "prompt_tokens": 127,
+        "completion_tokens": 208
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 127,
+    "completion_tokens": 208
+  },
+  "cost_usd": 0.00019,
+  "latency_ms": 453.0,
+  "wall_clock_ms": 4703.0,
+  "paced_ms": 4250.0,
+  "llm_time_ms": 453.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-021__baseline_no_retrieval",
+  "written_at": 1798562002.3812618
+}

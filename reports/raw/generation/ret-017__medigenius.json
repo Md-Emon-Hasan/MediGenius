@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-017",
+  "system": "medigenius",
+  "query": "does a cataract have to be fully developed before they operate",
+  "gold_chunk_id": "162",
+  "topic": "cataract surgery",
+  "answer": "Cataract surgery is usually recommended when the clouding is affecting your vision or daily activities—not necessarily when the cataract is “fully mature.” Your eye doctor will assess the density of the cataract, how much it’s limiting your sight, and any other eye health factors before deciding the optimal time for surgery. If you’re noticing increasing glare, blurry vision, or difficulty with tasks like reading or driving, bring those concerns to your ophthalmologist so they can determine the best timing for treatment.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 641.0,
+      "usage": {
+        "prompt_tokens": 124,
+        "completion_tokens": 167
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 124,
+    "completion_tokens": 167
+  },
+  "cost_usd": 0.000159,
+  "latency_ms": 687.0,
+  "wall_clock_ms": 3062.0,
+  "paced_ms": 2375.0,
+  "llm_time_ms": 641.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-017__medigenius",
+  "written_at": 1798560772.4832442
+}

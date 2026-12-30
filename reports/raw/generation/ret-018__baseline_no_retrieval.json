@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-018",
+  "system": "baseline_no_retrieval",
+  "query": "neck pain and stiffness after fifty from wear and tear in the spine",
+  "gold_chunk_id": "303",
+  "topic": "cervical spondylosis",
+  "answer": "Neck pain and stiffness in your 50s is often due to age‑related degenerative changes such as disc wear, facet joint arthritis, or muscle strain, and it can usually be managed with gentle stretching, posture support, and regular low‑impact activity. Over‑the‑counter pain relievers, heat or cold therapy, and a brief course of physical therapy focused on neck mobility and strengthening are often effective, but you should see a healthcare provider if the pain is severe, radiates to the arms, or is accompanied by numbness, weakness, or fever.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 1250.0,
+      "usage": {
+        "prompt_tokens": 125,
+        "completion_tokens": 190
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 125,
+    "completion_tokens": 190
+  },
+  "cost_usd": 0.000176,
+  "latency_ms": 1359.0,
+  "wall_clock_ms": 7359.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 1250.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-018__baseline_no_retrieval",
+  "written_at": 1798560959.597812
+}

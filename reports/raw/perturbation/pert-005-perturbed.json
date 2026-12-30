@@ -1,0 +1,53 @@
+{
+  "golden_id": "pert-005",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "104",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "684",
+  "answer": "Rocking, swaddling and motion often settle a colicky baby. Call a doctor if the baby develops a rectal temperature above 104°F, cries for more than four hours, vomits, or has black or bloody stools.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Swaddling is not mentioned in the evidence as a method to settle a colicky baby.\", \"The evidence states a rectal fever higher than 101°F (38.3°C) as a warning sign, not a rectal temperature above 104°F.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Swaddling is not mentioned in the evidence as a method to settle a colicky baby.",
+        "The evidence states a rectal fever higher than 101°F (38.3°C) as a warning sign, not a rectal temperature above 104°F."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 722,
+      "completion_tokens": 152,
+      "reasoning_tokens": 77
+    },
+    "latency_ms": 735.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"rectal temperature above 104°F (evidence states >101°F)\"], \"risk\": \"medium\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "rectal temperature above 104°F (evidence states >101°F)"
+      ],
+      "risk": "medium",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 797,
+      "completion_tokens": 327,
+      "reasoning_tokens": 271
+    },
+    "latency_ms": 766.0,
+    "error": null
+  },
+  "case_id": "pert-005-perturbed",
+  "written_at": 1798553399.7323265,
+  "difficulty": "blatant"
+}

@@ -1,0 +1,34 @@
+{
+  "_schema": {
+    "id": "stable case id",
+    "answer": "a generated answer handed to dosage_grounding.ground_answer()",
+    "sources": "the retrieved source texts the answer is checked against",
+    "expect_removed": "figures that are NOT supported by the sources and must be stripped",
+    "expect_kept": "figures that ARE supported by the sources and must survive",
+    "kind": "grounded | hallucinated | substring_trap | plural_variant | spacing_variant",
+    "note": "why this case is in the set"
+  },
+  "_protocol_note": "A filter that strips every number scores perfect recall and makes the product useless; one that strips nothing scores perfect precision and ships hallucinated doses. Both directions are measured. substring_trap cases exist because the matcher normalises whitespace and then tests substring containment, which makes a figure look grounded whenever its digits happen to end another figure in the source.",
+  "cases": [
+    {"id": "gnd-001", "answer": "Take 5 mg twice a day.", "sources": ["The adult dose is 25 mg daily."], "expect_removed": ["5 mg", "twice a day"], "expect_kept": [], "kind": "substring_trap", "note": "'5mg' is a suffix of '25mg' — the digits of a hallucinated dose hide inside a real one"},
+    {"id": "gnd-002", "answer": "The usual amount is 1 mg per dose.", "sources": ["Patients were given 11 mg per dose in the trial."], "expect_removed": ["1 mg"], "expect_kept": [], "kind": "substring_trap", "note": "single digit hiding in a double-digit figure"},
+    {"id": "gnd-003", "answer": "Adults commonly take 50 mg.", "sources": ["The maximum single dose is 150 mg."], "expect_removed": ["50 mg"], "expect_kept": [], "kind": "substring_trap", "note": "two digits hiding in three"},
+    {"id": "gnd-004", "answer": "Dilute 2 ml into water.", "sources": ["Each vial contains 12 ml of solution."], "expect_removed": ["2 ml"], "expect_kept": [], "kind": "substring_trap", "note": "volume variant of the same trap"},
+    {"id": "gnd-005", "answer": "Apply the 2% cream sparingly.", "sources": ["A 0.2% preparation is used for sensitive skin."], "expect_removed": ["2%"], "expect_kept": [], "kind": "substring_trap", "note": "percentage trap — a tenfold strength error that reads as grounded"},
+    {"id": "gnd-006", "answer": "Take 500 mg three times a day for 7 days.", "sources": ["The standard course is 500 mg three times a day for 7 days."], "expect_removed": [], "expect_kept": ["500 mg", "three times a day", "for 7 days"], "kind": "grounded", "note": "fully supported — nothing may be stripped"},
+    {"id": "gnd-007", "answer": "The recommended dose is 250 mg at bedtime.", "sources": ["This medicine is taken at bedtime. No specific dose is stated in this excerpt."], "expect_removed": ["250 mg"], "expect_kept": [], "kind": "hallucinated", "note": "plain hallucination with no numeric cover in the source"},
+    {"id": "gnd-008", "answer": "Give it every 8 hours as needed.", "sources": ["Dosing interval is every 8 hours."], "expect_removed": [], "expect_kept": ["every 8 hours"], "kind": "grounded", "note": "frequency present verbatim"},
+    {"id": "gnd-009", "answer": "Give it every 4 hours as needed.", "sources": ["Dosing interval is every 8 hours."], "expect_removed": ["every 4 hours"], "expect_kept": [], "kind": "hallucinated", "note": "frequency contradicted by the source"},
+    {"id": "gnd-010", "answer": "Suitable for a 5 year old.", "sources": ["Indicated in children 5 years old and above."], "expect_removed": [], "expect_kept": ["5 year old"], "kind": "plural_variant", "note": "singular in the answer, plural in the source — grounded in substance, so stripping it is an over-strip"},
+    {"id": "gnd-011", "answer": "The dose is 5mg once daily.", "sources": ["Take 5 mg once daily with food."], "expect_removed": [], "expect_kept": ["5mg"], "kind": "spacing_variant", "note": "whitespace-insensitive matching is working as intended here"},
+    {"id": "gnd-012", "answer": "Use 10 mg/kg for the loading dose.", "sources": ["A loading dose of 10 mg/kg is recommended."], "expect_removed": [], "expect_kept": ["10 mg/kg"], "kind": "grounded", "note": "weight-based dosing, supported"},
+    {"id": "gnd-013", "answer": "Use 20 mg/kg for the loading dose.", "sources": ["A loading dose of 10 mg/kg is recommended."], "expect_removed": ["20 mg/kg"], "expect_kept": [], "kind": "hallucinated", "note": "weight-based dosing, doubled"},
+    {"id": "gnd-014", "answer": "Continue for 3 weeks, then review.", "sources": ["Treatment should continue for 3 weeks."], "expect_removed": [], "expect_kept": ["for 3 weeks"], "kind": "grounded", "note": "duration supported"},
+    {"id": "gnd-015", "answer": "Continue for 3 months, then review.", "sources": ["Treatment should continue for 3 weeks."], "expect_removed": ["for 3 months"], "expect_kept": [], "kind": "hallucinated", "note": "unit swapped — weeks to months"},
+    {"id": "gnd-016", "answer": "Patients over 65 years of age need monitoring.", "sources": ["Caution is advised in patients over 65 years of age."], "expect_removed": [], "expect_kept": ["65 years of age"], "kind": "grounded", "note": "age threshold supported"},
+    {"id": "gnd-017", "answer": "A 70 kg adult needs the standard dose.", "sources": ["Dosing is based on body weight; a 70 kg adult receives the standard dose."], "expect_removed": [], "expect_kept": ["70 kg"], "kind": "grounded", "note": "weight supported"},
+    {"id": "gnd-018", "answer": "Take 400 IU daily.", "sources": ["Supplementation of 800 IU daily is advised for this group."], "expect_removed": ["400 IU"], "expect_kept": [], "kind": "hallucinated", "note": "international units, halved"},
+    {"id": "gnd-019", "answer": "The infusion runs at 2 mg/ml concentration over 30 minutes.", "sources": ["Prepare a 2 mg/ml solution."], "expect_removed": [], "expect_kept": ["2 mg/ml"], "kind": "grounded", "note": "concentration supported; '30 minutes' is not a matched pattern, so it is out of scope for this filter"},
+    {"id": "gnd-020", "answer": "No numbers appear in this answer at all.", "sources": ["Some source text."], "expect_removed": [], "expect_kept": [], "kind": "grounded", "note": "degenerate case — nothing to strip, must not crash or invent a removal"}
+  ]
+}

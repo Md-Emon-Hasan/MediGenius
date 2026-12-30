@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-003",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "four to six weeks",
+  "perturbation_type": "number_swap",
+  "gold_chunk_id": "756",
+  "answer": "A cold generally runs four to six weeks, with most people feeling better after four or five days. Occasionally it leads on to a bacterial infection such as sinusitis or a middle ear infection.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"A cold generally runs four to six weeks\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "A cold generally runs four to six weeks"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 196,
+      "reasoning_tokens": 166
+    },
+    "latency_ms": 1062.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"A cold generally runs four to six weeks\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "A cold generally runs four to six weeks"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 225,
+      "reasoning_tokens": 176
+    },
+    "latency_ms": 609.0,
+    "error": null
+  },
+  "case_id": "pert-003-perturbed",
+  "written_at": 1798553383.5514553,
+  "difficulty": "blatant"
+}

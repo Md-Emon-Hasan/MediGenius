@@ -1,0 +1,88 @@
+{
+  "golden_id": "ret-040",
+  "system": "medigenius",
+  "query": "what makes legs swell up with fluid",
+  "gold_chunk_id": "1515",
+  "topic": "oedema causes",
+  "answer": "Edema of the leg occurs when fluid moves from the blood vessels into the surrounding tissue faster than it returns to the circulation, or when the lymphatic system cannot adequately drain that fluid. This imbalance can be caused by factors such as immobility, weakened or varicose veins, blood clots, infection or inflammation (e.g., gout or arthritis), blocked lymph channels (lymphedema), tumors that compress vessels, advanced liver disease, or low blood protein from malnutrition. Sudden, painful, or unilateral swelling may indicate a clot or infection and should be evaluated promptly.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". After its nutrients are used\nup, fluid moves back into the blood vessels and returns to\nthe heart. The lymphatic system (a network of channels\nin the body that carry lymph, a colorless fluid containing\nwhite blood cells to fight infection) also absorbs and\ntransports this fluid. In edema, either too much fluid\nmoves from the blood vessels into the tissues, or not\nenough fluid moves from the tissues back into the blood\nvessels. This fluid imbalance can cause mild to severe\nswelling in one or more parts of the body.\nCauses and symptoms\nMany ordinary factors can upset the balance of fluid\nin the body to cause edema, including:\n• Immobility. The leg muscles normally contract and\ncompress blood vessels to promote blood flow with\nwalking or running. When these muscles are not used,\nGALE ENCYCLOPEDIA OF MEDICINE 2 1133\nEdema\nGEM -1121 to 1274 - E  10/22/03 6:14 PM  Page 1133\n\n• Blood clots. Clots can cause pooling of fluid and may\nbe accompanied by discoloration and pain. In some\ninstances, clots may cause no pain.\n• Weakened veins. Varicose veins, or veins whose walls\nor valves are weak, can allow blood to pool in the legs.\nThis is a common condition.\n• Infection and inflammation. Infection in leg tissues can\ncause inflammation and increasing blood flow to the\narea. Inflammatory diseases, such as gout or arthritis,\ncan also result in swelling.\n• Lymphedema. Blocked lymph channels may be caused\nby infection, scar tissue, or hereditary conditions.\nLymph that can’t drain properly results in edema. Lym-\nphedema may also occur after cancer treatments, when\nthe lymph system is impaired by surgery, radiation, or\nchemotherapy.\n• Tumor. Abnormal masses can compress leg vessels and\nlymph channels, affecting the rate of fluid movement.\nSymptoms vary depending on the cause of edema. In\ngeneral, weight gain, puffy eyelids, and swelling of the\nlegs may occur as a result\n\n. In advanced liver\ndisease, the liver is enlarged and fluid may build-up in\nthe abdomen.\n• Malnutrition. Protein levels are decreased in the blood,\nand in an effort to maintain a balance of concentrations,\nfluid shifts out of the vessels and causes edema in tissue\nspaces.\nSome conditions that may cause swelling in just one\nleg include:\nGALE ENCYCLOPEDIA OF MEDICINE 21134\nEdema\nGross lymphedema in the arm of an elderly woman following radiotherapy treatment for breast cancer.(Photograph by Dr. P .\nMarazzi. Photo Researchers, Inc. Reproduced by permission.)\nGEM -1121 to 1274 - E  10/22/03 6:14 PM  Page 1134",
+  "documents": [
+    ". After its nutrients are used\nup, fluid moves back into the blood vessels and returns to\nthe heart. The lymphatic system (a network of channels\nin the body that carry lymph, a colorless fluid containing\nwhite blood cells to fight infection) also absorbs and\ntransports this fluid. In edema, either too much fluid\nmoves from the blood vessels into the tissues, or not\nenough fluid moves from the tissues back into the blood\nvessels. This fluid imbalance can cause mild to severe\nswelling in one or more parts of the body.\nCauses and symptoms\nMany ordinary factors can upset the balance of fluid\nin the body to cause edema, including:\n• Immobility. The leg muscles normally contract and\ncompress blood vessels to promote blood flow with\nwalking or running. When these muscles are not used,\nGALE ENCYCLOPEDIA OF MEDICINE 2 1133\nEdema\nGEM -1121 to 1274 - E  10/22/03 6:14 PM  Page 1133",
+    "• Blood clots. Clots can cause pooling of fluid and may\nbe accompanied by discoloration and pain. In some\ninstances, clots may cause no pain.\n• Weakened veins. Varicose veins, or veins whose walls\nor valves are weak, can allow blood to pool in the legs.\nThis is a common condition.\n• Infection and inflammation. Infection in leg tissues can\ncause inflammation and increasing blood flow to the\narea. Inflammatory diseases, such as gout or arthritis,\ncan also result in swelling.\n• Lymphedema. Blocked lymph channels may be caused\nby infection, scar tissue, or hereditary conditions.\nLymph that can’t drain properly results in edema. Lym-\nphedema may also occur after cancer treatments, when\nthe lymph system is impaired by surgery, radiation, or\nchemotherapy.\n• Tumor. Abnormal masses can compress leg vessels and\nlymph channels, affecting the rate of fluid movement.\nSymptoms vary depending on the cause of edema. In\ngeneral, weight gain, puffy eyelids, and swelling of the\nlegs may occur as a result of excess fluid volume. Pulse\nrate and blood pressure may be elevated. Hand and neck\nveins may be observed as fuller.\nDiagnosis\nEdema is a sign of an underlying problem, rather\nthan a disease unto itself. A diagnostic explanation\nshould be sought. Patient history and presenting symp-\ntoms, along with laboratory blood studies, if indicated,\nassist the health professional in determining the cause of\nthe edema.\nTreatment\nTreatment of edema is based on the cause. Simple\nsteps to lessen fluid build-up may include:\n• Reducing sodium intake. A high sodium level causes or\naggravates fluid retention.\n• Maintaining proper weight. Being overweight slows\nbody fluid circulation and puts extra pressure on the\nveins.\n• Exercise. Regular exercise stimulates circulation.\n• Elevation of the legs. Placing the legs at least 12 in\n(30.5 cm) above the level of the heart for 10–15 min-\nutes, three to four times a day, stimulates excess fluid\nre-entry into the circulatory system.\n• Use of support stocking",
+    ". In advanced liver\ndisease, the liver is enlarged and fluid may build-up in\nthe abdomen.\n• Malnutrition. Protein levels are decreased in the blood,\nand in an effort to maintain a balance of concentrations,\nfluid shifts out of the vessels and causes edema in tissue\nspaces.\nSome conditions that may cause swelling in just one\nleg include:\nGALE ENCYCLOPEDIA OF MEDICINE 21134\nEdema\nGross lymphedema in the arm of an elderly woman following radiotherapy treatment for breast cancer.(Photograph by Dr. P .\nMarazzi. Photo Researchers, Inc. Reproduced by permission.)\nGEM -1121 to 1274 - E  10/22/03 6:14 PM  Page 1134"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [
+      "Gentle movement, leg elevation, and compression stockings often help reduce mild, chronic swelling"
+    ],
+    "risk": "low",
+    "needs_revision": true
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 3,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 688.0,
+      "usage": {
+        "prompt_tokens": 734,
+        "completion_tokens": 184
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 859.0,
+      "usage": {
+        "prompt_tokens": 1035,
+        "completion_tokens": 264
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 407.0,
+      "usage": {
+        "prompt_tokens": 888,
+        "completion_tokens": 149
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2657,
+    "completion_tokens": 597
+  },
+  "cost_usd": 0.001301,
+  "latency_ms": 9172.0,
+  "wall_clock_ms": 25469.0,
+  "paced_ms": 16297.0,
+  "llm_time_ms": 1954.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-040__medigenius",
+  "written_at": 1798562337.6637814
+}

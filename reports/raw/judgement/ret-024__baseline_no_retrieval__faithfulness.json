@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-024__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "chlamydial pneumonia",
+  "gold_chunk_id": "455",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"if the mother has certain infections (such as chorioamnionitis, Group B Streptococcus, or viral illnesses like influenza or RSV) the baby can acquire a lung infection during birth\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "if the mother has certain infections (such as chorioamnionitis, Group B Streptococcus, or viral illnesses like influenza or RSV) the baby can acquire a lung infection during birth"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 860,
+    "completion_tokens": 181,
+    "reasoning_tokens": 110
+  },
+  "latency_ms": 656.0,
+  "error": null,
+  "case_id": "ret-024__baseline_no_retrieval__faithfulness",
+  "written_at": 1798563348.190294
+}

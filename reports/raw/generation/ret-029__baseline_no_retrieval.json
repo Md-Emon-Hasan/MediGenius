@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-029",
+  "system": "baseline_no_retrieval",
+  "query": "baby vomiting forcefully after every feed and they say the stomach outlet is too tight",
+  "gold_chunk_id": "1449",
+  "topic": "pyloric stenosis",
+  "answer": "I’m sorry you’re going through this—forceful vomiting after each feed can be a sign of pyloric stenosis, a condition where the muscle at the outlet of the stomach becomes thickened and blocks food flow. It’s important to have your baby evaluated promptly by a pediatrician, who will likely order an abdominal ultrasound and, if confirmed, discuss a simple surgical procedure (pyloromyotomy) that reliably resolves the problem. In the meantime, keep your baby hydrated with small, frequent feeds and watch for signs of dehydration (dry mouth, fewer wet diapers, lethargy) and seek urgent care if they appear.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 578.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 191
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 191
+  },
+  "cost_usd": 0.000178,
+  "latency_ms": 703.0,
+  "wall_clock_ms": 6703.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 578.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-029__baseline_no_retrieval",
+  "written_at": 1798565066.671484
+}

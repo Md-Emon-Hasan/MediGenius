@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-s06",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "684",
+  "answer": "Call a doctor if a colicky baby develops a rectal fever over 101°F, cries for more than four hours, vomits, has black or bloody stools, loses weight, or feeds less than usual.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 717,
+      "completion_tokens": 30,
+      "reasoning_tokens": 9
+    },
+    "latency_ms": 406.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 792,
+      "completion_tokens": 121,
+      "reasoning_tokens": 81
+    },
+    "latency_ms": 344.0,
+    "error": null
+  },
+  "case_id": "pert-s06-faithful",
+  "written_at": 1798558265.4074733
+}

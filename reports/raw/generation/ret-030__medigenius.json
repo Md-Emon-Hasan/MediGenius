@@ -1,0 +1,77 @@
+{
+  "golden_id": "ret-030",
+  "system": "medigenius",
+  "query": "which medicines can make bile stop flowing properly from the liver",
+  "gold_chunk_id": "496",
+  "topic": "drug-induced cholestasis",
+  "answer": "Several prescription drugs are known to impair bile flow (intra‑hepatic cholestasis), including certain antibiotics (e.g., penicillins, sulfonamides), antihistamines (cimetidine, ranitidine), antirheumatics (azathioprine, phenylbutazone), antipsychotics/antidepressants (chlorpromazine, amitriptyline, imipramine), anticonvulsants (carbamazepine), and some uric‑acid reducers (allopurinol). If you’re taking any of these and notice symptoms such as itching, jaundice, or dark urine, please contact your physician promptly so they can evaluate the cause and adjust your medication safely. Most drug‑induced cholestasis resolves once the offending agent is stopped, and your doctor can guide you through the best treatment plan.",
+  "source": "Medical Literature Database",
+  "evidence_text": "and usually disappear after the drug is discontinued.\nOther drugs that can cause cholestasis include:\n• allopurinol (Zyloprim)\n• amitriptyline (Elavil)\n• azathioprine (Imuran)\n• benoxaprofen (Oraflex)\n• capotril (Capoten)\n• carbamazepine (Tegretol)\n• cimetidine (Tagamet)\n• hydralazine hydrochloride (Apresoline Hydrochloride)\n• imipramine (Tofranil)\n• penicillin\n• quinidine sulfate (Quinidex)\n• ranitidine (Zantac)\n• sulfonamides (Apo-Sulfatrim, sulfamethoxazole)\n• sulindac (Clinoril, Saldac)\nKEY TERMS\nBile—A bitter yellow-green substance produced by\nthe liver. Bile breaks down fats in the small intestine\nso that they can be used by the body. It is stored in\nthe gallbladder and passes from the gallbladder\nthrough the common bile duct to the top of the\nsmall intestine (duodenum) as needed to digest fat.\nBiliary—Of bile or of the gallbladder and bile ducts\nthat transport bile and make up the biliary system or\ntract.\nEndoscopic retrograde cholangiopancreatography—\nA diagnostic procedure for\n\n. Idiosyncratic reactions may occur at the\nonset of treatment or at a later time. Allergic responses\nare varied and are not related to the amount of medica-\ntion being taken.\nCauses and symptoms\nIntrahepatic cholestasis is usually caused by hepati-\ntis or by medications that can produce symptoms resem-\nbling hepatitis. Phenothiazine-derivative drugs, including\nchlorpromazine, can cause sudden fever and inflamma-\ntion. Symptoms usually disappear after use of the drug(s)\nis stopped. In rare cases, a condition resembling chronic\nbiliary cirrhosis (a progressive disease characterized by\ndestruction of small bile ducts) persists even after the\nmedication is stopped. Some patients experience a simi-\nlar reaction in response to tricyclic antidepressants\n(amitriptyline, imipramine), phenylbutazone (Butazo-\nlidin), erythromycin estolate (Estomycin, Purmycin), and\nother drugs. Intrahepatic cholestasis may also be caused\nby alcoholic liver disease, primary biliary cirrhosis ,\ncancer that has spre\n\n. This is rather\ncomplicated surgery and carries a mortality rate of 2%.\nOther treatment\nExtracorporeal shock-wave lithotripsy (ESWL) was\nfirst used to break up kidney stones . The technique has\nbeen extended to the treatment of gallstones, in both the\ngallbladder and bile ducts. It is often combined with\nendoscopic procedures to ease the passage of fragmented\nstones, or oral medications that can dissolve the frag-\nments. Rarely, stones are also dissolved by instilling vari-\nous chemicals such as ether directly into the bile ducts.\nPrognosis\nThe outlook for those with cholangitis has markedly\nimproved in the last several years due in large part to the\ndevelopment of the techniques described above. For those\npatients whose episode of infection is caused by some-\nthing other than a simple stone, the future is not as bright,\nbut still often responsive to treatment. Some patients with\nautoimmune disease will need liver transplantation.\nPrevention\nThis involves eliminating those factors tha",
+  "documents": [
+    "and usually disappear after the drug is discontinued.\nOther drugs that can cause cholestasis include:\n• allopurinol (Zyloprim)\n• amitriptyline (Elavil)\n• azathioprine (Imuran)\n• benoxaprofen (Oraflex)\n• capotril (Capoten)\n• carbamazepine (Tegretol)\n• cimetidine (Tagamet)\n• hydralazine hydrochloride (Apresoline Hydrochloride)\n• imipramine (Tofranil)\n• penicillin\n• quinidine sulfate (Quinidex)\n• ranitidine (Zantac)\n• sulfonamides (Apo-Sulfatrim, sulfamethoxazole)\n• sulindac (Clinoril, Saldac)\nKEY TERMS\nBile—A bitter yellow-green substance produced by\nthe liver. Bile breaks down fats in the small intestine\nso that they can be used by the body. It is stored in\nthe gallbladder and passes from the gallbladder\nthrough the common bile duct to the top of the\nsmall intestine (duodenum) as needed to digest fat.\nBiliary—Of bile or of the gallbladder and bile ducts\nthat transport bile and make up the biliary system or\ntract.\nEndoscopic retrograde cholangiopancreatography—\nA diagnostic procedure for mapping the pancreatic\nand common bile ducts. A flexible tube with a light\ntransmitter (fiberoptics) is placed in the duct. A con-\ntrast dye is instilled directly into the duct and a series\nof x-ray images are taken.\nComputed tomography scans (CT) —An imaging\ntechnique in which cross-sectional x rays of the\nbody are compiled to create a three-dimensional\nimage of the body’s internal structures.\nHepatic— Of the liver, from the Greek hepar.\nLiver function tests —Tests used to evaluate liver\nmetabolism, storage, filtration, and excretion",
+    ". Idiosyncratic reactions may occur at the\nonset of treatment or at a later time. Allergic responses\nare varied and are not related to the amount of medica-\ntion being taken.\nCauses and symptoms\nIntrahepatic cholestasis is usually caused by hepati-\ntis or by medications that can produce symptoms resem-\nbling hepatitis. Phenothiazine-derivative drugs, including\nchlorpromazine, can cause sudden fever and inflamma-\ntion. Symptoms usually disappear after use of the drug(s)\nis stopped. In rare cases, a condition resembling chronic\nbiliary cirrhosis (a progressive disease characterized by\ndestruction of small bile ducts) persists even after the\nmedication is stopped. Some patients experience a simi-\nlar reaction in response to tricyclic antidepressants\n(amitriptyline, imipramine), phenylbutazone (Butazo-\nlidin), erythromycin estolate (Estomycin, Purmycin), and\nother drugs. Intrahepatic cholestasis may also be caused\nby alcoholic liver disease, primary biliary cirrhosis ,\ncancer that has spread (metastasized) from another part\nof the body, and a number of rare disorders.\nExtrahepatic cholestasis is most often caused by a stone\nobstructing the passage through which bile travels from the\ngallbladder to the small intestine (common bile duct) or by\npancreatic cancer. Less often, the condition occurs as a result\nof non-cancerous narrowing of the common duct (strictures),\nductal carcinoma, or disorders of the pancreas.\nCholestasis caused by the use of steroids causes lit-\ntle, if any, inflammation. Symptoms develop gradually\nGALE ENCYCLOPEDIA OF MEDICINE 2 783\nCholestasis\nGEM -0625 to 1002 - C  10/22/03 6:11 PM  Page 783",
+    ". This is rather\ncomplicated surgery and carries a mortality rate of 2%.\nOther treatment\nExtracorporeal shock-wave lithotripsy (ESWL) was\nfirst used to break up kidney stones . The technique has\nbeen extended to the treatment of gallstones, in both the\ngallbladder and bile ducts. It is often combined with\nendoscopic procedures to ease the passage of fragmented\nstones, or oral medications that can dissolve the frag-\nments. Rarely, stones are also dissolved by instilling vari-\nous chemicals such as ether directly into the bile ducts.\nPrognosis\nThe outlook for those with cholangitis has markedly\nimproved in the last several years due in large part to the\ndevelopment of the techniques described above. For those\npatients whose episode of infection is caused by some-\nthing other than a simple stone, the future is not as bright,\nbut still often responsive to treatment. Some patients with\nautoimmune disease will need liver transplantation.\nPrevention\nThis involves eliminating those factors that increase\nthe risk of infection of the bile ducts, mainly stones and\nstrictures. If it is medically possible, patients who have\ntheir gallbladder and suffer a bout of cholangitis should\nundergo surgical removal of the gallbladder and removal\nof any stones.\nFor other patients, a variety of therapies as outlined\nabove, including dissolving small stones with bile acids,\nare also available. A combination of several of these\nmethods is needed in some patients. Patients should dis-\ncuss the risks and alternatives of these treatments with\ntheir physicians.\nResources\nBOOKS\nBilhartz, Lyman E., and Jay D. Horton. “Gallstone Disease and\nIts Complications.” In Sleisenger & Fordtran’s Gastroin-\ntestinal and Liver Disease, ed. Mark Feldman, et al.\nPhiladelphia: W. B. Saunders Co., 1997.\nGreenberger, Norton J., and Kurt J. Isselbacher. “Diseases of\nthe Bile Ducts.” In Harrison’s Principles of Internal Med-\nicine, ed. Anthony S. Fauci, et al. New York: McGraw-\nHill, 1997.\nMulvihill, Sean J"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [],
+    "risk": "low",
+    "needs_revision": false
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 2,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 625.0,
+      "usage": {
+        "prompt_tokens": 868,
+        "completion_tokens": 275
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 734.0,
+      "usage": {
+        "prompt_tokens": 1205,
+        "completion_tokens": 208
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2073,
+    "completion_tokens": 483
+  },
+  "cost_usd": 0.001027,
+  "latency_ms": 5844.0,
+  "wall_clock_ms": 17844.0,
+  "paced_ms": 12000.0,
+  "llm_time_ms": 1359.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-030__medigenius",
+  "written_at": 1798565084.5686605
+}

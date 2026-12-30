@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-020",
+  "system": "medigenius",
+  "query": "baby not getting enough oxygen around the time of birth",
+  "gold_chunk_id": "1593",
+  "topic": "perinatal asphyxia",
+  "answer": "A baby who does not receive enough oxygen during birth may experience perinatal asphyxia, which can cause breathing difficulties, a low heart rate, or a limp appearance right after delivery. Prompt medical evaluation—often including oxygen therapy, gentle stimulation, and possibly assisted ventilation—is essential to support the infant’s breathing and prevent complications. If you notice any of these signs, please contact your obstetric or pediatric team (or emergency services) immediately for urgent assessment and care.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 657.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 173
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 173
+  },
+  "cost_usd": 0.000163,
+  "latency_ms": 704.0,
+  "wall_clock_ms": 4954.0,
+  "paced_ms": 4250.0,
+  "llm_time_ms": 657.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-020__medigenius",
+  "written_at": 1798561987.5423243
+}

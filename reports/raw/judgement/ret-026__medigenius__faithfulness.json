@@ -1,0 +1,32 @@
+{
+  "target_case_id": "ret-026__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "infant colic",
+  "gold_chunk_id": "684",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": true, \"relationship\": \"supported\", \"unsupported_claims\": [\"gentle white‑noise\", \"warm bath\", \"swaddling\", \"calming music\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": true,
+    "relationship": "supported",
+    "unsupported_claims": [
+      "gentle white‑noise",
+      "warm bath",
+      "swaddling",
+      "calming music"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 876,
+    "completion_tokens": 217,
+    "reasoning_tokens": 170
+  },
+  "latency_ms": 719.0,
+  "error": null,
+  "case_id": "ret-026__medigenius__faithfulness",
+  "written_at": 1798563429.6110535
+}

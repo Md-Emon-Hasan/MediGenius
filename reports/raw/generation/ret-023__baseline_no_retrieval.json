@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-023",
+  "system": "baseline_no_retrieval",
+  "query": "what happens during a brain wave test and how long does it take",
+  "gold_chunk_id": "1565",
+  "topic": "EEG procedure",
+  "answer": "A brain‑wave test, or electroencephalogram (EEG), involves placing small, painless electrodes on the scalp to record the brain’s electrical activity while you sit or lie still; you may be asked to relax, breathe normally, and sometimes look at flashing lights or perform simple tasks. The procedure usually takes about 30–60 minutes, although the actual recording time is often only 15–20 minutes, with the remainder spent preparing the electrodes and reviewing the results with you. If you have any concerns or feel uncomfortable at any point, let the technologist know—they’re there to help you feel safe and at ease.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 656.0,
+      "usage": {
+        "prompt_tokens": 125,
+        "completion_tokens": 171
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 125,
+    "completion_tokens": 171
+  },
+  "cost_usd": 0.000163,
+  "latency_ms": 672.0,
+  "wall_clock_ms": 5188.0,
+  "paced_ms": 4516.0,
+  "llm_time_ms": 656.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-023__baseline_no_retrieval",
+  "written_at": 1798565018.23424
+}

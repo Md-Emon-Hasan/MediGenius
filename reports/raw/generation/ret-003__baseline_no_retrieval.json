@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-003",
+  "system": "baseline_no_retrieval",
+  "query": "what makes the food pipe go into painful spasms that feel like a heart attack",
+  "gold_chunk_id": "1336",
+  "topic": "diffuse esophageal spasm",
+  "answer": "Esophageal spasms—sudden, uncoordinated contractions of the food pipe—can produce intense, squeezing chest pain that many people mistake for a heart attack; they are often triggered by reflux of stomach acid, very hot or cold foods, caffeine, alcohol, stress, or underlying motility disorders such as diffuse esophageal spasm. If you experience these episodes repeatedly or the pain is severe, it’s important to have a healthcare professional evaluate you (often with an upper‑GI endoscopy or esophageal motility study) to rule out cardiac causes and determine the best treatment plan. In the meantime, avoiding known triggers, eating smaller meals, and staying upright after meals may help reduce the frequency of the spasms.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 766.0,
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 237
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 128,
+    "completion_tokens": 237
+  },
+  "cost_usd": 0.000211,
+  "latency_ms": 766.0,
+  "wall_clock_ms": 5266.0,
+  "paced_ms": 4500.0,
+  "llm_time_ms": 766.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-003__baseline_no_retrieval",
+  "written_at": 1798560877.2694347
+}

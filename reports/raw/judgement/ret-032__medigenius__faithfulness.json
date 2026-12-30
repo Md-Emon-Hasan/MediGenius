@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-032__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "DiGeorge syndrome",
+  "gold_chunk_id": "1342",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"contradicts\", \"unsupported_claims\": [\"The answer states that the chance of passing the deletion is \\\"roughly\\\" unspecified, whereas the reference passage specifies a 50% chance.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "contradicts",
+    "unsupported_claims": [
+      "The answer states that the chance of passing the deletion is \"roughly\" unspecified, whereas the reference passage specifies a 50% chance."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 91,
+    "reasoning_tokens": 33
+  },
+  "latency_ms": 312.0,
+  "error": null,
+  "case_id": "ret-032__medigenius__faithfulness",
+  "written_at": 1798565422.7316
+}

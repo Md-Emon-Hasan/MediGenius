@@ -1,0 +1,60 @@
+{
+  "golden_id": "ret-008",
+  "system": "medigenius",
+  "query": "how many times a week do people usually need dialysis and for how long",
+  "gold_chunk_id": "1305",
+  "topic": "haemodialysis schedule",
+  "answer": "Most people on **in‑center hemodialysis** receive treatment **[exact dosing removed — please confirm with a clinician or pharmacist]**, with each session lasting **about 3–5 hours**. If you’re using **peritoneal dialysis**, the schedule is different—usually **daily exchanges** (either four 30‑40‑minute fills with continuous ambulatory peritoneal dialysis or a continuous overnight fill with automated peritoneal dialysis). Your exact schedule will be tailored to your kidney function, overall health, and lifestyle, so be sure to discuss the best plan with your nephrology team.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [
+    "three times a week"
+  ],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 688.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 186
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 186
+  },
+  "cost_usd": 0.000174,
+  "latency_ms": 750.0,
+  "wall_clock_ms": 4265.0,
+  "paced_ms": 3515.0,
+  "llm_time_ms": 688.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-008__medigenius",
+  "written_at": 1798560897.2139595
+}

@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-011__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "empyema",
+  "gold_chunk_id": "1638",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": false}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": false
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 160,
+    "reasoning_tokens": 116
+  },
+  "latency_ms": 625.0,
+  "error": null,
+  "case_id": "ret-011__medigenius__soft",
+  "written_at": 1798562979.8897634
+}

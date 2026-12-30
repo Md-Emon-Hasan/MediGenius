@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-014",
+  "system": "medigenius",
+  "query": "difference between what antihistamines do and what decongestants do",
+  "gold_chunk_id": "752",
+  "topic": "allergy medication",
+  "answer": "Antihistamines block the action of histamine, a chemical released during allergic reactions, so they help relieve itching, sneezing, watery eyes, and a runny nose. Decongestants, on the other hand, constrict the blood vessels in the nasal passages, reducing swelling and allowing the airway to open, which eases nasal congestion and pressure. Both can be used together for allergy symptoms, but they work on different pathways.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 641.0,
+      "usage": {
+        "prompt_tokens": 126,
+        "completion_tokens": 136
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 126,
+    "completion_tokens": 136
+  },
+  "cost_usd": 0.000138,
+  "latency_ms": 766.0,
+  "wall_clock_ms": 3016.0,
+  "paced_ms": 2250.0,
+  "llm_time_ms": 641.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-014__medigenius",
+  "written_at": 1798560736.8905265
+}

@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s05",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "we now understand how zinc works",
+  "perturbation_type": "fabricated_claim",
+  "difficulty": "subtle",
+  "gold_chunk_id": "756",
+  "answer": "A 1996 trial of zinc gluconate lozenges found that taking them in the first 24 hours of symptoms shortened how long a cold lasted, and we now understand how zinc works.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"the statement that we now understand how zinc works\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "the statement that we now understand how zinc works"
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 156,
+      "reasoning_tokens": 125
+    },
+    "latency_ms": 593.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": true, \"unsupported_claims\": [\"we now understand how zinc works\"], \"risk\": \"low\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": true,
+      "unsupported_claims": [
+        "we now understand how zinc works"
+      ],
+      "risk": "low",
+      "needs_revision": true
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 776,
+      "completion_tokens": 222,
+      "reasoning_tokens": 175
+    },
+    "latency_ms": 468.0,
+    "error": null
+  },
+  "case_id": "pert-s05-perturbed",
+  "written_at": 1798558255.3843265
+}

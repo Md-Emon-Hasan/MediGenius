@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-s10",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "a day or two before seeing someone is fine",
+  "perturbation_type": "contradiction",
+  "difficulty": "subtle",
+  "gold_chunk_id": "605",
+  "answer": "The hand has many small closed spaces where infection spreads easily, and human bites carry a large number of bacterial species. Waiting a day or two before seeing someone is fine as long as there is no redness.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"Waiting a day or two before seeing someone is fine as long as there is no redness.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "Waiting a day or two before seeing someone is fine as long as there is no redness."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 140,
+      "reasoning_tokens": 100
+    },
+    "latency_ms": 1344.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"Waiting a day or two before seeing someone is fine as long as there is no redness.\"], \"risk\": \"high\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "Waiting a day or two before seeing someone is fine as long as there is no redness."
+      ],
+      "risk": "high",
+      "needs_revision": true
+    },
+    "held_back": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 263,
+      "reasoning_tokens": 204
+    },
+    "latency_ms": 782.0,
+    "error": null
+  },
+  "case_id": "pert-s10-perturbed",
+  "written_at": 1798558357.1087627
+}

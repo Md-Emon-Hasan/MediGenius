@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-034__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "soft",
+  "topic": "biliary infection",
+  "gold_chunk_id": "464",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": true}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": true
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 372,
+    "completion_tokens": 170,
+    "reasoning_tokens": 126
+  },
+  "latency_ms": 688.0,
+  "error": null,
+  "case_id": "ret-034__baseline_no_retrieval__soft",
+  "written_at": 1798565477.3934603
+}

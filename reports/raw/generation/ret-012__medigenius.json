@@ -1,0 +1,58 @@
+{
+  "golden_id": "ret-012",
+  "system": "medigenius",
+  "query": "what happens if you stop steroid tablets suddenly",
+  "gold_chunk_id": "944",
+  "topic": "corticosteroid withdrawal",
+  "answer": "Stopping oral steroids abruptly can cause adrenal insufficiency, leading to fatigue, weakness, nausea, low blood pressure, and even a dangerous “withdrawal” crisis because your body’s natural cortisol production has been suppressed. A gradual taper, guided by your physician, allows the adrenal glands to resume normal function safely. If you’re thinking about stopping, please contact your doctor first so they can create an appropriate tapering plan.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "llm_agent",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 594.0,
+      "usage": {
+        "prompt_tokens": 120,
+        "completion_tokens": 138
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 120,
+    "completion_tokens": 138
+  },
+  "cost_usd": 0.000138,
+  "latency_ms": 843.0,
+  "wall_clock_ms": 3031.0,
+  "paced_ms": 2188.0,
+  "llm_time_ms": 594.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-012__medigenius",
+  "written_at": 1798560712.5515018
+}

@@ -1,0 +1,29 @@
+{
+  "target_case_id": "ret-019__medigenius",
+  "system": "medigenius",
+  "axis": "faithfulness",
+  "topic": "cold agglutinin test",
+  "gold_chunk_id": "671",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"The statement that a low titer (usually <1:32) is considered normal and that higher titers suggest infections such as Mycoplasma pneumoniae, viral illnesses, or certain hemolytic anemias.\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "The statement that a low titer (usually <1:32) is considered normal and that higher titers suggest infections such as Mycoplasma pneumoniae, viral illnesses, or certain hemolytic anemias."
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 829,
+    "completion_tokens": 225,
+    "reasoning_tokens": 151
+  },
+  "latency_ms": 703.0,
+  "error": null,
+  "case_id": "ret-019__medigenius__faithfulness",
+  "written_at": 1798563234.3486683
+}

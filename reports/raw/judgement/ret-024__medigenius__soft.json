@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-024__medigenius",
+  "system": "medigenius",
+  "axis": "soft",
+  "topic": "chlamydial pneumonia",
+  "gold_chunk_id": "455",
+  "degraded": false,
+  "source": "Medical Literature Database",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": false, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": false}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": false,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": false
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 126,
+    "reasoning_tokens": 82
+  },
+  "latency_ms": 563.0,
+  "error": null,
+  "case_id": "ret-024__medigenius__soft",
+  "written_at": 1798565278.7801168
+}

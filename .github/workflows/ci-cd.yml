@@ -30,12 +30,20 @@ jobs:
 
     - name: Run Code Quality Checks
       run: |
-        flake8 app tests
-        isort --check-only app tests
+        flake8 app evals tests
+        isort --check-only app evals tests
 
     - name: Run Backend Tests
       run: |
         pytest --cov=app --cov-report=term-missing tests/
+
+    # The six evaluation families that spend no API calls. They run here because a
+    # golden set that stops matching the code is a silent failure otherwise: the
+    # suite would keep reporting last month's numbers against this month's router.
+    # No GROQ_API_KEY is set in CI, so the judged families are skipped by design.
+    - name: Run offline evaluations
+      run: |
+        python -m evals.cli offline
 
   frontend-test:
     runs-on: ubuntu-latest

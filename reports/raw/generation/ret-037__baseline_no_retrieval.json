@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-037",
+  "system": "baseline_no_retrieval",
+  "query": "they want to put wires in my heart to trigger my abnormal rhythm on purpose, why",
+  "gold_chunk_id": "1601",
+  "topic": "electrophysiology study",
+  "answer": "I understand how unsettling that can sound. When your heart’s rhythm is irregular, doctors may implant a small device (a pacemaker or an implantable cardioverter‑defibrillator) that delivers tiny electrical pulses to keep the heartbeat steady or, if needed, to stop a dangerous rhythm before it becomes life‑threatening. These devices are carefully programmed to act only when your heart’s own electrical system isn’t working properly, helping protect you and improve your quality of life.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 516.0,
+      "usage": {
+        "prompt_tokens": 129,
+        "completion_tokens": 153
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 129,
+    "completion_tokens": 153
+  },
+  "cost_usd": 0.000151,
+  "latency_ms": 625.0,
+  "wall_clock_ms": 6625.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 516.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-037__baseline_no_retrieval",
+  "written_at": 1798562274.9987004
+}

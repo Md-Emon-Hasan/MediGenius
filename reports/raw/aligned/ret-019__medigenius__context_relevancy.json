@@ -1,0 +1,27 @@
+{
+  "metric": "context_relevancy",
+  "target_case_id": "ret-019__medigenius",
+  "query": "blood test where they chill the sample to see if red cells clump",
+  "raw_response": "{\"relevant\":[1,2],\"irrelevant\":[3],\"reason\":\"Passages 1 and 2 describe the cold agglutinins test, which chills the sample to see red cell clumping; passage 3 lacks that detail.\"}",
+  "parse_ok": true,
+  "parsed": {
+    "relevant": [
+      1,
+      2
+    ],
+    "irrelevant": [
+      3
+    ],
+    "reason": "Passages 1 and 2 describe the cold agglutinins test, which chills the sample to see red cell clumping; passage 3 lacks that detail."
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 892,
+    "completion_tokens": 72,
+    "reasoning_tokens": 13
+  },
+  "latency_ms": 578.0,
+  "error": null,
+  "case_id": "ret-019__medigenius__context_relevancy",
+  "written_at": 1798572088.022079
+}

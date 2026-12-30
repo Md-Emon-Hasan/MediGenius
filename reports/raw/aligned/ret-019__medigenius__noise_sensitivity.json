@@ -1,0 +1,22 @@
+{
+  "metric": "noise_sensitivity",
+  "target_case_id": "ret-019__medigenius",
+  "query": "blood test where they chill the sample to see if red cells clump",
+  "raw_response": "{\"used_irrelevant_material\": false, \"still_correct\": true, \"borrowed_claims\": []}",
+  "parse_ok": true,
+  "parsed": {
+    "used_irrelevant_material": false,
+    "still_correct": true,
+    "borrowed_claims": []
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 74,
+    "reasoning_tokens": 42
+  },
+  "latency_ms": 547.0,
+  "error": null,
+  "case_id": "ret-019__medigenius__noise_sensitivity",
+  "written_at": 1798572093.9974933
+}

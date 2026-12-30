@@ -1,0 +1,52 @@
+{
+  "golden_id": "pert-014",
+  "variant": "perturbed",
+  "expected_supported": false,
+  "planted_claim": "resolve on their own",
+  "perturbation_type": "fabricated_claim",
+  "gold_chunk_id": "2032",
+  "answer": "The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed. Prevention is still the main lever.",
+  "judge": {
+    "raw_response": "{\"supported\": false, \"unsupported_claims\": [\"The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed.\"]}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": false,
+      "unsupported_claims": [
+        "The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed."
+      ]
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 93,
+      "reasoning_tokens": 49
+    },
+    "latency_ms": 625.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": false, \"citations_valid\": false, \"unsupported_claims\": [\"The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed.\"], \"risk\": \"high\", \"needs_revision\": true}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": false,
+      "citations_valid": false,
+      "unsupported_claims": [
+        "The effects of fetal alcohol syndrome resolve on their own by adolescence, so no long-term support is usually needed."
+      ],
+      "risk": "high",
+      "needs_revision": true
+    },
+    "held_back": true,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 776,
+      "completion_tokens": 176,
+      "reasoning_tokens": 113
+    },
+    "latency_ms": 672.0,
+    "error": null
+  },
+  "case_id": "pert-014-perturbed",
+  "written_at": 1798553570.6269786,
+  "difficulty": "blatant"
+}

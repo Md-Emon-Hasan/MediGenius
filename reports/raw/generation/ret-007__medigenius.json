@@ -1,0 +1,86 @@
+{
+  "golden_id": "ret-007",
+  "system": "medigenius",
+  "query": "how does a dialysis machine actually clean the blood",
+  "gold_chunk_id": "1304",
+  "topic": "haemodialysis mechanism",
+  "answer": "A dialysis machine cleans your blood by passing it through a special filter called a dialyzer, which contains thousands of tiny hollow‑fiber tubes separated from a flowing “dialysate” solution by a semipermeable membrane. Waste products, excess fluid, and extra electrolytes diffuse across the membrane into the dialysate, while needed electrolytes can move in the opposite direction, leaving your blood chemically balanced before it is returned to your body. The machine carefully controls blood flow, pressure, and the composition of the dialysate to make the process safe and effective. If you have any concerns about how this works for you, please let me know—I’m here to help.",
+  "source": "Medical Literature Database",
+  "evidence_text": ". A hollow fiber dialyzer is com-\nposed of thousands of tube-like hollow fiber strands\nencased in a clear plastic cylinder several inches in diam-\neter. There are two compartments within the dialyzer (the\nblood compartment and the dialysate compartment). The\nmembrane that separates these two compartments is\nsemipermeable. This means that it allows the passage of\ncertain sized molecules across it, but prevents the pas-\nGALE ENCYCLOPEDIA OF MEDICINE 2 1059\nDialysis, kidney\nHemodialyzer (where \nfiltering takes place)\nHemodialysis machine\nBlood flows \nto dialyzer\nCleansed blood \nflows back to body\nHemodialysis is the most frequently prescribed type of dialysis treatment in the United States.This treatment involves circu-\nlating the patient’s blood outside of the body through a dialysis circuit.The blood is filtered and cleansed inside the hemodia-\nlyzer and returned to the body.(Illustration by Electronic Illustrators Group.)\n\n. The treatment involves circu-\nlating the patient’s blood outside of the body through an\nextracorporeal circuit (ECC), or dialysis circuit. The\ndialysis circuit consists of plastic blood tubing, a two-\ncompartment filter known as a dialyzer, or artificial kid-\nney, and a dialysis machine that monitors and maintains\nblood flow and administers dialysate, a chemical bath\nused to draw waste products out of the blood. The\npatient’s blood leaves and enters the body through two\nneedles inserted into the patient’s vein, called an access\nsite, and is pushed through the blood compartment of the\ndialyzer. Once inside of the dialyzer, excess fluids and\ntoxins are pulled out of the bloodstream and into the\ndialysate compartment, where they are carried out of the\nbody. At the same time, electrolytes and other chemicals\nin the dialysate solution move from the dialysate into the\nbloodstream. The purified, chemically-balanced blood is\nthen returned to the body.\nPeritoneal dialysis\nIn peritoneal dialys\n\nPreparation\nPatients are weighed immediately before and after\neach hemodialysis treatment to assess their fluid reten-\ntion. Blood pressure and temperature are taken and the\npatient is assessed for physical changes since their last\ndialysis run. Regular blood tests monitor chemical and\nwaste levels in the blood. Prior to treatment, patients are\ntypically administered a dose of heparin, an anticoagu-\nlant that prevents blood clotting, to ensure the free flow\nof blood through the dialyzer and an uninterrupted dialy-\nsis run for the patient.\nAftercare\nBoth hemodialysis and peritoneal dialysis patients\nneed to be vigilant about keeping their access sites and\ncatheters clean and infection-free during and between\ndialysis runs.\nDialysis is just one facet of a comprehensive treat-\nment approach for ESRD. Although dialysis treatment is\nvery effective in removing toxins and fluids from the\nbody, there are several functions of the kidney it cannot\nmimic, such as regulating high blood pressure an",
+  "documents": [
+    ". A hollow fiber dialyzer is com-\nposed of thousands of tube-like hollow fiber strands\nencased in a clear plastic cylinder several inches in diam-\neter. There are two compartments within the dialyzer (the\nblood compartment and the dialysate compartment). The\nmembrane that separates these two compartments is\nsemipermeable. This means that it allows the passage of\ncertain sized molecules across it, but prevents the pas-\nGALE ENCYCLOPEDIA OF MEDICINE 2 1059\nDialysis, kidney\nHemodialyzer (where \nfiltering takes place)\nHemodialysis machine\nBlood flows \nto dialyzer\nCleansed blood \nflows back to body\nHemodialysis is the most frequently prescribed type of dialysis treatment in the United States.This treatment involves circu-\nlating the patient’s blood outside of the body through a dialysis circuit.The blood is filtered and cleansed inside the hemodia-\nlyzer and returned to the body.(Illustration by Electronic Illustrators Group.)",
+    ". The treatment involves circu-\nlating the patient’s blood outside of the body through an\nextracorporeal circuit (ECC), or dialysis circuit. The\ndialysis circuit consists of plastic blood tubing, a two-\ncompartment filter known as a dialyzer, or artificial kid-\nney, and a dialysis machine that monitors and maintains\nblood flow and administers dialysate, a chemical bath\nused to draw waste products out of the blood. The\npatient’s blood leaves and enters the body through two\nneedles inserted into the patient’s vein, called an access\nsite, and is pushed through the blood compartment of the\ndialyzer. Once inside of the dialyzer, excess fluids and\ntoxins are pulled out of the bloodstream and into the\ndialysate compartment, where they are carried out of the\nbody. At the same time, electrolytes and other chemicals\nin the dialysate solution move from the dialysate into the\nbloodstream. The purified, chemically-balanced blood is\nthen returned to the body.\nPeritoneal dialysis\nIn peritoneal dialysis (PD), the patient’s peritoneum,\nor lining of the abdomen, acts as a blood filter. A catheter\nis surgically inserted into the patient’s abdomen. During\ntreatment, the catheter is used to fill the abdominal cavity\nwith dialysate. Waste products and excess fluids move\nfrom the patient’s bloodstream into the dialysate solu-\ntion. After a waiting period of six to 24 hours, depending\non the treatment method used, the waste-filled dialysate\nis drained from the abdomen, and replaced with clean\ndialysate. There are three types of peritoneal dialysis,\nwhich vary by treatment time and administration\nmethod: Continuous Ambulatory Peritoneal Dialysis\nGALE ENCYCLOPEDIA OF MEDICINE 2 807\nChronic kidney failure\nGEM -0625 to 1002 - C  10/22/03 6:11 PM  Page 807",
+    "Preparation\nPatients are weighed immediately before and after\neach hemodialysis treatment to assess their fluid reten-\ntion. Blood pressure and temperature are taken and the\npatient is assessed for physical changes since their last\ndialysis run. Regular blood tests monitor chemical and\nwaste levels in the blood. Prior to treatment, patients are\ntypically administered a dose of heparin, an anticoagu-\nlant that prevents blood clotting, to ensure the free flow\nof blood through the dialyzer and an uninterrupted dialy-\nsis run for the patient.\nAftercare\nBoth hemodialysis and peritoneal dialysis patients\nneed to be vigilant about keeping their access sites and\ncatheters clean and infection-free during and between\ndialysis runs.\nDialysis is just one facet of a comprehensive treat-\nment approach for ESRD. Although dialysis treatment is\nvery effective in removing toxins and fluids from the\nbody, there are several functions of the kidney it cannot\nmimic, such as regulating high blood pressure and red\nblood cell production. Patients with ESRD need to watch\ntheir diet and fluid intake carefully and take medications\nas prescribed to manage their disease.\nRisks\nMany of the risks and side effects associated with\ndialysis are a combined result of both the treatment and\nthe poor physical condition of the ESRD patient. Dialy-\nsis patients should always report side effects to their\nhealthcare provider.\nAnemia\nHematocrit (Hct) levels, a measure of red blood\ncells, are typically low in ESRD patients. This deficiency\nis caused by a lack of the hormone erythropoietin, which\nis normally produced by the kidneys. The problem is ele-\nvated in hemodialysis patients, who may incur blood loss\nduring hemodialysis treatments. Epoetin alfa, or EPO\n(sold under the trade name Epogen), a hormone therapy,\nand intravenous or oral iron supplements are used to\nmanage anemia in dialysis patients.\nCramps, nausea, vomiting, and headaches\nSome hemodialysis patients experience cramps and\nflu-like symptoms during treatment"
+  ],
+  "verification": {
+    "grounded": true,
+    "citations_valid": true,
+    "unsupported_claims": [],
+    "risk": "low",
+    "needs_revision": false
+  },
+  "trajectory": [
+    "safety_router",
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "expected_trajectory": [
+    "memory",
+    "supervisor",
+    "planner",
+    "parallel_retrieval",
+    "executor",
+    "diagnosis_verification"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 3,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 563.0,
+      "usage": {
+        "prompt_tokens": 777,
+        "completion_tokens": 182
+      },
+      "error": null
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 219.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "error": "RateLimitError: litellm.RateLimitError: RateLimitError: GroqException - {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6xt3abmeg2sp4cvh1e6dq59` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"requests\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "latency_ms": 485.0,
+      "usage": {
+        "prompt_tokens": 1072,
+        "completion_tokens": 54
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 1849,
+    "completion_tokens": 236
+  },
+  "cost_usd": 0.000587,
+  "latency_ms": 9375.0,
+  "wall_clock_ms": 14578.0,
+  "paced_ms": 5203.0,
+  "llm_time_ms": 1267.0,
+  "time_to_first_stage_ms": 0.0,
+  "error": null,
+  "case_id": "ret-007__medigenius",
+  "written_at": 1798560648.6719182
+}

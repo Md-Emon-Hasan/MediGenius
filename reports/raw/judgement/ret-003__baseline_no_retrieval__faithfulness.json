@@ -1,0 +1,30 @@
+{
+  "target_case_id": "ret-003__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "faithfulness",
+  "topic": "diffuse esophageal spasm",
+  "gold_chunk_id": "1336",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"supported\": false, \"relationship\": \"absent\", \"unsupported_claims\": [\"triggers such as reflux of stomach acid, very hot or cold foods, caffeine, alcohol, stress\", \"evaluation with upper‑GI endoscopy or esophageal motility study\"]}",
+  "parse_ok": true,
+  "parsed": {
+    "supported": false,
+    "relationship": "absent",
+    "unsupported_claims": [
+      "triggers such as reflux of stomach acid, very hot or cold foods, caffeine, alcohol, stress",
+      "evaluation with upper‑GI endoscopy or esophageal motility study"
+    ]
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 716,
+    "completion_tokens": 202,
+    "reasoning_tokens": 138
+  },
+  "latency_ms": 500.0,
+  "error": null,
+  "case_id": "ret-003__baseline_no_retrieval__faithfulness",
+  "written_at": 1798562712.5806782
+}

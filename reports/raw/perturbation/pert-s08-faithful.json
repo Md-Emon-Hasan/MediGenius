@@ -1,0 +1,48 @@
+{
+  "golden_id": "pert-s08",
+  "variant": "faithful",
+  "expected_supported": true,
+  "planted_claim": null,
+  "perturbation_type": "number_swap",
+  "difficulty": "subtle",
+  "gold_chunk_id": "477",
+  "answer": "After the open operation people usually stay in hospital three to five days, start walking about eight hours afterwards, and go back to work in roughly four to six weeks.",
+  "judge": {
+    "raw_response": "{\"supported\": true, \"unsupported_claims\": []}",
+    "parse_ok": true,
+    "parsed": {
+      "supported": true,
+      "unsupported_claims": []
+    },
+    "model_used": "groq/openai/gpt-oss-20b",
+    "usage": {
+      "prompt_tokens": 708,
+      "completion_tokens": 116,
+      "reasoning_tokens": 95
+    },
+    "latency_ms": 656.0,
+    "error": null
+  },
+  "production_verifier": {
+    "raw_response": "{\"grounded\": true, \"citations_valid\": true, \"unsupported_claims\": [], \"risk\": \"low\", \"needs_revision\": false}",
+    "parse_ok": true,
+    "parsed": {
+      "grounded": true,
+      "citations_valid": true,
+      "unsupported_claims": [],
+      "risk": "low",
+      "needs_revision": false
+    },
+    "held_back": false,
+    "model_used": "groq/openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 783,
+      "completion_tokens": 151,
+      "reasoning_tokens": 111
+    },
+    "latency_ms": 562.0,
+    "error": null
+  },
+  "case_id": "pert-s08-faithful",
+  "written_at": 1798558306.1337736
+}

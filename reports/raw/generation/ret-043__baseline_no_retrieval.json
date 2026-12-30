@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-043",
+  "system": "baseline_no_retrieval",
+  "query": "why do they cool the body down during heart surgery",
+  "gold_chunk_id": "881",
+  "topic": "therapeutic hypothermia",
+  "answer": "Cooling the body (inducing hypothermia) during heart surgery slows the heart’s metabolic demands, especially the oxygen needs of the heart and brain, which allows the surgeon to temporarily stop the heart and work on it safely. The lower temperature also helps protect vital organs from damage while blood flow is reduced or rerouted through a heart‑lung machine. This technique improves outcomes and reduces the risk of complications during the operation.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 343.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 121
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 121
+  },
+  "cost_usd": 0.000126,
+  "latency_ms": 468.0,
+  "wall_clock_ms": 6468.0,
+  "paced_ms": 6000.0,
+  "llm_time_ms": 343.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-043__baseline_no_retrieval",
+  "written_at": 1798562423.760333
+}

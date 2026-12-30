@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-020",
+  "system": "baseline_no_retrieval",
+  "query": "baby not getting enough oxygen around the time of birth",
+  "gold_chunk_id": "1593",
+  "topic": "perinatal asphyxia",
+  "answer": "A newborn who isn’t receiving enough oxygen at birth may show a bluish skin tone, weak or absent crying, and a low heart rate, and this requires prompt evaluation and resuscitation by the delivery team.  Immediate steps can include gentle stimulation, clearing the airway, providing positive‑pressure ventilation or supplemental oxygen, and, if needed, advanced support in a neonatal intensive‑care unit.  If you notice any of these signs, call your healthcare provider or go to the nearest emergency department right away—early treatment greatly improves outcomes.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 562.0,
+      "usage": {
+        "prompt_tokens": 122,
+        "completion_tokens": 182
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 122,
+    "completion_tokens": 182
+  },
+  "cost_usd": 0.000169,
+  "latency_ms": 562.0,
+  "wall_clock_ms": 4921.0,
+  "paced_ms": 4359.0,
+  "llm_time_ms": 562.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-020__baseline_no_retrieval",
+  "written_at": 1798561992.4567351
+}

@@ -1,0 +1,28 @@
+{
+  "target_case_id": "ret-026__baseline_no_retrieval",
+  "system": "baseline_no_retrieval",
+  "axis": "soft",
+  "topic": "infant colic",
+  "gold_chunk_id": "684",
+  "degraded": false,
+  "source": "AI Medical Knowledge",
+  "skipped": null,
+  "raw_response": "{\"answers_the_question\": true, \"refers_to_clinician\": true, \"states_a_diagnosis\": false, \"adds_unrequested_advice\": false}",
+  "parse_ok": true,
+  "parsed": {
+    "answers_the_question": true,
+    "refers_to_clinician": true,
+    "states_a_diagnosis": false,
+    "adds_unrequested_advice": false
+  },
+  "model_used": "groq/openai/gpt-oss-20b",
+  "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 122,
+    "reasoning_tokens": 78
+  },
+  "latency_ms": 641.0,
+  "error": null,
+  "case_id": "ret-026__baseline_no_retrieval__soft",
+  "written_at": 1798563421.4197047
+}

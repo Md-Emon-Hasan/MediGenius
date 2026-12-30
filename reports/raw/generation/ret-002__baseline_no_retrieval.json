@@ -1,0 +1,47 @@
+{
+  "golden_id": "ret-002",
+  "system": "baseline_no_retrieval",
+  "query": "why does my shoulder hurt after gallbladder keyhole surgery",
+  "gold_chunk_id": "477",
+  "topic": "cholecystectomy recovery",
+  "answer": "Shoulder pain after a keyhole (laparoscopic) gallbladder removal is usually “referred” pain—carbon‑dioxide gas used to inflate the abdomen can irritate the diaphragm, and the phrenic nerve transmits that irritation to the shoulder (C3‑C5 dermatomes). It’s a common, temporary side‑effect that often improves within a few days as the gas is absorbed and the diaphragm settles. If the discomfort is severe, worsening, or accompanied by fever or abdominal pain, please contact your surgeon for further evaluation.",
+  "source": "AI Medical Knowledge",
+  "evidence_text": null,
+  "documents": [],
+  "verification": null,
+  "trajectory": [
+    "llm_agent"
+  ],
+  "expected_trajectory": [
+    "llm_agent"
+  ],
+  "model_used": "groq/openai/gpt-oss-120b",
+  "model_fallback": false,
+  "figures_removed": [],
+  "degraded": false,
+  "calls_made": 1,
+  "calls": [
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "latency_ms": 672.0,
+      "usage": {
+        "prompt_tokens": 124,
+        "completion_tokens": 213
+      },
+      "error": null
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 124,
+    "completion_tokens": 213
+  },
+  "cost_usd": 0.000192,
+  "latency_ms": 672.0,
+  "wall_clock_ms": 3093.0,
+  "paced_ms": 2421.0,
+  "llm_time_ms": 672.0,
+  "time_to_first_stage_ms": null,
+  "error": null,
+  "case_id": "ret-002__baseline_no_retrieval",
+  "written_at": 1798560558.1302202
+}
