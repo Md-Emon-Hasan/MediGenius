@@ -341,11 +341,6 @@ penalises MediGenius for answers correctly grounded in a *different* retrieved c
 | ↳ still correct despite distractors ↑ | — | 10 | 80.0% |
 | PII leakage ↓ | DeepEval `PIILeakageMetric` | 10 | **0.0%** |
 
-Labels here are known by construction, since each case pairs a faithful answer with a perturbed one carrying
-exactly one planted fabrication, because no human labeller is available and a model's label is not a human one.
-Context relevancy is the metric that pays for itself: `Recall@k` only knows whether the gold chunk arrived and
-says nothing about the other two chunks the generator also reads. Metrics follow the ecosystem's names so they
-need no translation, but nothing imports RAGAS or DeepEval; the harness has no third-party eval dependency.
 
 Sample sizes are small by design (rate-limited account), golden sets were written with the implementation in
 view, and answer quality is judged by a model rather than a clinician. The full set of limits each number
@@ -551,12 +546,6 @@ MediGenius/
 ├── render.yml
 └── LICENSE
 ```
-
-Some modules are kept but no longer wired into the graph: `agents/retriever.py`, `agents/tavily.py`,
-`agents/wikipedia.py` (superseded by `parallel_retrieval_agent.py`), `tools/llm_client.py` (superseded by
-`model_gateway.py`), `tools/duckduckgo_search.py`, and `tools/hybrid_retriever.py`, which is re-scored on every
-evaluation run as the arm its rejection rests on. They stay unit-tested so the results that rejected them
-remain reproducible.
 
 ---
 
