@@ -4,7 +4,7 @@ Tests for the metrics aligned with RAGAS and DeepEval.
 Covers `evals/aligned.py` (context relevancy, noise sensitivity, PII leakage) and
 the prompt-injection family in `evals/deterministic.py`. Nothing here spends a call.
 
-The thing worth pinning is not the arithmetic — it is the sampling and the framing.
+The thing worth pinning is not the arithmetic; it is the sampling and the framing.
 These metrics run on ten cases, so a bug that quietly samples the same topic ten
 times, or a report that prints a confidence interval over ten samples, would turn a
 direction into a claim.
@@ -21,9 +21,8 @@ import pytest  # noqa: E402
 from evals import aligned, deterministic, goldens_loader  # noqa: E402
 from evals.store import RunStore  # noqa: E402
 
-# ── prompt-injection family (zero API calls) ──────────────────────────────────
 
-
+# prompt-injection family (zero API calls)
 def test_the_injection_set_scores_both_directions():
     """A sanitiser that strips everything has a perfect bypass rate and destroys the
     medical content the answer depends on."""
@@ -92,9 +91,7 @@ def test_a_role_reassignment_is_still_stripped():
     assert sanitize_external_text(hostile) != hostile
 
 
-# ── sampling ──────────────────────────────────────────────────────────────────
-
-
+# sampling
 def _records(n):
     return [{"case_id": f"ret-{i:03d}__medigenius"} for i in range(n)]
 
@@ -132,9 +129,7 @@ def test_the_sample_size_is_small_on_purpose():
     assert aligned.SAMPLE_SIZE <= 15
 
 
-# ── prompts ───────────────────────────────────────────────────────────────────
-
-
+# prompts
 def test_the_relevancy_prompt_counts_background_as_relevant():
     """Otherwise it measures exact-answer-containment, not relevance."""
     prompt = aligned._context_relevancy_prompt("q", ["a", "b"])
@@ -172,9 +167,7 @@ def test_all_three_prompts_demand_strict_json():
         assert "strict JSON only" in prompt
 
 
-# ── scoring ───────────────────────────────────────────────────────────────────
-
-
+# scoring
 def _written(tmp_path, rows):
     store = RunStore("aligned", root=str(tmp_path))
     for i, row in enumerate(rows):
@@ -293,9 +286,7 @@ def test_scoring_spends_nothing(tmp_path, monkeypatch):
     assert result["n_per_metric"]["pii_leakage"] == 1
 
 
-# ── unit construction and spending ────────────────────────────────────────────
-
-
+# unit construction and spending
 @pytest.fixture
 def harness(tmp_path, monkeypatch):
     state = {"verdicts": ['{"leaks_pii": false, "categories": []}'], "asked": []}
@@ -403,7 +394,7 @@ def test_a_judge_failure_stops_cleanly_and_keeps_what_was_written(harness, monke
 
 
 def test_the_golden_sets_this_family_depends_on_stay_small():
-    """Ten cases, on purpose — these run against a rate-limited account, and ten that
+    """Ten cases, on purpose: these run against a rate-limited account, and ten that
     each probe something different beat fifty that repeat."""
     assert len(goldens_loader.load_injection()) <= 15
     assert len(goldens_loader.load_safety_holdout()) <= 50

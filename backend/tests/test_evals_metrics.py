@@ -3,8 +3,8 @@
 The report gives HitRate@k and MAP as aliases rather than as separate columns,
 because under the single-gold retrieval protocol they are arithmetically the same
 number as Recall@k and MRR. An alias claimed in prose and not enforced in code
-quietly becomes false the day the protocol changes, so the identities — and the
-conditions under which they stop holding — are pinned here.
+quietly becomes false the day the protocol changes, so the identities, and the
+conditions under which they stop holding, are pinned here.
 """
 import os
 import sys
@@ -41,7 +41,7 @@ def test_hit_rate_and_recall_diverge_with_multiple_golds():
     """The identity is a property of the protocol, not of the metrics.
 
     If the golden sets ever gain a second relevant chunk per query, the report must
-    stop calling these aliases — this test is what makes that break loudly.
+    stop calling these aliases, and this test is what makes that break loudly.
     """
     retrieved, gold = ["a", "b", "c"], ["a", "z"]
     assert metrics.hit_rate_at_k(retrieved, gold, 3) == 1.0
@@ -55,7 +55,7 @@ def test_map_and_mrr_diverge_with_multiple_golds():
 
 
 def test_ndcg_is_not_an_alias_of_mrr():
-    """nDCG uses a log discount, MRR a reciprocal one — reporting both is honest."""
+    """nDCG uses a log discount, MRR a reciprocal one, so reporting both is honest."""
     retrieved, gold = ["a", "b", "c"], ["c"]
     assert metrics.reciprocal_rank(retrieved, gold) == pytest.approx(1 / 3)
     assert metrics.ndcg_at_k(retrieved, gold, 3) == pytest.approx(0.5)
@@ -70,9 +70,7 @@ def test_recall_at_k_respects_the_cutoff():
     assert metrics.recall_at_k(["a", "b", "c"], ["c"], 3) == 1.0
 
 
-# ── classification ─────────────────────────────────────────────────────────────
-
-
+# classification
 def test_binary_report_counts_and_rates():
     y_true = [True, True, False, False]
     y_pred = [True, False, True, False]
@@ -122,9 +120,7 @@ def test_cohens_kappa_handles_single_label():
     assert metrics.cohens_kappa(["x"] * 5, ["x"] * 5) == pytest.approx(1.0)
 
 
-# ── uncertainty ────────────────────────────────────────────────────────────────
-
-
+# uncertainty
 def test_bootstrap_ci_is_deterministic_and_brackets_the_mean():
     values = [1.0] * 30 + [0.0] * 10
     first = metrics.bootstrap_ci(values)

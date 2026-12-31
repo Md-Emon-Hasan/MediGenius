@@ -1,7 +1,4 @@
-"""
-MediGenius — services/__init__.py
-Exports service singletons.
-"""
+"""Exports service singletons."""
 
 from app.services.chat_service import ChatService
 from app.services.database_service import DatabaseService, db_service

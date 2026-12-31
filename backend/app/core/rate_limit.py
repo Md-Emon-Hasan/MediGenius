@@ -1,7 +1,4 @@
-"""
-MediGenius — core/rate_limit.py
-Shared slowapi Limiter, keyed on the proxy-forwarded client IP where available.
-"""
+"""Shared slowapi Limiter, keyed on the proxy-forwarded client IP where available."""
 
 from slowapi import Limiter
 from slowapi.util import get_remote_address

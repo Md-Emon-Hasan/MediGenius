@@ -1,7 +1,4 @@
-"""
-MediGenius — models/message.py
-SQLAlchemy ORM model for chat messages.
-"""
+"""SQLAlchemy ORM model for chat messages."""
 
 from datetime import datetime
 from typing import Dict

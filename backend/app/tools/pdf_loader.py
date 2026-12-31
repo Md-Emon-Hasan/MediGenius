@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/pdf_loader.py
-PDF document loading and text splitting utilities.
-"""
+"""PDF document loading and text splitting utilities."""
 
 from typing import List
 

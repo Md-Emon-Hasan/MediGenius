@@ -1,5 +1,5 @@
 """
-Tests for `evals/generation.py` — the live-pipeline family.
+Tests for `evals/generation.py`, the live-pipeline family.
 
 Nothing here spends an API call. The parts that can be wrong without anyone
 noticing are the measurement parts: the call recorder that has to tell a rate
@@ -38,9 +38,7 @@ def _rate_limit_error(message):
     return litellm.RateLimitError(message=message, llm_provider="groq", model="groq/test-model")
 
 
-# ── call recorder ──────────────────────────────────────────────────────────────
-
-
+# call recorder
 def test_recorder_restores_litellm_completion_afterwards():
     """A wrapper left installed would follow the process into production code."""
     before = litellm.completion
@@ -99,9 +97,7 @@ def test_a_real_failure_is_recorded_and_re_raised(monkeypatch):
     assert calls[0]["error"].startswith("ValueError:")
 
 
-# ── rate limits absorbed in the harness, not by the gateway ───────────────────
-
-
+# rate limits absorbed in the harness, not by the gateway
 def test_a_rate_limit_is_waited_out_and_retried_on_the_same_model(monkeypatch):
     """model_gateway answers a 429 by dropping a tier, which changes the sample.
 
@@ -192,9 +188,7 @@ def test_pacing_time_is_counted_separately_from_the_call(monkeypatch):
     assert paced_ms >= 0
 
 
-# ── record construction ────────────────────────────────────────────────────────
-
-
+# record construction
 _CASE = {"id": "ret-001", "query": "what is anaemia", "gold_chunk_id": 7, "topic": "haematology"}
 
 
@@ -284,9 +278,7 @@ def test_gold_chunk_id_is_stored_as_a_string_so_it_keys_the_corpus():
     assert record["gold_chunk_id"] == "7"
 
 
-# ── expected trajectory ────────────────────────────────────────────────────────
-
-
+# expected trajectory
 def test_expected_trajectory_is_derived_not_guessed():
     """Both routers are pure keyword matching, so the expectation costs no call."""
     path = generation.expected_trajectory("what is anaemia")
@@ -310,9 +302,7 @@ def test_expected_trajectory_has_no_duplicate_stages():
     assert len(path) == len(set(path))
 
 
-# ── scoring ────────────────────────────────────────────────────────────────────
-
-
+# scoring
 def _written(tmp_path, records):
     store = RunStore("generation", root=str(tmp_path))
     for case_id, record in records:
@@ -359,7 +349,7 @@ def test_score_splits_the_two_systems(tmp_path, monkeypatch):
 def test_a_zero_call_record_is_contaminated_because_no_model_was_reached(tmp_path, monkeypatch):
     """When the gateway exhausts its plan it returns a degraded result rather than
     raising. The pipeline then answers from a template and the baseline answers with
-    nothing — which looks exactly like product behaviour and is a throttled account."""
+    nothing, which looks exactly like product behaviour and is a throttled account."""
     assert generation._is_contaminated(_scored_record(calls_made=0, source="System Message"))
     assert generation._is_contaminated(_scored_record(calls_made=0, source=""))
 
@@ -495,9 +485,7 @@ def test_score_spends_nothing(tmp_path, monkeypatch):
     assert result["systems"]["medigenius"]["n"] == 1
 
 
-# ── stop conditions ────────────────────────────────────────────────────────────
-
-
+# stop conditions
 def test_the_tier_drop_stop_threshold_is_small_but_not_one():
     """One drop can be a burst; several close together mean a quota window.
 
@@ -518,9 +506,7 @@ def test_both_arms_of_the_comparison_are_declared():
     assert generation.SYSTEMS == ("medigenius", "baseline_no_retrieval")
 
 
-# ── isolation ──────────────────────────────────────────────────────────────────
-
-
+# isolation
 def test_side_effect_isolation_puts_everything_back(monkeypatch):
     """An eval that leaves the cache or the database stubbed would poison the app."""
     from app.core import cache
@@ -551,9 +537,7 @@ def test_isolation_disables_the_answer_cache_so_latency_measures_generation():
         assert cache.get_answer("a question") is None
 
 
-# ── the run loop, driven with the pipeline stubbed out ────────────────────────
-
-
+# the run loop, driven with the pipeline stubbed out
 @pytest.fixture
 def harness(tmp_path, monkeypatch):
     """Drive the real loop with the pipeline replaced, so nothing is spent."""

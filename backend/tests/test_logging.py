@@ -1,4 +1,4 @@
-"""Tests for logging — Deep Modular Architecture"""
+"""Tests for logging"""
 import logging
 import os
 import sys

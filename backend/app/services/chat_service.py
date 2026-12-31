@@ -1,7 +1,4 @@
-"""
-MediGenius — services/chat_service.py
-ChatService: orchestrates the LangGraph agentic workflow for each chat message.
-"""
+"""ChatService: orchestrates the LangGraph agentic workflow for each chat message."""
 
 import time
 from datetime import datetime
@@ -96,7 +93,7 @@ class ChatService:
         refused_topic = dosage_grounding.check_refusal(message)
         if refused_topic:
             if refused_topic == "drug_interaction":
-                # RxNav's interaction API is gone (NIH discontinued it 2024-01-02) — normalize names, still refer
+                # RxNav's interaction API is gone (NIH discontinued it 2024-01-02), so normalize names and still refer
                 refusal_text = DrugInteractionSubAgent({"question": message})["generation"]
             else:
                 refusal_text = dosage_grounding.refusal_response(refused_topic)
@@ -142,7 +139,7 @@ class ChatService:
         return None, safety
 
     def _init_query_state(self, session_id: str, message: str) -> Dict:
-        """Initialize or retrieve conversation state — rehydrate from SQLite on a cold start."""
+        """Initialize or retrieve conversation state, rehydrating from SQLite on a cold start."""
         if session_id not in self.conversation_states:
             state = initialize_conversation_state()
             state["conversation_history"] = self._rehydrate_history(session_id)

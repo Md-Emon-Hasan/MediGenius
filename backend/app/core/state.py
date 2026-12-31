@@ -1,7 +1,4 @@
-"""
-MediGenius — core/state.py
-AgentState TypedDict and state helper functions.
-"""
+"""AgentState TypedDict and state helper functions."""
 
 from typing import Dict, List, Optional, TypedDict
 

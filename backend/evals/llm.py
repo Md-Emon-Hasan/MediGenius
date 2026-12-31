@@ -1,9 +1,8 @@
 """
-MediGenius — evals/llm.py
 The single place an evaluation spends an API call.
 
-Everything the contract needs from a call — the verbatim response, token usage,
-latency, which model actually served it — is captured here and returned as a plain
+Everything the contract needs from a call (the verbatim response, token usage,
+latency, which model actually served it) is captured here and returned as a plain
 dict, so the caller writes it straight to disk before any scoring happens.
 
 Rate limits are handled by pacing before the call and by honouring the provider's
@@ -41,7 +40,7 @@ def extract_json(text: str) -> Optional[Dict[str, Any]]:
     Deliberately more forgiving than the production parser in
     `diagnosis_verification_sub_agent._parse_verdict`, which calls `json.loads`
     directly. The harness must not score a judge as wrong when the only problem was
-    a code fence — and the gap between the two parsers is itself measured, as the
+    a code fence, and the gap between the two parsers is itself measured, as the
     production parse-failure rate.
     """
     if not text:
@@ -101,7 +100,7 @@ class Caller:
                 continue
             except BudgetExhausted:
                 raise
-            except Exception as exc:  # noqa: BLE001 — recorded, not swallowed
+            except Exception as exc:  # noqa: BLE001 (recorded, not swallowed)
                 last_error = f"{type(exc).__name__}: {exc}"
                 if attempt == MAX_ATTEMPTS - 1:
                     break

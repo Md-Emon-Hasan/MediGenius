@@ -1,7 +1,4 @@
-"""
-MediGenius — models/audit_log.py
-Safety/performance audit trail. Metadata only — never the raw question or answer text.
-"""
+"""Safety/performance audit trail. Metadata only, never the raw question or answer text."""
 
 from datetime import datetime
 
@@ -29,7 +26,7 @@ class AuditLog(Base):
     cache_hit = Column(Boolean, default=False)
     timestamp = Column(DateTime, default=datetime.utcnow, nullable=False)
 
-    # Phase 8 — added via database_service._migrate_audit_log_columns for pre-existing rows
+    # Phase 8: added via database_service._migrate_audit_log_columns for pre-existing rows
     needs_review = Column(Boolean, default=False)
     review_status = Column(String(20), default="pending")
     human_verdict = Column(Text, nullable=True)

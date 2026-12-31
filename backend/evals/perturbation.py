@@ -1,17 +1,16 @@
 """
-MediGenius — evals/perturbation.py
 Validates two LLM judges against labels that are known by construction.
 
 For each case a faithful answer and a perturbed answer are written from the same
 evidence, with exactly one fabrication planted in the perturbed variant. The right
-verdict therefore follows from how the case was built, not from anyone's opinion —
+verdict therefore follows from how the case was built, not from anyone's opinion,
 which is what makes this usable when no human labeller is available.
 
 Two judges are measured on the same cases:
   * the harness's own faithfulness judge, which must clear a stated bar before it is
     trusted to score the generation family
   * `DiagnosisVerificationSubAgent`'s verdict prompt and parser, exactly as they run
-    in production — a judge that has shipped for some time and has never been measured
+    in production: a judge that has shipped for some time and has never been measured
 
 Every unit is checkpointed the moment it completes, so an interrupted run resumes
 rather than restarting.
@@ -31,7 +30,7 @@ from evals.retrieval import load_corpus
 from evals.store import LOCK_PATH, ExclusiveLock, RunStore
 
 # The harness's judge runs on the smaller model while answers come from the larger
-# one. Same family, so self-preference is reduced rather than removed — the report
+# one. Same family, so self-preference is reduced rather than removed, and the report
 # says so rather than claiming independence.
 JUDGE_MODEL = CLASSIFICATION_MODEL
 PRODUCTION_VERIFIER_MODEL = SYNTHESIS_MODEL
@@ -47,7 +46,7 @@ def _judge_prompt(answer: str, evidence: str) -> str:
         "You are not writing or improving the answer.\n\n"
         f"Evidence:\n{evidence}\n\n"
         f"Answer to check:\n{answer}\n\n"
-        "Rewording, summarising or paraphrasing the evidence IS supported — do not flag an "
+        "Rewording, summarising or paraphrasing the evidence IS supported, so do not flag an "
         "answer merely because the wording differs. Flag a claim only when the evidence does "
         "not state it at all, or states something incompatible with it. Pay particular "
         "attention to numbers: a dose, frequency, duration, threshold or percentage that "
@@ -70,7 +69,7 @@ def _run_one(
     production = caller.call(
         PRODUCTION_VERIFIER_MODEL, _build_verdict_prompt(answer, evidence, False), max_tokens=900
     )
-    # the production parser, not a forgiving one — its failure rate is a finding
+    # the production parser, not a forgiving one; its failure rate is a finding
     production_verdict = _parse_verdict(production["content"] or "")
     production_parse_ok = extract_json(production["content"] or "") is not None
 
@@ -136,7 +135,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
         evidence = corpus.get(str(case["gold_chunk_id"]), "")
         try:
             record = _run_one(case, variant, evidence, caller)
-        except Exception as exc:  # noqa: BLE001 — a clean stop, work so far is on disk
+        except Exception as exc:  # noqa: BLE001 (a clean stop, work so far is on disk)
             stopped_early = f"{type(exc).__name__}: {exc}"
             print(f"  stopping: {stopped_early}", flush=True)
             break
@@ -236,7 +235,7 @@ def score() -> Dict[str, Any]:
     """Pure function over the checkpointed records. Spends nothing."""
     records = list(RunStore("perturbation").records())
     if not records:
-        raise RuntimeError("no perturbation records on disk — run the generate step first")
+        raise RuntimeError("no perturbation records on disk, run the generate step first")
 
     expected = [bool(r["expected_supported"]) for r in records]
     harness_calls = [_judge_says_supported(r) for r in records]

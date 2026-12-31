@@ -1,7 +1,4 @@
-"""
-MediGenius — core/logging_config.py
-Rotating file + console logging setup.
-"""
+"""Rotating file + console logging setup."""
 
 import logging
 import os

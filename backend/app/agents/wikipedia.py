@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/wikipedia.py
-WikipediaAgent: searches Wikipedia for medical information.
-"""
+"""WikipediaAgent: searches Wikipedia for medical information."""
 
 from langchain_core.documents import Document
 

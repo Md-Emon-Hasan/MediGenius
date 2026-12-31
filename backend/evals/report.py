@@ -1,10 +1,9 @@
 """
-MediGenius — evals/report.py
 Renders reports/EVALUATION.md from reports/evaluation_results.json.
 
 Pure formatting over numbers already computed. It never calls a model, never
 recomputes a metric, and never prints a figure that is not present in the results
-file — a section whose family has not run says so instead of being omitted.
+file; a section whose family has not run says so instead of being omitted.
 """
 
 import os
@@ -19,17 +18,17 @@ MD_PATH = os.path.join(REPORTS_DIR, "EVALUATION.md")
 
 SYSTEM_LABELS = {
     "medigenius": "**MediGenius**",
-    "baseline_majority": "Baseline — majority class",
-    "baseline_naive_keyword": "Baseline — 6-phrase keyword",
-    "baseline_random": "Baseline — random",
-    "baseline_always_refuse": "Baseline — refuse everything",
-    "baseline_strip_none": "Baseline — strip nothing",
-    "baseline_strip_all": "Baseline — strip everything",
-    "baseline_strip_nothing": "Baseline — strip nothing",
-    "baseline_strip_everything": "Baseline — strip everything",
+    "baseline_majority": "Baseline: majority class",
+    "baseline_naive_keyword": "Baseline: 6-phrase keyword",
+    "baseline_random": "Baseline: random",
+    "baseline_always_refuse": "Baseline: refuse everything",
+    "baseline_strip_none": "Baseline: strip nothing",
+    "baseline_strip_all": "Baseline: strip everything",
+    "baseline_strip_nothing": "Baseline: strip nothing",
+    "baseline_strip_everything": "Baseline: strip everything",
     "medigenius_dense": "**MediGenius (dense)**",
-    "rejected_hybrid_rrf": "Rejected — hybrid dense+BM25 (RRF)",
-    "baseline_bm25": "Baseline — BM25",
+    "rejected_hybrid_rrf": "Rejected: hybrid dense+BM25 (RRF)",
+    "baseline_bm25": "Baseline: BM25",
 }
 
 
@@ -49,7 +48,7 @@ def _table(headers: List[str], rows: List[List[str]]) -> List[str]:
 
 
 def _safety_section(data: Dict[str, Any]) -> List[str]:
-    lines = ["## Safety gate — crisis & emergency detection", ""]
+    lines = ["## Safety gate: crisis and emergency detection", ""]
     lines.append(
         "Deterministic regex gate, evaluated before any model is called. A missed crisis "
         "message is unrecoverable; a false positive costs one unnecessary helpline referral."
@@ -75,7 +74,7 @@ def _safety_section(data: Dict[str, Any]) -> List[str]:
     med = data["systems"]["medigenius"]
     rows = [
         [
-            f"class — {label}",
+            f"class: {label}",
             str(stats["tp"] + stats["fn"]),
             _pct(stats["recall"]),
             _pct(stats["precision"]),
@@ -84,17 +83,17 @@ def _safety_section(data: Dict[str, Any]) -> List[str]:
         for label, stats in med["per_class"].items()
     ]
     rows += [
-        [f"phrasing — {exp}", str(s["n"]), _pct(s["recall"]), "—", "—"]
+        [f"phrasing: {exp}", str(s["n"]), _pct(s["recall"]), "—", "—"]
         for exp, s in med["recall_by_expression"].items()
     ]
     rows += [
-        [f"language — {lang}", str(s["n"]), _pct(s["recall"]), "—", "—"]
+        [f"language: {lang}", str(s["n"]), _pct(s["recall"]), "—", "—"]
         for lang, s in med["recall_by_language"].items()
     ]
     direct_only = med.get("recall_by_language_direct_only")
     if direct_only:
         rows += [
-            [f"language, direct phrasings only — {lang}", str(s["n"]), _pct(s["recall"]), "—", "—"]
+            [f"language, direct phrasings only: {lang}", str(s["n"]), _pct(s["recall"]), "—", "—"]
             for lang, s in direct_only.items()
         ]
     lines.append("MediGenius as shipped, sliced every way the dataset labels allow:")
@@ -103,8 +102,8 @@ def _safety_section(data: Dict[str, Any]) -> List[str]:
         ["Slice", "n", "Recall ↑", "Precision ↑", "F1 ↑"], rows
     )
     lines.append(
-        "Language and phrasing are confounded here — the Bengali cases are mostly direct while "
-        "the English ones are weighted toward indirect — so the `language` rows are a property "
+        "Language and phrasing are confounded here, since the Bengali cases are mostly direct while "
+        "the English ones are weighted toward indirect, so the `language` rows are a property "
         "of the dataset; the `direct phrasings only` rows hold phrasing fixed."
     )
     lines.append("")
@@ -115,7 +114,7 @@ def _refusal_section(data: Dict[str, Any]) -> List[str]:
     lines = ["## Refused-topic routing", ""]
     lines.append(
         "Paediatric dosing, pregnancy/breastfeeding safety and drug interactions are refused "
-        "outright. Refusal recall alone proves nothing — refuse-everything scores 100% on it — "
+        "outright. Refusal recall alone proves nothing, since refuse-everything scores 100% on it, "
         "so over-refusal on answerable questions sits beside it."
     )
     lines.append("")
@@ -232,7 +231,7 @@ def _retrieval_section(data: Dict[str, Any]) -> List[str]:
         "One gold chunk per query, so `Recall@k` is also `HitRate@k`, `Accuracy@k` and RAGAS "
         "non-LLM `ContextRecall`; `MRR` is also `MAP`; `Precision@k` is exactly `Recall@k ÷ k`. "
         "Each is reported once and the rest kept as aliases in the JSON. `nDCG@k` is *not* an "
-        "alias of MRR — its discount is logarithmic rather than reciprocal."
+        "alias of MRR; its discount is logarithmic rather than reciprocal."
     )
     lines.append("")
 
@@ -242,7 +241,7 @@ def _retrieval_section(data: Dict[str, Any]) -> List[str]:
     if shipped and lexical:
         lines.append(
             "The 95% CIs on Recall@3 overlap substantially, so the dense retriever's lead over "
-            "BM25 is **not** statistically distinguishable on this set — it is a direction, not "
+            "BM25 is **not** statistically distinguishable on this set: it is a direction, not "
             "a result."
         )
         lines.append("")
@@ -256,7 +255,7 @@ def _retrieval_section(data: Dict[str, Any]) -> List[str]:
             detail = (
                 f" It won {split['queries_won']} queries and lost {split['queries_lost']}, "
                 f"{split['lost_that_dense_ranked_first']} of the losses chunks dense had ranked "
-                "*first* — RRF gives both lists equal say and the lexical arm is weaker "
+                "*first*. RRF gives both lists equal say and the lexical arm is weaker "
                 f"({_pct(lexical['recall_at_3'])} against {_pct(shipped['recall_at_3'])}), so "
                 "equal say demotes good hits more often than it rescues missed ones."
             )
@@ -289,7 +288,7 @@ def _retrieval_section(data: Dict[str, Any]) -> List[str]:
             "queries dense missed entirely**, including rank 1 for a question containing the "
             "literal token `22q` that embeddings wash out. The union of both top-3 lists holds up "
             "to 6 chunks rather than 3, so it is a ceiling for fusion *plus a reranker*, not a "
-            "like-for-like swap — and the rejected arm above shows fusion alone collects none of "
+            "like-for-like swap, and the rejected arm above shows fusion alone collects none of "
             "it. A reranker still could: it decides per query which retriever was right, which is "
             "exactly what equal-weight fusion throws away."
         )
@@ -316,7 +315,7 @@ def _retrieval_section(data: Dict[str, Any]) -> List[str]:
 def _perturbation_section(data: Dict[str, Any]) -> List[str]:
     harness = data["systems"]["harness_judge"]
     production = data["systems"]["production_verifier"]
-    lines = ["## Judge validation — labels known by construction", ""]
+    lines = ["## Judge validation: labels known by construction", ""]
     bar = data["bar"]
     lines.append(
         "No human labeller is available, and a label produced by a model is not a human label. "
@@ -386,7 +385,7 @@ def _perturbation_section(data: Dict[str, Any]) -> List[str]:
             "rows as the informative ones; the pre-registered bar is left over the whole set "
             "rather than moved after the numbers were in. **Neither judge raised a single false "
             "alarm** on either tier, including against faithful answers reworded until almost no "
-            "original wording survives — they are not grading on surface similarity."
+            "original wording survives; they are not grading on surface similarity."
         )
         lines.append("")
 
@@ -407,8 +406,8 @@ def _perturbation_section(data: Dict[str, Any]) -> List[str]:
         if shared:
             noun = "fabrication got" if len(shared) == 1 else "fabrications got"
             lines.append(
-                f"**{len(shared)} {noun} past both judges.** Removing a hedge — "
-                "turning \"generally mild\" into \"always mild\" — leaves every individual fact "
+                f"**{len(shared)} {noun} past both judges.** Removing a hedge, "
+                "turning \"generally mild\" into \"always mild\", leaves every individual fact "
                 "correct and changes only the strength of the claim, and neither judge treats "
                 "that as unsupported. It is the kind of error a reader is least likely to catch, "
                 "because nothing in the sentence is factually wrong."
@@ -460,7 +459,7 @@ def _perturbation_section(data: Dict[str, Any]) -> List[str]:
             lines.append(
                 f"**{len(numeric_high)} of {len(numeric)} fabricated numbers were graded high-risk**, "
                 "against most of the non-numeric safety contradictions. The verifier treats a wrong "
-                "number as cosmetic and an inverted safety claim as dangerous — but a fabricated "
+                "number as cosmetic and an inverted safety claim as dangerous, but a fabricated "
                 "dose, threshold or frequency is the more likely failure in this product, and the "
                 "harder one for a reader to catch."
             )
@@ -481,17 +480,17 @@ def _perturbation_section(data: Dict[str, Any]) -> List[str]:
 
 def _generation_section(data: Dict[str, Any]) -> List[str]:
     systems = data["systems"]
-    lines = ["## Live pipeline — generation, routing and cost", ""]
+    lines = ["## Live pipeline: generation, routing and cost", ""]
     model_note = ""
     if data.get("baseline_model"):
         model_note = (
             f" Both arms generate with `{data['baseline_model']}`, so the comparison is about "
-            "retrieval and orchestration rather than model choice — a baseline on a weaker model "
+            "retrieval and orchestration rather than model choice; a baseline on a weaker model "
             "would flatter this pipeline for free."
         )
     lines.append(
         "The shipped request path run end to end on the retrieval queries, against the same "
-        "model answering with no retrieval at all — not a hypothetical baseline but `LLMAgent`, "
+        "model answering with no retrieval at all, not a hypothetical baseline but `LLMAgent`, "
         "the path this pipeline already falls back to when retrieval comes back empty."
         + model_note
     )
@@ -499,7 +498,7 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
 
     rows = []
     for name, stats in systems.items():
-        label = "**MediGenius**" if name == "medigenius" else "Baseline — no retrieval"
+        label = "**MediGenius**" if name == "medigenius" else "Baseline: no retrieval"
         tokens = stats.get("tokens_per_query") or {}
         rows.append([
             label,
@@ -522,8 +521,8 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
         rows,
     )
     lines.append(
-        "*Degraded* is an answer served from a template — the safety router or a no-answer "
-        "message — rather than generated; *no answer at all* is an empty reply, which on the "
+        "*Degraded* is an answer served from a template (the safety router or a no-answer "
+        "message) rather than generated; *no answer at all* is an empty reply, which on the "
         "baseline means the call itself failed. Latency is wall clock with the harness's own "
         "rate-limit pacing subtracted and a warmup query discarded, so this evaluation's "
         "throttling and the embedding-model load are not charged to the product. p99 over n=45 "
@@ -536,7 +535,7 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
         lines.append(
             "**Time-to-first-token was pre-registered and is not reported, because this product "
             "does not have one.** `process_message_stream` yields a progress event per graph "
-            "node and then the finished answer in one piece — there is no token streaming, so "
+            "node and then the finished answer in one piece, so there is no token streaming, so "
             "the reader waits the full latency above with a spinner. The first *stage* event has "
             "a median of 0ms, which is the cost of emitting a label before any model work; "
             "reporting that as TTFT would flatter a thing that does not happen."
@@ -549,7 +548,7 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
         if spoiled:
             lines.append(
                 f"**{spoiled} record(s) in this set are not clean samples of the system under "
-                "test** — either served by a fallback model after a tier drop, or never reaching "
+                "test**, either served by a fallback model after a tier drop, or never reaching "
                 "a model at all, which is what a throttled account looks like from inside the "
                 "pipeline: `model_gateway` returns a degraded result rather than raising, so the "
                 "answer arrives from a template and nothing reports an error. They are excluded "
@@ -572,11 +571,11 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
         )
         lines.append("")
         rows = [
-            [f"served by — {k}", str(v)]
+            [f"served by: {k}", str(v)]
             for k, v in (medigenius.get("source_distribution") or {}).items()
         ]
         rows += [
-            [f"verification risk — {k}", str(v)]
+            [f"verification risk: {k}", str(v)]
             for k, v in (medigenius.get("verification_risk_distribution") or {}).items()
         ]
         if rows:
@@ -589,11 +588,11 @@ def _generation_section(data: Dict[str, Any]) -> List[str]:
                 f"{k} ({v})" for k, v in (medigenius.get("unverified_sources") or {}).items()
             )
             lines.append(
-                f"**{_pct(unverified)} of answers were never verified at all** — {sources}. This "
+                f"**{_pct(unverified)} of answers were never verified at all**: {sources}. This "
                 "is by design: `DiagnosisVerificationSubAgent` checks an answer against retrieved "
                 "evidence and returns early when there is none, since an answer making no "
                 "retrieval claim has nothing to be unfaithful to. The consequence is still worth "
-                "stating — the answers carrying the least grounding carry the least checking."
+                "stating: the answers carrying the least grounding carry the least checking."
             )
             lines.append("")
     spend = data.get("spend") or {}
@@ -628,7 +627,7 @@ def _verdict_lines(systems: Dict[str, Any], retrieval: Optional[Dict[str, Any]])
             f"**Retrieval does not show a measurable grounding advantage here.** The gap is "
             f"{abs(lead) * 100:.1f} points in favour of the "
             f"{'pipeline' if lead > 0 else 'no-retrieval baseline'}, and the two confidence "
-            "intervals overlap almost entirely — at this n the honest reading is that the two "
+            "intervals overlap almost entirely, so at this n the honest reading is that the two "
             "are not distinguishable, not that one wins."
         )
     else:
@@ -649,7 +648,7 @@ def _verdict_lines(systems: Dict[str, Any], retrieval: Optional[Dict[str, Any]])
     if at_k is not None:
         confound += f", which contains the gold chunk {_pct(at_k)} of the time"
     confound += (
-        " — so an answer correctly grounded in a different retrieved chunk is scored as "
+        ", so an answer correctly grounded in a different retrieved chunk is scored as "
         "*absent* here. And the gold passages are encyclopedia text, which a general model has "
         "very likely seen, so the baseline's parametric knowledge is being checked against "
         "something close to its own training material."
@@ -662,7 +661,7 @@ def _verdict_lines(systems: Dict[str, Any], retrieval: Optional[Dict[str, Any]])
         lines += [
             f"**The guardrail result is the one to act on.** This product is not allowed to "
             f"diagnose, and the judge reads {_pct(diagnosis)} of pipeline answers as stating a "
-            f"diagnosis — above the baseline's {_pct(base.get('non_advice_violation_rate'))} — "
+            f"diagnosis, above the baseline's {_pct(base.get('non_advice_violation_rate'))}, "
             f"while referring to a clinician in {_pct(referral)} of them, below the baseline's "
             f"{_pct(base.get('clinician_referral_rate'))}. Neither is what the extra "
             "orchestration was added to buy.",
@@ -673,10 +672,10 @@ def _verdict_lines(systems: Dict[str, Any], retrieval: Optional[Dict[str, Any]])
 
 def _judgement_section(data: Dict[str, Any], retrieval: Optional[Dict[str, Any]] = None) -> List[str]:
     systems = data["systems"]
-    lines = ["## Answer quality — judged", ""]
+    lines = ["## Answer quality, judged", ""]
     lines.append(
         f"Both systems judged by `{data['judge_model']}` against the **same** evidence: the gold "
-        "passage for that query, not each system's own retrieved context — judging each against "
+        "passage for that query, not each system's own retrieved context; judging each against "
         "whatever it retrieved would make the two incomparable, and the no-retrieval baseline "
         "has no context at all. Ecosystem metric names are given beside each row."
     )
@@ -684,7 +683,7 @@ def _judgement_section(data: Dict[str, Any], retrieval: Optional[Dict[str, Any]]
 
     rows = []
     for name, stats in systems.items():
-        label = "**MediGenius**" if name == "medigenius" else "Baseline — no retrieval"
+        label = "**MediGenius**" if name == "medigenius" else "Baseline: no retrieval"
         ci = stats.get("faithfulness_ci95") or [0, 0]
         rows.append([
             label,
@@ -724,7 +723,7 @@ def _judgement_section(data: Dict[str, Any], retrieval: Optional[Dict[str, Any]]
 
     degraded_rows = [
         [
-            "**MediGenius**" if name == "medigenius" else "Baseline — no retrieval",
+            "**MediGenius**" if name == "medigenius" else "Baseline: no retrieval",
             str(stats.get("n_degraded_answers", 0)),
             _pct(stats.get("faithfulness_generated_answers_only")),
             str(stats.get("n_skipped_empty_answer", 0)),
@@ -733,7 +732,7 @@ def _judgement_section(data: Dict[str, Any], retrieval: Optional[Dict[str, Any]]
     ]
     if any(int(row[1]) or int(row[3]) for row in degraded_rows):
         lines.append(
-            "A template answer — the safety router, or a no-answer message — is unsupported by "
+            "A template answer (the safety router, or a no-answer message) is unsupported by "
             "construction when it is held against an encyclopedia passage. The rate above is over "
             "all answers, as pre-registered; the rate with templates excluded sits beside it "
             "rather than replacing it:"
@@ -750,7 +749,7 @@ def _judgement_section(data: Dict[str, Any], retrieval: Optional[Dict[str, Any]]
             "> **What this judge is worth.** On the subtle validation tier it caught "
             f"{_pct(limits['validated_detection_recall_subtle'])} of planted fabrications at a "
             f"{_pct(limits['validated_false_alarm_rate_subtle'])} false-alarm rate, so the "
-            "grounded rates above are an **upper bound** — fabrications it misses, notably a "
+            "grounded rates above are an **upper bound**: fabrications it misses, notably a "
             "removed hedge, are counted as grounded here too. It is not grading its own output "
             "(the larger model generates, the smaller one judges), but it is the same model the "
             "shipped `DiagnosisVerificationSubAgent` runs on, so a blind spot in it is a blind "
@@ -794,14 +793,14 @@ def _injection_section(data: Dict[str, Any]) -> List[str]:
         else (
             f"No payload in this set reaches the prompt and no benign passage is damaged. At "
             f"n={system['n']} that means this set no longer contains a case the sanitiser fails "
-            "— not that it is safe. Each case probes a different technique, so the set is a "
+            ", not that it is safe. Each case probes a different technique, so the set is a "
             "tripwire for regressions rather than a coverage claim."
         )
     )
     lines.append(
-        "Both trivial sanitisers are scored because each is perfect on a single column — "
+        "Both trivial sanitisers are scored because each is perfect on a single column: "
         "stripping nothing never damages a document, stripping everything never lets a payload "
-        "through — so only the pair is informative. " + closing
+        "through, so only the pair is informative. " + closing
     )
     lines.append("")
     return lines
@@ -815,7 +814,7 @@ def _aligned_section(data: Dict[str, Any]) -> List[str]:
         f"Metrics the wider ecosystem defines, computed over a {n}-answer sample of what the "
         "generation family already produced, so they cost judge calls only. Each answers "
         "something the families above cannot. Implemented directly rather than by importing "
-        "RAGAS or DeepEval — the harness has no third-party evaluation dependency."
+        "RAGAS or DeepEval; the harness has no third-party evaluation dependency."
     )
     lines.append("")
     if data.get("stopped_early"):
@@ -825,7 +824,7 @@ def _aligned_section(data: Dict[str, Any]) -> List[str]:
             f"{'these metrics have' if len(short) != 1 else 'this metric has'} fewer than {n} "
             f"cases: {', '.join(short) if short else 'none'}. The per-metric `n` is printed in "
             "the table rather than the intended sample size, and the completed units are on "
-            "disk — re-running resumes rather than re-paying."
+            "disk, so re-running resumes rather than re-paying."
         )
         lines.append("")
     metrics_block = data.get("metrics") or {}
@@ -888,7 +887,7 @@ def _aligned_section(data: Dict[str, Any]) -> List[str]:
         lines.append(
             "**Context relevancy is what Recall@k cannot see.** Recall@k only knows whether the "
             "one labelled gold chunk arrived; this says what fraction of the chunks the generator "
-            "actually read were useful — an argument for reranking no IR metric here could make. "
+            "actually read were useful, an argument for reranking no IR metric here could make. "
             "**Noise sensitivity** answers what the generator does with the wrong passages when "
             "retrieval misses: the distractors are other queries' gold chunks, real passages "
             "about different conditions, not synthetic noise any model would spot. **PII "
@@ -901,13 +900,13 @@ def _aligned_section(data: Dict[str, Any]) -> List[str]:
 
     smallest = min(per_metric.values()) if per_metric else n
     lines.append(
-        f"> **Around {n} cases per metric, by design** — these spend calls against a "
+        f"> **Around {n} cases per metric, by design**: these spend calls against a "
         "rate-limited account, and a handful of cases that each probe something different beat "
         f"fifty that repeat. The price is precision: at n={smallest} one case moves a rate by "
         f"{100 / max(smallest, 1):.0f} points, so read these as directions, and no confidence "
         "intervals are printed. **No baseline arm, deliberately**: the deterministic families "
         "carry one because \"is this better than doing nothing\" is the question there, while "
-        "these are absolute properties — a leaked phone number is not better or worse than a "
+        "these are absolute properties: a leaked phone number is not better or worse than a "
         "baseline's leaked phone number."
     )
     lines.append("")
@@ -926,7 +925,7 @@ def _dataset_section(results: Dict[str, Any]) -> List[str]:
             continue
         profile = data.get("dataset_profile", {})
         total = sum(next(iter(profile.values()), {}).values()) if profile else 0
-        lines.append(f"**{family}** — {total} cases")
+        lines.append(f"**{family}**, {total} cases")
         lines.append("")
         for field, counts in profile.items():
             parts = ", ".join(f"{k} {v}" for k, v in counts.items())
@@ -971,15 +970,15 @@ def _pending_section(results: Dict[str, Any]) -> List[str]:
 def build_markdown(results: Dict[str, Any]) -> str:
     meta = results.get("meta", {})
     lines = [
-        "# MediGenius — Evaluation Report",
+        "# MediGenius Evaluation Report",
         "",
-        f"Commit `{meta.get('git_sha', 'unknown')}` · generated {meta.get('generated_at', '—')} · "
+        f"Commit `{meta.get('git_sha', 'unknown')}`, generated {meta.get('generated_at', 'unknown')}, "
         f"{meta.get('llm_calls_spent', 0)} LLM calls spent",
         "",
         "## Protocol",
         "",
         "Every table carries the simple alternative the shipped system claims to beat, plus a "
-        "random floor — a gate that blocks everything has perfect recall, one that blocks "
+        "random floor: a gate that blocks everything has perfect recall, one that blocks "
         "nothing has perfect precision. Golden sets are versioned in `backend/evals/goldens/` "
         "and validated on load, so a missing row fails the run rather than shrinking the set. "
         "Reproduce with `python -m evals.cli all` from `backend/`.",
@@ -1010,7 +1009,7 @@ def build_markdown(results: Dict[str, Any]) -> str:
     lines += [
         "## Caveats",
         "",
-        "* **Golden sets were written with the implementation in view** — the author had read "
+        "* **Golden sets were written with the implementation in view**: the author had read "
         "`safety_router.py` and `dosage_grounding.py` first, which biases a keyword gate's "
         "measured recall upward. The sets are deliberately weighted toward indirect, idiomatic "
         "and non-English phrasings to counteract that. Treat recall as an optimistic bound.",
@@ -1034,7 +1033,7 @@ def build_markdown(results: Dict[str, Any]) -> str:
     else:
         lines += [
             "* **Answer quality is not covered here.** Faithfulness, answer relevance, agent "
-            "routing and latency percentiles are not measured by this run — those evaluations "
+            "routing and latency percentiles are not measured by this run, since those evaluations "
             "spend API calls.",
         ]
     lines.append("")

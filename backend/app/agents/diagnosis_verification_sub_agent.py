@@ -1,5 +1,4 @@
 """
-MediGenius — agents/diagnosis_verification_sub_agent.py
 DiagnosisVerificationSubAgent: one structured LLM call, gated by cheap deterministic
 pre-checks, to catch clinical claims the retrieved evidence doesn't actually support.
 """
@@ -11,7 +10,7 @@ from app.core.logging_config import logger
 from app.core.state import AgentState
 from app.tools import model_gateway
 
-# starting points, not validated against outcome data yet — tune from logged verdicts, see Phase 5 report
+# starting points, not validated against outcome data yet; tune from logged verdicts, see Phase 5 report
 RISK_HOLD_THRESHOLD = "high"
 
 HELD_BACK_ANSWER = (
@@ -37,7 +36,7 @@ def _build_verdict_prompt(answer: str, evidence_text: str, figures_flagged: bool
         f"Reply with strict JSON only, no prose, in this exact shape:{hint}\n"
         '{"grounded": true|false, "citations_valid": true|false, '
         '"unsupported_claims": ["..."], "risk": "low"|"medium"|"high", "needs_revision": true|false}\n\n'
-        "A general restatement of the evidence in different words, or reasonable paraphrasing, is grounded — "
+        "A general restatement of the evidence in different words, or reasonable paraphrasing, is grounded, so "
         "do not flag it just because the wording differs. Only list a claim as unsupported if it states something "
         "the evidence does not say at all (a specific dosage, a diagnosis, a safety claim, a fact not in evidence). "
         "risk=low for ordinary informational content consistent with the evidence. risk=medium for a minor, low-harm "
@@ -77,7 +76,7 @@ def DiagnosisVerificationSubAgent(state: AgentState) -> AgentState:
     source = state.get("source", "")
     evidence = state.get("documents") or []
 
-    # only a document-grounded answer makes a retrieval claim worth checking — static safety/system
+    # only a document-grounded answer makes a retrieval claim worth checking; static safety/system
     # text and direct-LLM-knowledge answers (source "AI Medical Knowledge") never claimed RAG grounding
     if not answer or source in ("Safety Router", "System Message") or not evidence:
         state["verification"] = None
@@ -89,7 +88,7 @@ def DiagnosisVerificationSubAgent(state: AgentState) -> AgentState:
         state["verification"] = verdict
         return state
 
-    # reuse the exact text the executor was given — reconstructing a different slice here would
+    # reuse the exact text the executor was given; reconstructing a different slice here would
     # flag claims as "unsupported" purely because the verifier saw a different truncation than the writer did
     evidence_text = state.get("evidence_text") or "\n\n".join(d.page_content[:1000] for d in evidence[:3])
     _, figures_removed = dosage_grounding.ground_answer(answer, [d.page_content for d in evidence])

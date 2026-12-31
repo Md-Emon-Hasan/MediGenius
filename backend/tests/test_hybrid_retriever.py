@@ -1,7 +1,7 @@
 """
 Tests for `app/tools/hybrid_retriever.py`.
 
-This retriever was measured against the shipped dense one and rejected — it scored
+This retriever was measured against the shipped dense one and rejected: it scored
 6.7 points lower at Recall@3. It is kept so that conclusion stays reproducible, so
 it is tested like production code: a silently broken arm would let the rejection
 quietly become an artefact of a bug rather than a finding.
@@ -17,9 +17,8 @@ import pytest  # noqa: E402
 from app.tools import hybrid_retriever  # noqa: E402
 from app.tools.hybrid_retriever import RRF_K, HybridRetriever, fuse  # noqa: E402
 
-# ── fusion arithmetic ──────────────────────────────────────────────────────────
 
-
+# fusion arithmetic
 def test_agreement_between_two_lists_beats_one_list_being_certain():
     """The whole reason to fuse: two different failure modes agreeing is evidence,
     one retriever's confidence is not."""
@@ -69,9 +68,7 @@ def test_the_rrf_constant_is_large_enough_that_rank_one_does_not_dominate():
     assert fuse([["a", "b"], ["x", "b"]], 1) == ["b"]
 
 
-# ── retriever behaviour ────────────────────────────────────────────────────────
-
-
+# retriever behaviour
 class _Doc:
     def __init__(self, text):
         self.page_content = text
@@ -169,12 +166,10 @@ def test_get_relevant_documents_is_the_same_call():
     ]
 
 
-# ── what ships ─────────────────────────────────────────────────────────────────
-
-
+# what ships
 def test_the_shipped_retriever_is_still_dense():
     """Fusion was measured at 62.2% against dense's 68.9% and was not adopted. If
-    this ever flips, it must be because a run said so — not because the import
+    this ever flips, it must be because a run said so, not because the import
     changed underneath the measurement."""
     import inspect
 

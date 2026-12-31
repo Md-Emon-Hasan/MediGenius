@@ -1,5 +1,4 @@
 """
-MediGenius — tools/bm25.py
 Okapi BM25, implemented here rather than pulled in as a dependency.
 
 Forty lines of standard algorithm, so implementing it keeps retrieval free of a
@@ -7,7 +6,7 @@ third-party package and means any checkout can run it without a separate
 environment.
 
 It serves two roles, and they must stay the same code. It is the lexical half of
-`hybrid_retriever.py` — measured against the shipped dense retriever and rejected,
+`hybrid_retriever.py`, measured against the shipped dense retriever and rejected,
 kept so that result can be re-run. And in `evals/retrieval.py` it is the lexical
 baseline the dense retriever is scored against. A baseline that drifted away from
 the component it characterises would quietly stop being one.
@@ -26,7 +25,7 @@ from typing import Dict, List, Sequence, Tuple
 K1 = 1.5
 B = 0.75
 
-# Minimal stop list. Kept short deliberately — an aggressive list is a form of
+# Minimal stop list. Kept short deliberately: an aggressive list is a form of
 # tuning, and the point of this baseline is to be plain.
 _STOPWORDS = frozenset([
     "a", "an", "and", "are", "as", "at", "be", "been", "but", "by", "can", "could", "do",

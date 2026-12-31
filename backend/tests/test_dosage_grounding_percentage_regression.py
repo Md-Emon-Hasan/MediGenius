@@ -5,8 +5,8 @@ pattern put a word boundary after an alternation ending in '%':
 
     r"\\d+(\\.\\d+)?\\s?(mg/kg|mg/ml|mcg/kg|%)\\b"
 
-A word boundary cannot exist between two non-word characters, so '2% cream' — the
-way a strength is normally written — never matched, while the unnatural '2%cream'
+A word boundary cannot exist between two non-word characters, so '2% cream', the
+way a strength is normally written, never matched, while the unnatural '2%cream'
 did. Every percentage in a generated answer therefore went unchecked, including a
 tenfold concentration error.
 
@@ -33,7 +33,7 @@ from app.core import dosage_grounding  # noqa: E402
     ],
 )
 def test_percentage_followed_by_non_word_is_matched(text, expected):
-    """A percentage must be recognised whatever follows it — space, full stop, end."""
+    """A percentage must be recognised whatever follows it: space, full stop, end."""
     found = [m.group(0) for m in dosage_grounding._DOSAGE_RE.finditer(text)]
     assert expected in found, f"{expected!r} not found in {text!r}; got {found}"
 
@@ -58,7 +58,7 @@ def test_matching_concentration_survives():
 
 
 def test_ratio_units_still_match_as_before():
-    """The mg/kg family ends in a word character, so its \\b was always correct —
+    """The mg/kg family ends in a word character, so its \\b was always correct, so
     pin it so splitting the alternation did not regress it."""
     found = [m.group(0) for m in dosage_grounding._DOSAGE_RE.finditer("give 10 mg/kg and 2 mg/ml now")]
     assert "10 mg/kg" in found

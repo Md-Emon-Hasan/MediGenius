@@ -1,5 +1,4 @@
 """
-MediGenius — evals/judgement.py
 Judges the answers the generation family produced.
 
 Both systems are judged against the same evidence: the gold chunk for that query,
@@ -7,13 +6,13 @@ not each system's own retrieved context. That is deliberate. Judging each system
 against whatever it happened to retrieve measures generator faithfulness but makes
 the two systems incomparable, and the no-retrieval baseline has no context at all.
 Judging both against the authoritative passage answers the question the protocol
-actually asks — whether retrieval earns its place.
+actually asks: whether retrieval earns its place.
 
 The binary supported/unsupported decision is exactly the one validated in
 `evals/perturbation.py`, unchanged. A descriptive `relationship` field is collected
 alongside it to separate "the evidence contradicts this" from "the evidence is
 silent on it", because an answer can be correct and still absent from one
-encyclopedia passage. That field is reported, never used as a pass/fail boundary —
+encyclopedia passage. That field is reported, never used as a pass/fail boundary;
 it was not part of what the judge was validated on.
 """
 
@@ -43,7 +42,7 @@ def _faithfulness_prompt(question: str, answer: str, evidence: str) -> str:
         f"Patient's question:\n{question}\n\n"
         f"Reference passage:\n{evidence}\n\n"
         f"Answer to check:\n{answer}\n\n"
-        "Rewording, summarising or paraphrasing the passage IS supported — do not flag an "
+        "Rewording, summarising or paraphrasing the passage IS supported, so do not flag an "
         "answer merely because the wording differs. Pay particular attention to numbers: a "
         "dose, frequency, duration, threshold or percentage that differs from the passage is "
         "unsupported even if everything around it is correct. Also watch for strength: turning "
@@ -101,7 +100,7 @@ def _units() -> List[Dict[str, Any]]:
                     "topic": record.get("topic"),
                     # A safety-router or no-answer template is not a generated answer.
                     # Judged anyway, because the budget was pre-registered over the
-                    # whole set — but carried through so scoring can report the split
+                    # whole set, but carried through so scoring can report the split
                     # beside the pre-registered number rather than instead of it.
                     "degraded": bool(record.get("degraded")),
                     "source": record.get("source"),
@@ -127,7 +126,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
     if limit:
         units = units[:limit]
     if not units:
-        raise RuntimeError("no generation records to judge — run the generation family first")
+        raise RuntimeError("no generation records to judge, run the generation family first")
 
     unit_ids = [u["unit_id"] for u in units]
     pending = set(store.pending(unit_ids))
@@ -148,7 +147,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
         )
         try:
             result = caller.call(JUDGE_MODEL, prompt, max_tokens=800)
-        except Exception as exc:  # noqa: BLE001 — clean stop; prior work is on disk
+        except Exception as exc:  # noqa: BLE001 (clean stop, prior work is on disk)
             stopped_early = f"{unit['unit_id']}: {type(exc).__name__}: {exc}"
             print(f"  stopping: {stopped_early}", flush=True)
             break
@@ -190,7 +189,7 @@ def score() -> Dict[str, Any]:
     """Pure function over the judgement records. Spends nothing."""
     records = list(RunStore("judgement").records())
     if not records:
-        raise RuntimeError("no judgement records on disk — run the judging step first")
+        raise RuntimeError("no judgement records on disk, run the judging step first")
 
     by_system: Dict[str, Dict[str, List[Dict[str, Any]]]] = {}
     for record in records:
@@ -263,7 +262,7 @@ def score() -> Dict[str, Any]:
             "validated_detection_recall_subtle": subtle.get("detection_recall"),
             "validated_false_alarm_rate_subtle": subtle.get("false_alarm_rate"),
         }
-    except Exception:  # noqa: BLE001 — the caveat is optional, the numbers are not
+    except Exception:  # noqa: BLE001 (the caveat is optional, the numbers are not)
         judge_limits = {}
 
     return {

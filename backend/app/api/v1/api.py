@@ -1,7 +1,4 @@
-"""
-MediGenius — api/v1/api.py
-Router aggregator: collects all v1 endpoint routers into one.
-"""
+"""Router aggregator: collects all v1 endpoint routers into one."""
 
 from fastapi import APIRouter
 

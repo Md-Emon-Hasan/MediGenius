@@ -21,9 +21,8 @@ from evals.store import (  # noqa: E402
     atomic_write_json,
 )
 
-# ── checkpointing and resume ───────────────────────────────────────────────────
 
-
+# checkpointing and resume
 def test_completed_units_are_skipped_on_resume(tmp_path):
     store = RunStore("fam", root=str(tmp_path))
     ids = ["a", "b", "c", "d"]
@@ -44,7 +43,7 @@ def test_an_interrupted_run_keeps_everything_already_written(tmp_path):
     ids = [f"case-{i}" for i in range(10)]
     for case_id in ids[:6]:
         store.write(case_id, {"answer": case_id})
-    # process dies here — a fresh store object is what a resume would construct
+    # process dies here; a fresh store object is what a resume would construct
     resumed = RunStore("fam", root=str(tmp_path))
     assert resumed.count() == 6
     assert resumed.pending(ids) == ids[6:]
@@ -93,9 +92,7 @@ def test_case_ids_with_path_characters_do_not_escape_the_directory(tmp_path):
     assert os.path.dirname(os.path.abspath(store.path_for("../../etc/passwd"))) == os.path.abspath(store.dir)
 
 
-# ── single writer ──────────────────────────────────────────────────────────────
-
-
+# single writer
 def test_second_process_is_refused(tmp_path):
     """Two runs against one output directory silently destroy each other's progress.
 
@@ -158,9 +155,7 @@ def test_force_release_clears_a_stale_lock(tmp_path):
     assert ExclusiveLock.force_release(lock_path) is False
 
 
-# ── retry hints ────────────────────────────────────────────────────────────────
-
-
+# retry hints
 @pytest.mark.parametrize(
     "text, expected",
     [
@@ -182,7 +177,7 @@ def test_unparseable_durations_return_none(text):
 
 
 def test_long_hint_in_an_error_body_is_parsed_not_truncated():
-    """'14m24s' must not be read as 14 seconds — that turns one wait into a loop."""
+    """'14m24s' must not be read as 14 seconds; that turns one wait into a loop."""
     body = "Rate limit reached for model. Please try again in 14m24s. Visit the docs."
     assert ratelimit.retry_after_seconds(body) == pytest.approx(864.0)
 
@@ -200,9 +195,7 @@ def test_missing_hint_returns_none():
     assert ratelimit.retry_after_seconds("something went wrong", {}) is None
 
 
-# ── pacing and backoff ─────────────────────────────────────────────────────────
-
-
+# pacing and backoff
 class _FakeClock:
     def __init__(self):
         self.now = 0.0

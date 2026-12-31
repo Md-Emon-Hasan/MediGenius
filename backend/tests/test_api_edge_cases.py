@@ -1,4 +1,4 @@
-"""Edge case tests for API routes — Deep Modular Architecture"""
+"""Edge case tests for API routes"""
 from unittest.mock import patch
 
 from app.services import db_service

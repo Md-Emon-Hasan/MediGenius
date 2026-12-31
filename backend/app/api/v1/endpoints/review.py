@@ -1,7 +1,6 @@
 """
-MediGenius — api/v1/endpoints/review.py
 Clinician review queue: GET /review, POST /review/{id}, GET /stats.
-Unauthenticated — see README limitations, auth is required before this ships to real users.
+Unauthenticated: see README limitations, auth is required before this ships to real users.
 """
 
 from typing import Optional
@@ -29,7 +28,7 @@ async def get_review_queue(
 @router.post("/review/{item_id}")
 @limiter.limit(RATE_LIMIT)
 async def submit_review(item_id: int, payload: ReviewVerdictRequest, request: Request):
-    """Record a clinician's verdict alongside the flagged answer — never overwrites it."""
+    """Record a clinician's verdict alongside the flagged answer, never overwrites it."""
     updated = db_service.submit_review(item_id, payload.verdict, payload.reviewer_agrees)
     if not updated:
         raise HTTPException(status_code=404, detail="Review item not found")

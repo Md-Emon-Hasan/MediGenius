@@ -1,8 +1,7 @@
 """
-MediGenius — core/dosage_grounding.py
 Deterministic, regex-only checks: strip ungrounded dosage figures from a generated
 answer, and hard-refuse topics where a plausible-sounding wrong answer is most harmful.
-No LLM involved — string matching against the retrieved sources only.
+No LLM involved, just string matching against the retrieved sources.
 """
 
 import re
@@ -12,14 +11,14 @@ from typing import List, Optional, Tuple
 # percentages, frequencies and durations, and a message about dosing appearing where
 # the figure was a fever threshold or an inheritance probability reads as a bug to
 # the person asking.
-REFERRAL_PLACEHOLDER = "[specific figure removed — please confirm with a clinician or pharmacist]"
+REFERRAL_PLACEHOLDER = "[specific figure removed, please confirm with a clinician or pharmacist]"
 
 # each alternative is non-overlapping by construction (single compiled regex, left-to-right scan)
 _DOSAGE_PATTERNS = [
     r"\d+(\.\d+)?\s?(mg/kg|mg/ml|mcg/kg)\b",
     # % gets its own alternative with no trailing \b. A word boundary between two
-    # non-word characters does not exist, so "2% cream" — how a strength is
-    # actually written — would never match, while "2%cream" would. Concentration
+    # non-word characters does not exist, so "2% cream", how a strength is
+    # actually written, would never match, while "2%cream" would. Concentration
     # is among the figures most worth checking, so it cannot be left unmatched.
     r"\d+(\.\d+)?\s?%",
     r"\d+(\.\d+)?\s?(mg|mcg|g|ml|iu|units?)\b",
@@ -28,20 +27,18 @@ _DOSAGE_PATTERNS = [
     r"for\s+\d+\s*(days?|weeks?|months?)\b",
     r"\d+\s*(years?|yrs?|months?)\s*(old|of age)?\b",
     r"\d+\s*(kg|lbs?|pounds?)\b",
-    # Temperature thresholds. Added after the evaluation suite demonstrated a
-    # fabricated fever threshold (104°F against a source stating 101°F) reaching the
-    # user untouched: the verification agent graded it medium risk so it was not held
-    # back, and no pattern here matched it so it was not stripped. A "call a doctor
-    # above X" figure is a clinical decision threshold, which is the category this
-    # filter exists for. Specific unit forms precede the bare degree sign so the
-    # longer match wins.
+    # Temperature thresholds. Added after a fabricated fever threshold (104°F against
+    # a source stating 101°F) reached the user untouched: the verifier graded it
+    # medium risk so it was not held back, and nothing here matched it. A "call a
+    # doctor above X" figure is exactly what this filter is for. Specific unit forms
+    # come before the bare degree sign so the longer match wins.
     r"\d+(\.\d+)?\s?°\s?[cf]\b",
     r"\d+(\.\d+)?\s?degrees?\s?(celsius|centigrade|fahrenheit)?\b",
     r"\d+(\.\d+)?\s?°",
 ]
 _DOSAGE_RE = re.compile("|".join(f"(?:{p})" for p in _DOSAGE_PATTERNS), re.IGNORECASE)
 
-# config-driven refusal rules — these three are where a wrong-but-plausible answer causes the most harm
+# config-driven refusal rules; these three are where a wrong-but-plausible answer causes the most harm
 PEDIATRIC_PATTERNS = [
     r"\b(infant|toddler|newborn|baby)\b.*\b(dose|dosage|mg|medicine|medication)\b",
     r"\b(dose|dosage|mg|medicine|medication)\b.*\b(infant|toddler|newborn|baby)\b",
@@ -85,7 +82,7 @@ def check_refusal(question: str) -> Optional[str]:
 def refusal_response(topic: str) -> str:
     label = _TOPIC_LABEL[topic]
     return (
-        f"I can't give a reliable answer on {label} — this needs a pharmacist or your doctor's "
+        f"I can't give a reliable answer on {label}. This needs a pharmacist or your doctor's "
         "direct input, since a wrong answer here could cause real harm. Please check with one "
         "before taking or combining any medication."
     )
@@ -120,7 +117,7 @@ def _source_figures(sources: List[str]) -> set:
 
     Comparing against this set rather than against the raw source text is what
     stops a hallucinated figure from passing because its digits happen to end a
-    real one — "5 mg" is not supported by a source that says "25 mg", even though
+    real one: "5 mg" is not supported by a source that says "25 mg", even though
     "5mg" is a substring of "25mg".
     """
     found = set()

@@ -1,19 +1,4 @@
-"""
-MediGenius Backend — main.py
-FastAPI application entry point: app setup, lifespan, and router registration.
-
-Module layout:
-  core/               — config, logging, state, workflow
-  agents/             — 8 individual LangGraph agent nodes
-  tools/              — LLM client, vector store, PDF loader, search tools
-  db/                 — SQLAlchemy session factory
-  models/             — ORM models
-  schemas/            — Pydantic request/response schemas
-  services/           — DatabaseService, ChatService
-  api/v1/endpoints/   — health, chat, session route handlers
-  api/v1/api.py       — router aggregator
-  main.py             — FastAPI app + lifespan  ← you are here
-"""
+"""FastAPI entry point: app setup, lifespan, and router registration."""
 
 import os
 import secrets
@@ -35,7 +20,6 @@ from app.tools.pdf_loader import process_pdf
 from app.tools.vector_store import get_or_create_vectorstore
 
 
-# ── Lifespan ───────────────────────────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application startup and shutdown lifecycle."""
@@ -50,7 +34,7 @@ async def lifespan(app: FastAPI):
         get_or_create_vectorstore(documents)
         logger.info("Vector store ready at %s", VECTOR_STORE_DIR)
     else:
-        logger.warning("PDF not found at %s — vector store skipped", PDF_PATH)
+        logger.warning("PDF not found at %s, vector store skipped", PDF_PATH)
 
     chat_service.initialize_workflow()
     logger.info("MediGenius System Ready!")
@@ -60,10 +44,9 @@ async def lifespan(app: FastAPI):
     logger.info("Shutting down MediGenius...")
 
 
-# ── FastAPI App ────────────────────────────────────────────────────────────────
 app = FastAPI(
     title="MediGenius API",
-    description="AI-powered medical consultation system — Deep Modular + Agentic Architecture",
+    description="Multi-agent medical assistant API",
     version="2.0.0",
     lifespan=lifespan,
 )
@@ -80,11 +63,9 @@ app.add_middleware(SessionMiddleware, secret_key=secrets.token_hex(32))
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
-# Register all API routes
 app.include_router(api_router)
 
 
-# ── Entry Point ────────────────────────────────────────────────────────────────
 if __name__ == "__main__":  # pragma: no cover
     import uvicorn
 

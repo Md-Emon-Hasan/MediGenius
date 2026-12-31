@@ -1,4 +1,4 @@
-"""Test configuration and fixtures — Deep Modular Architecture"""
+"""Test configuration and fixtures"""
 import os
 import sys
 from unittest.mock import AsyncMock, MagicMock, patch
@@ -77,7 +77,7 @@ def mock_session_middleware():
 
 @pytest.fixture(autouse=True)
 def _clear_caches():
-    """The answer/retrieval caches are module-level singletons — reset between tests to avoid cross-test bleed"""
+    """The answer/retrieval caches are module-level singletons; reset between tests to avoid cross-test bleed"""
     from app.core import cache
     cache._answer_cache.clear()
     cache._retrieval_cache.clear()

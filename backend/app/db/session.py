@@ -1,7 +1,4 @@
-"""
-MediGenius — db/session.py
-SQLAlchemy engine and session factory.
-"""
+"""SQLAlchemy engine and session factory."""
 
 import os
 

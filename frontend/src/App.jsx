@@ -1,26 +1,7 @@
-/**
- * MediGenius — Monolithic React App
- * Pixel-perfect mirror of templates/index.html + static/css/style.css + static/js/main.js
- *
- * Sections:
- *   1. Imports
- *   2. Utility helpers (formatTimeAgo, downloadChat)
- *   3. Sidebar component
- *   4. ChatArea component
- *   5. InputArea component
- *   6. App root (all state + API logic)
- */
-
-// ══════════════════════════════════════════════════════════════
-// SECTION 1 — IMPORTS
-// ══════════════════════════════════════════════════════════════
 import { useState, useEffect, useRef, useCallback } from 'react';
 import ReactMarkdown from 'react-markdown';
 import './index.css';
 
-// ══════════════════════════════════════════════════════════════
-// SECTION 2 — UTILITY HELPERS
-// ══════════════════════════════════════════════════════════════
 function formatTimeAgo(timestamp) {
   const now = new Date();
   const past = new Date(timestamp);
@@ -37,7 +18,7 @@ function formatTimeAgo(timestamp) {
 }
 
 // Backend history returns full ISO timestamps (e.g. "2026-08-03T14:34:34.719902"); live
-// responses already arrive as a short "02:34 PM" string — only reformat the former.
+// responses already arrive as a short "02:34 PM" string, so only reformat the former.
 const ISO_TIMESTAMP_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/;
 
 function formatChatTime(timestamp) {
@@ -61,9 +42,7 @@ function buildDownloadText(chatHistory) {
   return content;
 }
 
-// ══════════════════════════════════════════════════════════════
-// SECTION 3 — SIDEBAR COMPONENT
-// ══════════════════════════════════════════════════════════════
+// Sidebar
 function Sidebar({ sidebarOpen, sessions, currentSessionId, onNewChat, onLoadSession, onDeleteSession, onToggleTheme, theme }) {
   return (
     <aside className={`sidebar glass-effect${sidebarOpen ? '' : ' collapsed'}`}>
@@ -165,9 +144,7 @@ function Sidebar({ sidebarOpen, sessions, currentSessionId, onNewChat, onLoadSes
   );
 }
 
-// ══════════════════════════════════════════════════════════════
-// SECTION 4 — CHAT AREA COMPONENT
-// ══════════════════════════════════════════════════════════════
+// Chat area
 const QUICK_QUESTIONS = [
   { icon: 'fa-thermometer', label: 'Fever Symptoms', q: 'What are the symptoms of fever?' },
   { icon: 'fa-head-side-virus', label: 'Headache Treatment', q: 'How to treat a headache?' },
@@ -305,9 +282,7 @@ function MessageBubble({ msg }) {
   );
 }
 
-// ══════════════════════════════════════════════════════════════
-// SECTION 5 — INPUT AREA COMPONENT
-// ══════════════════════════════════════════════════════════════
+// Input area
 function InputArea({ inputValue, setInputValue, onSend, isTyping, inputRef }) {
   const handleKeyDown = (e) => {
     if (e.key === 'Enter' && !e.shiftKey) {
@@ -360,12 +335,8 @@ function InputArea({ inputValue, setInputValue, onSend, isTyping, inputRef }) {
   );
 }
 
-// ══════════════════════════════════════════════════════════════
-// SECTION 6 — APP ROOT  (all state + API logic)
-// ══════════════════════════════════════════════════════════════
 const API_BASE = '/api/v1';
 
-// ── Mobile detection hook ──────────────────────────────────────
 function useIsMobile(breakpoint = 768) {
   const [isMobile, setIsMobile] = useState(() => window.innerWidth <= breakpoint);
   useEffect(() => {
@@ -377,7 +348,6 @@ function useIsMobile(breakpoint = 768) {
 }
 
 export default function App() {
-  // ── State ──────────────────────────────────────────────────
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
   const isMobile = useIsMobile();
   // On mobile default to closed; on desktop restore from localStorage
@@ -399,7 +369,6 @@ export default function App() {
   const inputRef = useRef(null);
   const toastTimerRef = useRef(null);
 
-  // ── Theme ──────────────────────────────────────────────────
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
@@ -407,7 +376,6 @@ export default function App() {
 
   const toggleTheme = () => setTheme(t => t === 'light' ? 'dark' : 'light');
 
-  // ── Sidebar ────────────────────────────────────────────────
   const toggleSidebar = () => {
     setSidebarOpen(prev => {
       if (!isMobile) localStorage.setItem('sidebarOpen', !prev);
@@ -417,14 +385,12 @@ export default function App() {
 
   const closeSidebar = () => setSidebarOpen(false);
 
-  // ── Toast ──────────────────────────────────────────────────
   const showToast = useCallback((message, type = 'success') => {
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     setToast({ show: true, message, type });
     toastTimerRef.current = setTimeout(() => setToast(t => ({ ...t, show: false })), 3000);
   }, []);
 
-  // ── Scroll to bottom ───────────────────────────────────────
   const scrollToBottom = useCallback(() => {
     if (chatAreaRef.current) {
       chatAreaRef.current.scrollTo({ top: chatAreaRef.current.scrollHeight, behavior: 'smooth' });
@@ -433,7 +399,6 @@ export default function App() {
 
   useEffect(() => { scrollToBottom(); }, [messages, isTyping, thinkingStages, scrollToBottom]);
 
-  // ── Load sessions ──────────────────────────────────────────
   const loadSessions = useCallback(async () => {
     try {
       const res = await fetch(`${API_BASE}/sessions`);
@@ -444,7 +409,7 @@ export default function App() {
     }
   }, []);
 
-  // ── Load current history on mount ──────────────────────────
+  // Load current history on mount
   useEffect(() => {
     loadSessions();
     (async () => {
@@ -466,7 +431,6 @@ export default function App() {
     })();
   }, [loadSessions]);
 
-  // ── Load session ───────────────────────────────────────────
   const loadSession = useCallback(async (sessionId) => {
     try {
       const res = await fetch(`${API_BASE}/session/${sessionId}`);
@@ -489,7 +453,6 @@ export default function App() {
     }
   }, [showToast]);
 
-  // ── Delete session ─────────────────────────────────────────
   const deleteSession = useCallback(async (sessionId) => {
     if (!window.confirm('Are you sure you want to delete this chat?')) return;
     try {
@@ -505,7 +468,6 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentSessionId, loadSessions, showToast]);
 
-  // ── New chat ───────────────────────────────────────────────
   const createNewChat = useCallback(async () => {
     try {
       const res = await fetch(`${API_BASE}/new-chat`, { method: 'POST' });
@@ -522,7 +484,6 @@ export default function App() {
     }
   }, [loadSessions, showToast]);
 
-  // ── Clear chat ─────────────────────────────────────────────
   const clearChat = useCallback(async () => {
     if (!window.confirm('Are you sure you want to clear this conversation?')) return;
     try {
@@ -538,7 +499,6 @@ export default function App() {
     }
   }, [showToast]);
 
-  // ── Download chat ──────────────────────────────────────────
   const downloadChat = useCallback(() => {
     if (chatHistory.length === 0) { showToast('No messages to download', 'error'); return; }
     const content = buildDownloadText(chatHistory);
@@ -552,7 +512,7 @@ export default function App() {
     showToast('Chat downloaded successfully', 'success');
   }, [chatHistory, showToast]);
 
-  // ── Consume a text/event-stream response body, calling onEvent per parsed event ──
+  // Consume a text/event-stream response body, calling onEvent per parsed event
   const readSseStream = useCallback(async (body, onEvent) => {
     const reader = body.getReader();
     const decoder = new TextDecoder();
@@ -574,7 +534,6 @@ export default function App() {
     }
   }, []);
 
-  // ── Send message ───────────────────────────────────────────
   const sendMessage = useCallback(async (overrideText) => {
     const message = (overrideText ?? inputValue).trim();
     if (!message || isTyping) return;
@@ -641,12 +600,10 @@ export default function App() {
     }
   }, [inputValue, isTyping, loadSessions, showToast, readSseStream]);
 
-  // Quick question handler
   const handleQuickQuestion = useCallback((q) => {
     setTimeout(() => sendMessage(q), 200);
   }, [sendMessage]);
 
-  // ── Toast colors ───────────────────────────────────────────
   const toastColors = {
     success: 'linear-gradient(135deg, #10b981, #059669)',
     error: 'linear-gradient(135deg, #ef4444, #dc2626)',
@@ -658,7 +615,6 @@ export default function App() {
     info: 'fa-info-circle',
   };
 
-  // ── Render ─────────────────────────────────────────────────
   return (
     <>
       {/* Animated Background */}
@@ -678,7 +634,7 @@ export default function App() {
           <i className="fas fa-bars" />
         </button>
 
-        {/* Mobile backdrop — closes sidebar on click */}
+        {/* Mobile backdrop, closes sidebar on click */}
         {isMobile && sidebarOpen && (
           <div className="sidebar-backdrop" onClick={closeSidebar} />
         )}

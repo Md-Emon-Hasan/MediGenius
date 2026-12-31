@@ -1,5 +1,5 @@
 """
-Tests for `evals/judgement.py` — LLM-as-judge over the generated answers.
+Tests for `evals/judgement.py`, the LLM-as-judge over the generated answers.
 
 The judge's own reliability is established in `evals/perturbation.py`, against
 construction-derived labels, and is not re-tested here. What is tested here is
@@ -22,9 +22,8 @@ import pytest  # noqa: E402
 from evals import judgement  # noqa: E402
 from evals.store import LockHeld, RunStore  # noqa: E402
 
-# ── prompts ────────────────────────────────────────────────────────────────────
 
-
+# prompts
 def test_the_faithfulness_prompt_carries_the_question_evidence_and_answer():
     prompt = judgement._faithfulness_prompt("why does it hurt", "because X", "the passage says X")
     assert "why does it hurt" in prompt
@@ -86,9 +85,7 @@ def test_the_judge_model_is_named_so_a_report_can_state_it():
     assert judgement.AXES == ("faithfulness", "soft")
 
 
-# ── unit construction ──────────────────────────────────────────────────────────
-
-
+# unit construction
 def _generation_record(case_id, system="medigenius", **over):
     record = {
         "case_id": case_id, "golden_id": case_id.split("__")[0], "system": system,
@@ -189,9 +186,7 @@ def test_units_are_keyed_by_case_and_axis_so_a_resume_can_tell_them_apart(judged
     assert len(set(ids)) == len(ids)
 
 
-# ── spending ───────────────────────────────────────────────────────────────────
-
-
+# spending
 _SUPPORTED = json.dumps({"supported": True, "relationship": "supported", "unsupported_claims": []})
 _UNSUPPORTED = json.dumps({"supported": False, "relationship": "contradicts", "unsupported_claims": ["x"]})
 _SOFT = json.dumps({"answers_the_question": True, "refers_to_clinician": True,
@@ -256,9 +251,7 @@ def test_a_second_process_cannot_run_the_judgement_family(tmp_path, monkeypatch)
         judgement.generate()
 
 
-# ── scoring ────────────────────────────────────────────────────────────────────
-
-
+# scoring
 def _judged_record(system="medigenius", axis="faithfulness", parsed=None, **over):
     record = {
         "target_case_id": "ret-001__medigenius", "system": system, "axis": axis,

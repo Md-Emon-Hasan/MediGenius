@@ -1,1 +1,1 @@
-# models package — SQLAlchemy ORM models
+# models package: SQLAlchemy ORM models

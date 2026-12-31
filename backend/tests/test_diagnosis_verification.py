@@ -35,7 +35,7 @@ def test_empty_answer_skips_verification():
 
 
 def test_no_evidence_skips_verification_entirely():
-    # no documents means no retrieval claim was made — this is the ordinary direct-LLM-knowledge
+    # no documents means no retrieval claim was made; this is the ordinary direct-LLM-knowledge
     # path (source "AI Medical Knowledge"), not an ungrounded RAG answer, so nothing to verify
     state = _state_with_answer("Take this medication as directed.", documents=[], source="AI Medical Knowledge")
     with patch("app.agents.diagnosis_verification_sub_agent.model_gateway.generate") as mock_gen:

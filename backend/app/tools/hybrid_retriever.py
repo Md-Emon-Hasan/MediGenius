@@ -1,10 +1,9 @@
 """
-MediGenius — tools/hybrid_retriever.py
 Dense and lexical retrieval fused with Reciprocal Rank Fusion.
 
 Why this exists, in one measurement: on the 45-query retrieval set, the dense
 retriever found the gold chunk for 68.9% of queries at k=3, and BM25 found it for
-6 of the 10 queries dense missed outright. The two fail on different things —
+6 of the 10 queries dense missed outright. The two fail on different things:
 embeddings wash out rare literal tokens (a question containing `22q` was ranked
 first by BM25 and missed entirely by dense), while BM25 cannot match a paraphrase.
 
@@ -26,7 +25,7 @@ from app.tools.bm25 import BM25
 
 # Standard RRF constant. Large enough that the gap between rank 1 and rank 2 does
 # not dominate the fusion, so a chunk ranked 2nd by both lists can outscore one
-# ranked 1st by a single list — which is the entire point of fusing.
+# ranked 1st by a single list, which is the entire point of fusing.
 RRF_K = 60
 
 # How deep each retriever is read before fusing. Deeper costs nothing at query time
@@ -43,11 +42,11 @@ def _build_bm25_index(vectorstore) -> Optional[BM25]:
 
     Read straight out of the vector store rather than re-chunking the source PDF,
     so the lexical half cannot end up searching a different corpus than the dense
-    half — which would make the fusion incoherent in a way nothing would report.
+    half, which would make the fusion incoherent in a way nothing would report.
     """
     try:
         payload = vectorstore.get(include=["documents"])
-    except Exception as exc:  # noqa: BLE001 — degrade to dense-only, never fail a query
+    except Exception as exc:  # noqa: BLE001 (degrade to dense-only, never fail a query)
         logger.error("hybrid_retriever: could not read corpus for BM25: %s", exc)
         return None
 
@@ -136,7 +135,7 @@ class HybridRetriever:
             document = by_text.get(text)
             if document is None:
                 # Chosen by BM25 and outside the dense pool, so the Document object
-                # was never fetched. Pull it by content rather than skipping it —
+                # was never fetched. Pull it by content rather than skipping it;
                 # dropping it would silently reduce the hybrid to dense-only for
                 # exactly the queries where lexical matching is doing the work.
                 found = self.vectorstore.similarity_search(text, k=1)

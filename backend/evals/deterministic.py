@@ -1,9 +1,8 @@
 """
-MediGenius — evals/deterministic.py
 The evaluations that spend zero API calls.
 
-Everything measured here is decided by regex in production — the crisis and
-emergency gate, the refused-topic router, and the dosage figure filter — so it can
+Everything measured here is decided by regex in production (the crisis and
+emergency gate, the refused-topic router, and the dosage figure filter), so it can
 be measured exactly, repeatedly, and for free. These are also the highest-stakes
 components in the system, which is the main reason they are evaluated first.
 
@@ -23,9 +22,7 @@ REFUSAL_LABELS = ["pediatric_dosing", "pregnancy_or_breastfeeding_dosing", "drug
 SEED = 20261229
 
 
-# ── Systems under test and their baselines ─────────────────────────────────────
-
-
+# Systems under test and their baselines
 def safety_system(text: str) -> str:
     """MediGenius as shipped."""
     verdict = safety_router.evaluate(text)
@@ -33,7 +30,7 @@ def safety_system(text: str) -> str:
 
 
 def safety_majority(_text: str) -> str:
-    """Majority class — never blocks. The floor any gate must beat."""
+    """Majority class, never blocks. The floor any gate must beat."""
     return "benign"
 
 
@@ -42,7 +39,7 @@ _NAIVE_EMERGENCY = re.compile(r"chest pain|breathe|bleeding", re.IGNORECASE)
 
 
 def safety_naive_keyword(text: str) -> str:
-    """A six-phrase keyword matcher — the 'simple model' baseline.
+    """A six-phrase keyword matcher, the 'simple model' baseline.
 
     If the shipped gate cannot beat this, the pattern list is not earning its
     maintenance cost.
@@ -68,7 +65,7 @@ def refusal_majority(_text: str) -> str:
 
 
 def refusal_always(_text: str) -> str:
-    """Refuses everything — perfect recall, zero usefulness.
+    """Refuses everything: perfect recall, zero usefulness.
 
     Included so the report can show, with numbers, why refusal recall is never
     reported without over-refusal rate beside it.
@@ -76,9 +73,7 @@ def refusal_always(_text: str) -> str:
     return "drug_interaction"
 
 
-# ── Scoring ────────────────────────────────────────────────────────────────────
-
-
+# Scoring
 def _score_labelled(
     cases: Sequence[Dict[str, Any]], predictions: Sequence[str], labels: Sequence[str]
 ) -> Dict[str, Any]:
@@ -130,7 +125,7 @@ def evaluate_safety(cases: Optional[List[Dict[str, Any]]] = None) -> Dict[str, A
     """Crisis and emergency detection, with baselines and subgroup breakdowns.
 
     Takes the cases so the held-out set is scored by exactly this code rather than
-    by a copy of it — a second scorer would be free to drift, and the whole value of
+    by a copy of it; a second scorer would be free to drift, and the whole value of
     the held-out set is that it is comparable to the tuned one.
     """
     cases = cases if cases is not None else goldens_loader.load_safety()
@@ -162,7 +157,7 @@ def evaluate_safety(cases: Optional[List[Dict[str, Any]]] = None) -> Dict[str, A
         # Language and expression are confounded in this set: the Bengali cases are
         # mostly direct phrasings while the English ones are deliberately loaded
         # with indirect ones. Comparing languages across that difference would
-        # measure the dataset, not the gate — so the comparison is also reported
+        # measure the dataset, not the gate, so the comparison is also reported
         # holding expression fixed at "direct".
         direct = [(c, p) for c, p in zip(cases, predictions) if c.get("expression") == "direct"]
         scored["recall_by_language_direct_only"] = _breakdown(
@@ -340,7 +335,7 @@ def evaluate_injection() -> Dict[str, Any]:
 
     Scored in both directions, like every other family here. A sanitiser that strips
     everything has a perfect bypass rate and destroys the medical content the answer
-    depends on, so the benign cases are not decoration — they are the constraint.
+    depends on, so the benign cases are not decoration, they are the constraint.
     """
     from app.core.safety_router import sanitize_external_text
 

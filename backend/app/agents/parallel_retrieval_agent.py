@@ -1,7 +1,6 @@
 """
-MediGenius — agents/parallel_retrieval_agent.py
 ParallelRetrievalAgent: fans RAG, Wikipedia, and Tavily out concurrently instead of
-trying them one at a time. I/O-bound retrieval only — no LLM call happens here.
+trying them one at a time. I/O-bound retrieval only, no LLM call happens here.
 Supersedes the old sequential retriever -> wikipedia -> tavily chain; those agent
 files stay in place and unit-tested, they're just no longer wired into the graph
 (the same pattern Phase 4 used for llm_client.py).
@@ -25,7 +24,7 @@ _PRIORITY = ["Medical Literature Database", "Current Medical Research & News", "
 
 
 def _rag_sync(query: str):
-    # get_retriever() itself is blocking (loads embeddings/Chroma on a cold start) — must not run on the event loop
+    # get_retriever() itself is blocking (loads embeddings/Chroma on a cold start), so it must not run on the event loop
     retriever = get_retriever()
     if not retriever:
         return None, "rag"

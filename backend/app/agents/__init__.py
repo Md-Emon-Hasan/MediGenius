@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/__init__.py
-Exports all agent node functions for easy import.
-"""
+"""Exports all agent node functions for easy import."""
 
 from app.agents.executor import ExecutorAgent
 from app.agents.explanation import ExplanationAgent

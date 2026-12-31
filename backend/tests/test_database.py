@@ -1,4 +1,4 @@
-"""Tests for database service — Deep Modular Architecture"""
+"""Tests for database service"""
 import os
 import sys
 from unittest.mock import patch

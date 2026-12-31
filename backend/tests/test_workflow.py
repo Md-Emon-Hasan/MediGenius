@@ -1,4 +1,4 @@
-"""Tests for LangGraph workflow routing — Deep Modular Architecture"""
+"""Tests for LangGraph workflow routing"""
 import os
 import sys
 

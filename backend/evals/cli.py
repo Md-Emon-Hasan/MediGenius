@@ -1,15 +1,14 @@
 """
-MediGenius — evals/cli.py
 Single entrypoint for the evaluation suite.
 
     python -m evals.cli deterministic    # zero API calls: safety, refusal, grounding
     python -m evals.cli retrieval        # zero API calls: dense vs BM25 vs random
-    python -m evals.cli offline          # everything above — still zero API calls
-    python -m evals.cli report           # rebuild reports from raw/ — zero API calls
+    python -m evals.cli offline          # everything above, still zero API calls
+    python -m evals.cli report           # rebuild reports from raw/, zero API calls
     python -m evals.cli --force-unlock   # clear a lock left by a killed run
 
 Scoring is always a pure function over reports/raw/, so a bug found in a metric is
-fixed and recomputed with `report` — never by paying for the generation again.
+fixed and recomputed with `report`, never by paying for the generation again.
 """
 
 import argparse
@@ -48,7 +47,7 @@ DETERMINISTIC_FAMILIES = {
 }
 
 # Separate because it loads the embedding model and the Chroma index, so it takes
-# seconds rather than milliseconds — still no API calls.
+# seconds rather than milliseconds, but still no API calls.
 RETRIEVAL_FAMILIES = {"retrieval": retrieval.evaluate_retrieval}
 
 # Spends API calls. Checkpointed per unit, so a rerun resumes rather than
@@ -106,7 +105,7 @@ def run_families(families) -> int:
         print(f"[{name}] running...", flush=True)
         try:
             family_result = fn()
-        except Exception as exc:  # noqa: BLE001 — one broken family must not lose the others
+        except Exception as exc:  # noqa: BLE001 (one broken family must not lose the others)
             print(f"[{name}] FAILED: {exc}", file=sys.stderr, flush=True)
             failures.append((name, str(exc)))
             continue
@@ -119,7 +118,7 @@ def run_families(families) -> int:
             os.path.join(REPORTS_DIR, "raw", name, "_per_case.json"), family_result["per_case"]
         )
         results[name] = family_result
-        print(f"[{name}] done — {len(family_result['per_case'])} cases", flush=True)
+        print(f"[{name}] done, {len(family_result['per_case'])} cases", flush=True)
 
     # Results accumulate across partial runs, so stale keys from an earlier shape of
     # this metadata would otherwise linger and describe a run that no longer exists.
@@ -157,7 +156,7 @@ def run_families(families) -> int:
     print(f"wrote {os.path.join(REPORTS_DIR, 'EVALUATION.md')}")
 
     if failures:
-        print(f"\n{len(failures)} family/families failed — results are PARTIAL", file=sys.stderr)
+        print(f"\n{len(failures)} family/families failed, results are PARTIAL", file=sys.stderr)
         return 1
     return 0
 
@@ -166,7 +165,7 @@ def run_report(_args) -> int:
     """Recompute the markdown report from whatever is already on disk."""
     results = _load_results()
     if not results:
-        print(f"no results at {RESULTS_PATH} — run a family first", file=sys.stderr)
+        print(f"no results at {RESULTS_PATH}, run a family first", file=sys.stderr)
         return 1
     report.write_markdown(results)
     print(f"wrote {os.path.join(REPORTS_DIR, 'EVALUATION.md')}")
@@ -224,7 +223,7 @@ def main(argv=None) -> int:
     except KeyboardInterrupt:
         # the lock is released by the context manager; everything already written
         # stays on disk and the same command resumes from there
-        print("\ninterrupted — completed work is on disk, re-run to resume", file=sys.stderr)
+        print("\ninterrupted, completed work is on disk, re-run to resume", file=sys.stderr)
         return 130
 
 

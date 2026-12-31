@@ -1,7 +1,4 @@
-"""
-MediGenius — api/v1/endpoints/health.py
-Health check endpoint.
-"""
+"""Health check endpoint."""
 
 from fastapi import APIRouter
 

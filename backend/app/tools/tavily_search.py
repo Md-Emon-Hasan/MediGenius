@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/tavily_search.py
-Tavily web search tool singleton.
-"""
+"""Tavily web search tool singleton."""
 
 from app.core.config import TAVILY_API_KEY
 from app.core.logging_config import logger

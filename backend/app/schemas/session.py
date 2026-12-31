@@ -1,7 +1,4 @@
-"""
-MediGenius — schemas/session.py
-Pydantic schemas for session and message responses.
-"""
+"""Pydantic schemas for session and message responses."""
 
 from typing import Optional
 

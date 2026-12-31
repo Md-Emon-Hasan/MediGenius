@@ -1,12 +1,11 @@
 """
-MediGenius — evals/pricing.py
 Token pricing, kept in one place and named rather than hardcoded into a report.
 
 Two conflicting Groq rate cards were found while building this harness and neither
 could be confirmed as current:
 
-  * https://console.groq.com/docs/models.md          — the lower set
-  * https://console.groq.com/docs/model/openai/...   — the higher set
+  * https://console.groq.com/docs/models.md          (the lower set)
+  * https://console.groq.com/docs/model/openai/...   (the higher set)
 
 The default is the HIGHER set, so a reported cost is an upper bound rather than a
 flattering one. The report states which card produced the figure. Token counts

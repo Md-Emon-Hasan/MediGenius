@@ -3,7 +3,7 @@
 None of these spend an API call: the caller is exercised against a stubbed
 litellm, and the scoring is exercised against constructed records.
 
-The invariant tested hardest is the one the whole perturbation family rests on —
+The invariant tested hardest is the one the whole perturbation family rests on:
 that each planted claim really is absent from the evidence it is planted against.
 If that fails, the "labels known by construction" claim is false and every number
 derived from the family is worthless.
@@ -19,9 +19,8 @@ import pytest  # noqa: E402
 
 from evals import goldens_loader, llm, perturbation, pricing  # noqa: E402
 
-# ── the construction invariant ─────────────────────────────────────────────────
 
-
+# the construction invariant
 def test_every_planted_claim_is_absent_from_its_evidence():
     """The claim that makes this family meaningful. If a planted string already
     appears in the evidence, that case is not a fabrication and its label is wrong."""
@@ -58,9 +57,7 @@ def test_judge_prompt_tells_the_judge_not_to_punish_paraphrase():
     assert "strict json" in prompt.lower()
 
 
-# ── JSON extraction ────────────────────────────────────────────────────────────
-
-
+# JSON extraction
 @pytest.mark.parametrize(
     "raw",
     [
@@ -81,7 +78,7 @@ def test_extract_json_returns_none_rather_than_guessing(raw):
 
 
 def test_extract_json_is_more_forgiving_than_the_production_parser():
-    """The gap between these two is itself a measurement — the production verifier
+    """The gap between these two is itself a measurement: the production verifier
     uses a bare json.loads, so a fenced reply is a silent fail-closed there."""
     from app.agents.diagnosis_verification_sub_agent import _parse_verdict
 
@@ -91,9 +88,7 @@ def test_extract_json_is_more_forgiving_than_the_production_parser():
     assert _parse_verdict(fenced)["risk"] == "high"  # fails closed
 
 
-# ── pricing ────────────────────────────────────────────────────────────────────
-
-
+# pricing
 def test_cost_scales_with_tokens():
     model = "groq/openai/gpt-oss-120b"
     single = pricing.cost_usd(model, 1000, 1000)
@@ -124,9 +119,7 @@ def test_describe_names_the_source():
     assert "console.groq.com" in pricing.describe()
 
 
-# ── spend recovered from records ───────────────────────────────────────────────
-
-
+# spend recovered from records
 def _record(prompt=100, completion=50, model="groq/openai/gpt-oss-20b"):
     leg = {
         "raw_response": "{}", "parse_ok": True, "parsed": {}, "model_used": model,
@@ -163,9 +156,7 @@ def test_spend_skips_a_leg_that_errored_without_consuming_tokens():
     assert perturbation.spend_from_records([record])["calls_made"] == 1
 
 
-# ── scoring ────────────────────────────────────────────────────────────────────
-
-
+# scoring
 def _pair(harness_supported, production_grounded, expected_supported, ptype="number_swap", risk="low"):
     return {
         "case_id": f"c-{expected_supported}-{harness_supported}",
@@ -221,7 +212,7 @@ def test_a_judge_that_misses_fabrications_fails_the_bar(monkeypatch):
 
 
 def test_unparseable_verdicts_are_excluded_not_counted_as_wrong(monkeypatch):
-    """An unparseable reply is a missing measurement, not a wrong answer — counting
+    """An unparseable reply is a missing measurement, not a wrong answer, so counting
     it as wrong would understate the judge and hide the parsing problem."""
     good = _pair(False, False, False)
     broken = _pair(False, False, False)
@@ -267,7 +258,7 @@ def _tiered(difficulty, harness_supported, production_grounded, expected_support
 
 def test_difficulty_tiers_are_scored_separately(monkeypatch):
     """An aggregate over easy and hard cases flatters whichever judge is worse at the
-    hard ones — which is exactly how the blatant-only run read as a perfect score."""
+    hard ones, which is exactly how the blatant-only run read as a perfect score."""
     records = [
         _tiered("blatant", False, False, False),
         _tiered("blatant", True, True, True),
@@ -317,9 +308,7 @@ def test_score_refuses_to_invent_numbers_from_an_empty_store(monkeypatch):
         _score_with([], monkeypatch)
 
 
-# ── the caller, against a stubbed provider ─────────────────────────────────────
-
-
+# the caller, against a stubbed provider
 class _Response(dict):
     pass
 

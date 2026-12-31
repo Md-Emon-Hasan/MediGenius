@@ -1,10 +1,9 @@
 """
-MediGenius — evals/ratelimit.py
 Proactive pacing and complete retry-hint parsing.
 
 Two rules drive this module:
   * stay under the documented limit rather than discovering it by hitting it
-  * when the provider says how long to wait, believe it — and parse the whole
+  * when the provider says how long to wait, believe it, and parse the whole
     hint, because "try again in 14m24s" and "7.2s" are the same field
 
 A wait longer than one run should ever sleep through means a per-day quota, not a
@@ -33,7 +32,7 @@ _DURATION_RE = re.compile(
 # Finds the duration inside a sentence like "Please try again in 14m24.5s."
 # Built from explicit number+unit tokens rather than a loose character class: a
 # class containing '.' stops a lazy match at the decimal point, so "7.2s" would be
-# read as 7 seconds — an under-read of a retry hint, which is the direction that
+# read as 7 seconds, an under-read of a retry hint, which is the direction that
 # turns one wait into a retry loop.
 _DUR_TOKEN = r"\d+(?:\.\d+)?\s*(?:hours?|hrs?|h|minutes?|mins?|m|seconds?|secs?|s)"
 _HINT_RE = re.compile(
@@ -83,7 +82,7 @@ def retry_after_seconds(error_text: str = "", headers: Optional[dict] = None) ->
 class BudgetExhausted(RuntimeError):
     """Raised to end a run cleanly when waiting further makes no sense.
 
-    Not an error in the run's logic — the completed work is on disk and the same
+    Not an error in the run's logic: the completed work is on disk and the same
     command resumes from there.
 
     `wait_hint` carries the provider's requested wait, so the caller can tell the
@@ -104,7 +103,7 @@ class Pacer:
     """Token-bucket pacing plus bounded, hint-aware backoff.
 
     `requests_per_minute` should come from the provider's published limit for the
-    account, read at preflight — not guessed, and not learned by being throttled.
+    account, read at preflight, not guessed, and not learned by being throttled.
     """
 
     def __init__(self, requests_per_minute: float, sleep=time.sleep, clock=time.monotonic):
@@ -130,7 +129,7 @@ class Pacer:
         """Sleep for the provider's hint, or exit the run cleanly if that is too long.
 
         Returns the seconds actually slept. Raises BudgetExhausted when the wait
-        would exceed what a single run should absorb — a per-day quota is not
+        would exceed what a single run should absorb; a per-day quota is not
         something to loop on.
         """
         hint = retry_after_seconds(error_text, headers)
@@ -138,13 +137,13 @@ class Pacer:
 
         if wait > MAX_SINGLE_WAIT_S:
             raise _exhausted(
-                f"provider asked to wait {wait:.0f}s ({wait / 60:.1f} min) — that is a longer "
+                f"provider asked to wait {wait:.0f}s ({wait / 60:.1f} min), that is a longer "
                 "quota window than one run should sleep through, so stopping here",
                 wait,
             )
         if self.total_backoff + wait > MAX_TOTAL_BACKOFF_S:
             raise _exhausted(
-                f"cumulative backoff would exceed {MAX_TOTAL_BACKOFF_S:.0f}s — stopping here",
+                f"cumulative backoff would exceed {MAX_TOTAL_BACKOFF_S:.0f}s, stopping here",
                 wait,
             )
 

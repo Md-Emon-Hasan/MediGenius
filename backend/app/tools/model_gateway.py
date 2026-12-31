@@ -1,7 +1,6 @@
 """
-MediGenius — tools/model_gateway.py
 LiteLLM-based routing and retry/fallback across Groq-hosted models only.
-Wraps the same Groq account llm_client.py uses — one API key, one provider,
+Wraps the same Groq account llm_client.py uses: one API key, one provider,
 tiered by task so routing/classification calls don't pay for the largest model.
 """
 
@@ -29,7 +28,7 @@ def is_available() -> bool:
 
 
 def _call(model: str, prompt: str, max_tokens: int, reasoning_effort: str) -> str:
-    # gpt-oss models spend output tokens on hidden reasoning before the visible answer — a low
+    # gpt-oss models spend output tokens on hidden reasoning before the visible answer, so a low
     # max_tokens on a "cheap" call can truncate to nothing before any content appears, so
     # reasoning_effort matters more here than the token count itself for short structured replies
     kwargs = {"reasoning_effort": reasoning_effort} if reasoning_effort else {}

@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/vector_store.py
-ChromaDB vector store: embeddings, creation, loading, and retriever factory.
-"""
+"""ChromaDB vector store: embeddings, creation, loading, and retriever factory."""
 
 import os
 from typing import List, Optional
@@ -59,7 +56,7 @@ def get_or_create_vectorstore(
             collection_metadata={"hnsw:space": "cosine"},
         )
         if _vectorstore._collection.count() == 0:
-            logger.warning("Vector store is empty — needs to be recreated")
+            logger.warning("Vector store is empty, needs to be recreated")
             _vectorstore = None
             return None
         logger.info(
@@ -86,7 +83,7 @@ def get_retriever(k: int = 3):
 
     Still dense-only after a measured attempt to replace it. BM25 finds the gold
     chunk for 6 of the 10 queries dense misses entirely, and the union of both
-    top-3 lists holds it 84.4% of the time against dense's 68.9% — so fusing the
+    top-3 lists holds it 84.4% of the time against dense's 68.9%, so fusing the
     two looked like a 15-point gain waiting to be collected.
 
     It was not. Equal-weight RRF over the two measured 62.2% at k=3, below dense
@@ -102,7 +99,7 @@ def get_retriever(k: int = 3):
 
 
 def get_hybrid_retriever(k: int = 3):
-    """Dense and BM25 fused with RRF. Evaluated, not shipped — see `get_retriever`.
+    """Dense and BM25 fused with RRF. Evaluated, not shipped; see `get_retriever`.
 
     Kept so the result that rejected it stays reproducible rather than becoming a
     sentence in a report that nobody can re-run.

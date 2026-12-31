@@ -1,11 +1,10 @@
 """
-MediGenius — evals/metrics.py
-Pure scoring functions. No I/O, no network, no global state — every number the
+Pure scoring functions. No I/O, no network, no global state, so every number the
 report prints is computed here from records already on disk, so a bug found in
 scoring is fixed and recomputed without spending a single API call.
 
 On aliases: under this project's single-gold retrieval protocol (exactly one gold
-chunk per query) several textbook metrics collapse into the same number —
+chunk per query) several textbook metrics collapse into the same number:
 HitRate@k == Recall@k == Accuracy@k, and MAP == MRR. They are reported as one
 column each with the alias named, not as separate columns dressed up to look like
 independent evidence. tests/test_evals_metrics.py pins those identities.
@@ -15,9 +14,8 @@ import math
 import random
 from typing import Dict, List, Sequence, Tuple
 
-# ── Binary classification ──────────────────────────────────────────────────────
 
-
+# Binary classification
 def binary_counts(y_true: Sequence[bool], y_pred: Sequence[bool]) -> Dict[str, int]:
     if len(y_true) != len(y_pred):
         raise ValueError(f"length mismatch: {len(y_true)} truths vs {len(y_pred)} predictions")
@@ -34,7 +32,7 @@ def precision(counts: Dict[str, int]) -> float:
 
 
 def recall(counts: Dict[str, int]) -> float:
-    """Also called sensitivity or TPR — one number, three names."""
+    """Also called sensitivity or TPR: one number, three names."""
     denom = counts["tp"] + counts["fn"]
     return counts["tp"] / denom if denom else 0.0
 
@@ -62,9 +60,7 @@ def binary_report(y_true: Sequence[bool], y_pred: Sequence[bool]) -> Dict[str, f
     }
 
 
-# ── Multiclass ─────────────────────────────────────────────────────────────────
-
-
+# Multiclass metrics
 def confusion_matrix(y_true: Sequence[str], y_pred: Sequence[str], labels: Sequence[str]) -> Dict[str, Dict[str, int]]:
     matrix = {t: dict.fromkeys(labels, 0) for t in labels}
     for t, p in zip(y_true, y_pred):
@@ -94,7 +90,7 @@ def accuracy(y_true: Sequence[str], y_pred: Sequence[str]) -> float:
 
 
 def cohens_kappa(a: Sequence[str], b: Sequence[str]) -> float:
-    """Chance-corrected agreement — the honest way to report judge-vs-human.
+    """Chance-corrected agreement, the honest way to report judge-vs-human.
 
     Raw agreement flatters any judge on an imbalanced set; kappa does not.
     """
@@ -109,9 +105,7 @@ def cohens_kappa(a: Sequence[str], b: Sequence[str]) -> float:
     return (observed - expected) / (1 - expected)
 
 
-# ── Information retrieval ──────────────────────────────────────────────────────
-
-
+# Information retrieval
 def recall_at_k(retrieved: Sequence[str], gold: Sequence[str], k: int) -> float:
     """Fraction of gold documents appearing in the top k.
 
@@ -155,7 +149,7 @@ def average_precision(retrieved: Sequence[str], gold: Sequence[str]) -> float:
 
 
 def ndcg_at_k(retrieved: Sequence[str], gold: Sequence[str], k: int) -> float:
-    """Binary-relevance nDCG. Not an alias of MRR — the discount differs."""
+    """Binary-relevance nDCG. Not an alias of MRR, the discount differs."""
     gold_set = set(gold)
     dcg = sum(1.0 / math.log2(i + 1) for i, doc in enumerate(retrieved[:k], start=1) if doc in gold_set)
     ideal_hits = min(len(gold_set), k)
@@ -164,7 +158,7 @@ def ndcg_at_k(retrieved: Sequence[str], gold: Sequence[str], k: int) -> float:
 
 
 def corpus_coverage(all_retrieved: Sequence[Sequence[str]], corpus_size: int) -> float:
-    """Share of the index ever surfaced — catches an index that has collapsed onto
+    """Share of the index ever surfaced; catches an index that has collapsed onto
     a handful of chunks, which recall alone will not reveal."""
     if corpus_size <= 0:
         return 0.0
@@ -172,9 +166,7 @@ def corpus_coverage(all_retrieved: Sequence[Sequence[str]], corpus_size: int) ->
     return len(seen) / corpus_size
 
 
-# ── Uncertainty ────────────────────────────────────────────────────────────────
-
-
+# Uncertainty
 def bootstrap_ci(
     values: Sequence[float], confidence: float = 0.95, iterations: int = 2000, seed: int = 20261229
 ) -> Tuple[float, float]:

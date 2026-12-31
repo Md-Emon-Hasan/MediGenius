@@ -22,7 +22,7 @@ def test_answer_cache_miss_returns_none():
 
 
 def test_dangerous_pairs_do_not_collide():
-    # same-ish embedding neighborhood, opposite correct answers — must never share a cache entry
+    # same-ish embedding neighborhood, opposite correct answers, must never share a cache entry
     pairs = [
         ("is ibuprofen safe?", "is ibuprofen safe during pregnancy?"),
         ("paracetamol dose", "paracetamol dose for a 2 year old"),

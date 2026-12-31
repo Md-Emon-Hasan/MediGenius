@@ -1,6 +1,5 @@
 """
-MediGenius — tools/duckduckgo_search.py
-DuckDuckGo search tool — placeholder for future use.
+DuckDuckGo search tool, placeholder for future use.
 
 This module provides a free, no-API-key alternative to Tavily for web search.
 Activate by installing: pip install duckduckgo-search langchain-community

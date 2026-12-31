@@ -1,9 +1,9 @@
 {
   "meta": {
-    "git_sha": "f6fc1fb-dirty",
-    "generated_at": "2026-12-30 16:06:13",
+    "git_sha": "2987e54-dirty",
+    "generated_at": "2026-12-30 21:37:48",
     "llm_calls_spent": 447,
-    "offline_seconds": 64.38,
+    "offline_seconds": 150.55,
     "families_failed": [],
     "llm_cost_usd": 0.101528
   },
@@ -2801,11 +2801,11 @@
   },
   "retrieval": {
     "_metric_aliases": {
-      "context_recall": "recall_at_k — RAGAS non-LLM ContextRecall",
-      "context_precision": "precision_at_k — RAGAS non-LLM ContextPrecision",
-      "hit_rate_at_k": "recall_at_k — identical under one gold chunk per query",
-      "accuracy_at_k": "recall_at_k — identical under one gold chunk per query",
-      "map": "mrr — identical under one gold chunk per query"
+      "context_recall": "recall_at_k (RAGAS non-LLM ContextRecall)",
+      "context_precision": "precision_at_k (RAGAS non-LLM ContextPrecision)",
+      "hit_rate_at_k": "recall_at_k (identical under one gold chunk per query)",
+      "accuracy_at_k": "recall_at_k (identical under one gold chunk per query)",
+      "map": "mrr (identical under one gold chunk per query)"
     },
     "corpus_size": 2211,
     "production_k": 3,

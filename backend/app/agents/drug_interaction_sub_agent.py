@@ -1,8 +1,7 @@
 """
-MediGenius — agents/drug_interaction_sub_agent.py
 DrugInteractionSubAgent: normalizes mentioned substance names against RxNav (NIH RxNorm,
 free, no key) and always refers to a pharmacist. NIH discontinued the RxNav drug-drug
-interaction API on 2024-01-02 — it is not coming back — so no code path here ever states
+interaction API on 2024-01-02 and it is not coming back, so no code path here ever states
 whether an interaction exists. Pure lookup and refusal, no LLM involved.
 """
 
@@ -41,14 +40,14 @@ def _resolve_drug_name(term: str):
 
 
 def DrugInteractionSubAgent(state: AgentState) -> AgentState:
-    """Confirm which mentioned terms are real drugs, then always refer — never assess the interaction itself."""
+    """Confirm which mentioned terms are real drugs, then always refer, never assess the interaction itself."""
     question = state.get("question", "")
     recognized = [d for d in (_resolve_drug_name(t) for t in _candidate_terms(question)[:6]) if d]
 
     if recognized:
         names = " and ".join(recognized[:2])
         answer = (
-            f"I recognize {names} as medications, but I can't safely tell you whether they interact — "
+            f"I recognize {names} as medications, but I can't safely tell you whether they interact. "
             "that needs a pharmacist or your doctor's direct input. Please check with one before "
             "combining them."
         )

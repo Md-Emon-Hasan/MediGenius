@@ -1,1 +1,1 @@
-# db package — database session management
+# db package: database session management

@@ -1,6 +1,5 @@
 """
-MediGenius — core/cache.py
-Simple in-memory TTL caching. Exact-match only — no semantic cache, see Phase 3 report
+Simple in-memory TTL caching. Exact-match only, no semantic cache; see Phase 3 report
 for why (near-identical embeddings, opposite correct answers, e.g. dosage vs pregnancy dosage).
 """
 

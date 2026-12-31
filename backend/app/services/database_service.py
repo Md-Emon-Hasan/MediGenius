@@ -1,7 +1,4 @@
-"""
-MediGenius — services/database_service.py
-DatabaseService: all CRUD operations for chat history.
-"""
+"""DatabaseService: all CRUD operations for chat history."""
 
 from datetime import datetime
 from typing import Dict, List, Optional
@@ -15,7 +12,7 @@ from app.models.audit_log import AuditLog
 from app.models.message import Base, Message
 from app.tools import memory_store
 
-# added after audit_log already shipped — ALTER TABLE keeps existing rows instead of a destructive recreate
+# added after audit_log already shipped; ALTER TABLE keeps existing rows instead of a destructive recreate
 _AUDIT_LOG_NEW_COLUMNS = {
     "model_fallback": "BOOLEAN DEFAULT 0",
     "verification_risk": "VARCHAR(20)",

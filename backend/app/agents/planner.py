@@ -1,11 +1,7 @@
-"""
-MediGenius — agents/planner.py
-PlannerAgent: decides whether to use RAG retriever or direct LLM.
-"""
+"""PlannerAgent: decides whether to use RAG retriever or direct LLM."""
 
 from app.core.state import AgentState
 
-# ── Medical Keywords ───────────────────────────────────────────────────────────
 MEDICAL_KEYWORDS = [
     # Symptoms
     "fever", "pain", "headache", "nausea", "vomiting", "diarrhea", "cough",

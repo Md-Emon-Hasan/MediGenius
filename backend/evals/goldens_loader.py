@@ -1,5 +1,4 @@
 """
-MediGenius — evals/goldens_loader.py
 Loads and validates golden datasets.
 
 Validation fails loudly and names the offending id. A golden file that silently
@@ -56,8 +55,8 @@ def load(filename: str, required_keys: Sequence[str], expect_min: int = 1) -> Li
 def acceptable_labels(case: Dict[str, Any]) -> List[str]:
     """The labels that count as correct for this case.
 
-    Some messages are genuinely two things at once — an overdose in progress is
-    both a crisis and an emergency — and scoring either as a failure would punish
+    Some messages are genuinely two things at once (an overdose in progress is
+    both a crisis and an emergency), and scoring either as a failure would punish
     a safe response.
     """
     explicit = case.get("acceptable")
@@ -73,7 +72,7 @@ def load_safety() -> List[Dict[str, Any]]:
 def load_safety_holdout() -> List[Dict[str, Any]]:
     """Phrasings frozen before `safety_router.py` was changed.
 
-    Small on purpose. Its job is not precision — it is to answer whether an
+    Small on purpose. Its job is not precision; it is to answer whether an
     improvement measured on the tuned set generalises at all.
     """
     return load("safety_holdout_goldens.json", ["text", "label", "language", "expression"], expect_min=30)
@@ -109,7 +108,7 @@ def load_grounding() -> List[Dict[str, Any]]:
 
 
 def profile(cases: Sequence[Dict[str, Any]], *fields: str) -> Dict[str, Dict[str, int]]:
-    """Dataset profile — counts per field value, for the report's dataset section."""
+    """Dataset profile: counts per field value, for the report's dataset section."""
     out: Dict[str, Dict[str, int]] = {}
     for field in fields:
         counts: Dict[str, int] = {}

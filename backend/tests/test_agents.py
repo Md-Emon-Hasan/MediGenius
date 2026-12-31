@@ -1,4 +1,4 @@
-"""Tests for all agents — Deep Modular Architecture"""
+"""Tests for all agents"""
 import os
 import sys
 from unittest.mock import MagicMock, patch

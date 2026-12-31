@@ -1,4 +1,4 @@
-"""Tests for services — Deep Modular Architecture"""
+"""Tests for services"""
 import os
 import sys
 from unittest.mock import AsyncMock, MagicMock, patch
@@ -17,7 +17,7 @@ class TestChatService:
 
     @pytest.fixture(autouse=True)
     def _mock_memory_store_by_default(self):
-        """add_exchange runs directly in process_message, outside any mocked graph — keep it off
+        """add_exchange runs directly in process_message, outside any mocked graph, so keep it off
         the real Chroma store here; tests that care about it patch/assert on it explicitly."""
         with patch("app.services.chat_service.memory_store.add_exchange"):
             yield

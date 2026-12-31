@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/retriever.py
-RetrieverAgent: retrieves relevant documents from the vector store (RAG).
-"""
+"""RetrieverAgent: retrieves relevant documents from the vector store (RAG)."""
 
 from app.core import cache
 from app.core.logging_config import logger
@@ -13,7 +10,7 @@ def RetrieverAgent(state: AgentState) -> AgentState:
     """Retrieve relevant documents from the ChromaDB vector store."""
     retriever = get_retriever()
     if not retriever:
-        logger.warning("RAG: No retriever available — vector store not initialized")
+        logger.warning("RAG: No retriever available, vector store not initialized")
         state["documents"] = []
         state["rag_success"] = False
         state["rag_attempted"] = True

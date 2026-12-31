@@ -1,7 +1,4 @@
-"""
-MediGenius — core/langgraph_workflow.py
-LangGraph StateGraph definition, routing functions, and workflow factory.
-"""
+"""LangGraph StateGraph definition, routing functions, and workflow factory."""
 
 from langgraph.graph import END, StateGraph
 
@@ -17,7 +14,6 @@ from app.agents.symptom_analysis_sub_agent import SymptomAnalysisSubAgent
 from app.core.state import AgentState
 
 
-# ── Routing Functions ──────────────────────────────────────────────────────────
 def _route_after_supervisor(state: AgentState) -> str:
     return "symptom_analysis" if state.get("needs_symptom_analysis") else "planner"
 
@@ -30,7 +26,7 @@ def _route_after_parallel_retrieval(state: AgentState) -> str:
     return "executor" if state.get("rag_success") else "llm_agent"
 
 
-# superseded by _route_after_parallel_retrieval — kept because they're still unit-tested
+# superseded by _route_after_parallel_retrieval, kept because they're still unit-tested
 # and because retriever/wikipedia/tavily nodes stay importable for standalone use
 def _route_after_llm(state: AgentState) -> str:
     return "executor" if state.get("llm_success") else "retriever"
@@ -52,7 +48,6 @@ def _route_after_tavily(state: AgentState) -> str:
     return "executor"
 
 
-# ── Workflow Factory ───────────────────────────────────────────────────────────
 def create_workflow():
     """Build and compile the LangGraph agentic workflow."""
     workflow = StateGraph(AgentState)

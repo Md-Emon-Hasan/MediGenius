@@ -1,7 +1,4 @@
-"""
-MediGenius — schemas/chat.py
-Pydantic schemas for chat request and response.
-"""
+"""Pydantic schemas for chat request and response."""
 
 from typing import Optional
 

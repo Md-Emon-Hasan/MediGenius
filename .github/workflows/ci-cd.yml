@@ -37,10 +37,8 @@ jobs:
       run: |
         pytest --cov=app --cov-report=term-missing tests/
 
-    # The six evaluation families that spend no API calls. They run here because a
-    # golden set that stops matching the code is a silent failure otherwise: the
-    # suite would keep reporting last month's numbers against this month's router.
-    # No GROQ_API_KEY is set in CI, so the judged families are skipped by design.
+    # Catches a golden set that has drifted away from the code. No GROQ_API_KEY in
+    # CI, so the judged families are skipped.
     - name: Run offline evaluations
       run: |
         python -m evals.cli offline

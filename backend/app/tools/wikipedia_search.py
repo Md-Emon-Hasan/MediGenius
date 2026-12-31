@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/wikipedia_search.py
-Wikipedia search wrapper singleton.
-"""
+"""Wikipedia search wrapper singleton."""
 
 from app.core.logging_config import logger
 

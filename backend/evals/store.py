@@ -1,8 +1,7 @@
 """
-MediGenius — evals/store.py
 Crash-safe result store for evaluation runs.
 
-The reason an interrupted eval normally loses work is not the interruption — it is
+The reason an interrupted eval normally loses work is not the interruption; it is
 holding results in memory until the end. Nothing here is held: every unit is written
 to its own file and atomically renamed into place the moment it completes, so a
 Ctrl-C, a rate-limit exit, or a power cut costs exactly the one in-flight unit and
@@ -34,7 +33,7 @@ def atomic_write_json(path: str, payload: Any) -> None:
     """Write JSON so that `path` is never observed half-written.
 
     os.replace is atomic on both POSIX and Windows, so a reader either sees the
-    previous complete file or the new complete file — never a truncated one.
+    previous complete file or the new complete file, never a truncated one.
     """
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     tmp = f"{path}.tmp"
@@ -60,7 +59,7 @@ class ExclusiveLock:
 
     Acquiring is reentrant *within one process*. The guarantee this class exists to
     give is one writing process, and every spending path now takes the lock for
-    itself rather than trusting its caller to have done it — so the CLI holding it
+    itself rather than trusting its caller to have done it, so the CLI holding it
     around a family that also takes it must nest, not deadlock.
     """
 
@@ -141,7 +140,7 @@ class RunStore:
         return os.path.join(self.dir, f"{_safe_name(case_id)}.json")
 
     def is_done(self, case_id: str) -> bool:
-        """A unit counts as done only if its file parses — a corrupt file is redone."""
+        """A unit counts as done only if its file parses; a corrupt file is redone."""
         path = self.path_for(case_id)
         if not os.path.exists(path):
             return False

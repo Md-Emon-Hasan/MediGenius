@@ -1,7 +1,6 @@
 """
-MediGenius — agents/medical_supervisor_agent.py
 MedicalSupervisorAgent: decides which optional sub-agents a query needs before the
-main retrieval/answer chain runs. Deterministic — a definitional question triggers none.
+main retrieval/answer chain runs. Deterministic: a definitional question triggers none.
 """
 
 import re

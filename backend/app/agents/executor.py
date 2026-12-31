@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/executor.py
-ExecutorAgent: synthesizes the final response using the LLM and gathered context.
-"""
+"""ExecutorAgent: synthesizes the final response using the LLM and gathered context."""
 
 from app.agents.memory import format_recalled_memories
 from app.agents.symptom_analysis_sub_agent import format_symptom_context

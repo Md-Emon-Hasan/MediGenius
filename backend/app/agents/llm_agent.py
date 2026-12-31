@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/llm_agent.py
-LLMAgent: generates a direct response from the LLM without RAG.
-"""
+"""LLMAgent: generates a direct response from the LLM without RAG."""
 
 from app.agents.memory import format_recalled_memories
 from app.agents.symptom_analysis_sub_agent import format_symptom_context

@@ -52,9 +52,7 @@ def _judgement(**over):
     }
 
 
-# ── claims that must track the numbers ────────────────────────────────────────
-
-
+# claims that must track the numbers
 def test_a_perfect_trajectory_score_is_described_as_such():
     text = "\n".join(report._generation_section(_generation(trajectory_accuracy=1.0)))
     assert "on every query" in text
@@ -119,9 +117,7 @@ def test_a_zero_call_record_is_explained_as_a_throttled_account_not_a_product_be
     assert "throttled account" in text
 
 
-# ── the complement must not read as a second finding ──────────────────────────
-
-
+# the complement must not read as a second finding
 def test_hallucination_rate_is_named_as_the_complement_and_given_no_column():
     text = "\n".join(report._judgement_section(_judgement()))
     assert "1 − grounded rate" in text
@@ -170,9 +166,7 @@ def test_an_empty_answer_count_also_triggers_the_split_table():
     assert "Empty, not judged" in text
 
 
-# ── the verdict must be stated, not left for the reader to derive ─────────────
-
-
+# the verdict must be stated, not left for the reader to derive
 def _two_systems(mine_rate, mine_ci, base_rate, base_ci):
     data = _judgement()
     data["systems"]["medigenius"].update(faithfulness=mine_rate, faithfulness_ci95=mine_ci)
@@ -233,9 +227,7 @@ def test_no_verdict_is_claimed_when_one_arm_is_missing():
     assert "measurable grounding advantage" not in text
 
 
-# ── partial runs ──────────────────────────────────────────────────────────────
-
-
+# partial runs
 def test_a_partial_run_names_the_families_missing_from_it():
     lines = report._pending_section({"safety": {}, "retrieval": {}})
     text = "\n".join(lines)
@@ -270,9 +262,7 @@ def test_every_family_the_cli_can_run_is_listed_as_a_known_family():
     assert runnable <= known, f"not listed in ALL_FAMILIES: {runnable - known}"
 
 
-# ── assembly ──────────────────────────────────────────────────────────────────
-
-
+# assembly
 def test_the_report_states_the_commit_and_marks_a_dirty_tree():
     """Quoting a bare commit for numbers produced by uncommitted code attributes them
     to a state that never produced them."""

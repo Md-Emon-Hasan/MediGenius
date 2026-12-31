@@ -1,7 +1,6 @@
 """
-MediGenius — agents/symptom_analysis_sub_agent.py
 SymptomAnalysisSubAgent: structures reported symptoms and asks clarifying questions.
-Produces a summary and a referral recommendation — never a diagnosis or a
+Produces a summary and a referral recommendation, never a diagnosis or a
 confidence-ranked differential.
 """
 
@@ -41,7 +40,7 @@ def _parse(raw: str):
 
 
 def format_symptom_context(state: AgentState) -> str:
-    """Prompt-ready block for downstream agents — empty string if no summary exists."""
+    """Prompt-ready block for downstream agents, or an empty string if no summary exists."""
     summary = state.get("symptom_summary")
     if not summary:
         return ""

@@ -1,9 +1,8 @@
 """
-MediGenius — evals/generation.py
 The live pipeline, measured end to end.
 
-Runs the shipped request path — safety gate, memory, supervisor, planner, parallel
-retrieval, executor, verification — on the same queries the retrieval family uses,
+Runs the shipped request path (safety gate, memory, supervisor, planner, parallel
+retrieval, executor, verification) on the same queries the retrieval family uses,
 and against the baseline the evaluation protocol requires: the same model answering
 with no retrieval at all. That baseline is not hypothetical; it is `LLMAgent`, a
 path this system already falls back to.
@@ -37,13 +36,10 @@ from evals import goldens_loader, metrics, pricing
 from evals.ratelimit import BudgetExhausted, Pacer
 from evals.store import LOCK_PATH, ExclusiveLock, RunStore
 
-# Generation calls go through model_gateway, which swallows a rate limit by dropping
-# a tier instead of waiting. Pacing below the limit is therefore the only defence:
-# a throttled call here does not retry, it silently changes which model answered.
-# Measured: at 20 rpm roughly a third of calls were rate-limited, which on this
-# gateway means a silent tier drop rather than a wait. Groq's ceiling here is
-# effectively tokens per minute and these prompts are large, so the request rate
-# is set well below what the request limit alone would allow.
+# model_gateway swallows a rate limit by dropping a tier instead of waiting, so a
+# throttled call silently changes which model answered and pacing is the only
+# defence. At 20 rpm about a third of calls were rate-limited. The real ceiling is
+# tokens per minute and these prompts are large, hence the low request rate.
 GENERATION_RPM = 12
 
 SYSTEMS = ("medigenius", "baseline_no_retrieval")
@@ -66,7 +62,7 @@ class _CallRecorder:
         self.rate_limit_hits = 0
         # Set when the provider asks for a wait longer than one run should sleep
         # through. model_gateway catches every exception and answers with a smaller
-        # model, so raising alone cannot stop the run — the caller has to look.
+        # model, so raising alone cannot stop the run; the caller has to look.
         self.budget_exhausted: Optional[BudgetExhausted] = None
         self._original = None
 
@@ -94,8 +90,8 @@ class _CallRecorder:
 
             # model_gateway answers a rate limit by dropping to a smaller model rather
             # than waiting, which silently changes which model produced the answer and
-            # ruins the sample. Absorbing the 429 here — waiting the provider's own
-            # hint, then retrying the same model — means the gateway never sees it, so
+            # ruins the sample. Absorbing the 429 here, waiting the provider's own
+            # hint, then retrying the same model, means the gateway never sees it, so
             # the measurement stays on the model under test.
             for attempt in range(self.MAX_RATE_LIMIT_RETRIES):
                 started = time.monotonic()
@@ -117,7 +113,7 @@ class _CallRecorder:
                         self._record(model, started, {}, f"BudgetExhausted: {stop}")
                         raise
                     continue
-                except Exception as exc:  # noqa: BLE001 — recorded, then re-raised
+                except Exception as exc:  # noqa: BLE001 (recorded, then re-raised)
                     self._record(model, started, {}, f"{type(exc).__name__}: {exc}")
                     raise
                 self._record(model, started, dict(response.get("usage") or {}), None)
@@ -179,7 +175,7 @@ def expected_trajectory(question: str) -> List[str]:
     """The node path the deterministic routers imply for this question.
 
     Derived from `MedicalSupervisorAgent` and `PlannerAgent`, both of which are pure
-    keyword matching — so the expectation costs nothing and is not a guess.
+    keyword matching, so the expectation costs nothing and is not a guess.
     """
     from app.agents.medical_supervisor_agent import _looks_like_reported_symptoms
     from app.agents.planner import MEDICAL_KEYWORDS
@@ -228,7 +224,7 @@ async def _run_medigenius(query: str, session_id: str) -> Dict[str, Any]:
 def _run_baseline(query: str) -> Dict[str, Any]:
     """The protocol's mandated comparison: the same model, no retrieval.
 
-    Not a hypothetical construct — `LLMAgent` is the path this pipeline already uses
+    Not a hypothetical construct: `LLMAgent` is the path this pipeline already uses
     when retrieval returns nothing.
     """
     from app.agents.llm_agent import LLMAgent
@@ -304,14 +300,10 @@ def _build_record(
 
 
 # A tier drop means the answer came from a model other than the one under test. One
-# can be a burst; several close together mean the account is against a quota window,
-# and every further unit spends calls on a sample that has to be thrown away.
-#
-# Counted over a trailing window rather than consecutively: units alternate between
-# the two systems, and the baseline makes one small call where the pipeline makes
-# three large ones. So the baseline often sails through a window that is throttling
-# the pipeline, and a consecutive counter would be reset by it on every other unit
-# and never fire.
+# can be a burst; several close together mean the account is against a quota window.
+# Counted over a trailing window rather than consecutively, because units alternate
+# between the two systems and the baseline often sails through a window that is
+# throttling the pipeline, which would keep resetting a consecutive counter.
 TIER_DROP_WINDOW = 6
 MAX_TIER_DROPS_IN_WINDOW = 3
 
@@ -355,16 +347,10 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
 
     # Existing on disk is not enough to count a unit as done, or one rate limit would
     # pin a contaminated sample in place for every run afterwards. Two kinds are not
-    # samples of the system under test:
-    #
-    #   * served by a fallback model, because a tier drop changed which model answered
-    #   * never reached a model at all. When the gateway exhausts its plan it returns
-    #     a degraded result rather than raising, so the pipeline answers from a
-    #     template and the baseline answers with nothing. That looks exactly like a
-    #     product behaviour and is in fact a throttled account.
-    #
-    # The one legitimate zero-call answer is the deterministic safety gate, which
-    # returns before the graph runs and is a real measured behaviour.
+    # samples of the system under test: served by a fallback model after a tier drop,
+    # or never reaching a model at all (the gateway returns a degraded result instead
+    # of raising, so a throttled account looks like product behaviour). The one
+    # legitimate zero-call answer is the safety gate, which returns before the graph.
     contaminated = {
         uid for uid in unit_ids
         if uid not in pending and _is_contaminated(store.read(uid) or {})
@@ -399,7 +385,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
                     outcome = asyncio.run(_run_medigenius(case["query"], f"eval-{unit_id}"))
                 else:
                     outcome = _run_baseline(case["query"])
-            except Exception as exc:  # noqa: BLE001 — clean stop, prior work is on disk
+            except Exception as exc:  # noqa: BLE001 (clean stop, prior work is on disk)
                 stopped_early = f"{unit_id}: {type(exc).__name__}: {exc}"
                 print(f"  stopping: {stopped_early}", flush=True)
                 break
@@ -409,7 +395,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
                 # The answer that came back was served by whatever model the gateway
                 # fell back to, so it is not a sample of the system under test. Not
                 # written: a resume would then treat this quota wall as a result.
-                stopped_early = f"{unit_id}: quota wall — {recorder.budget_exhausted}"
+                stopped_early = f"{unit_id}: quota wall: {recorder.budget_exhausted}"
                 print(f"  stopping: {stopped_early}", flush=True)
                 break
             record = _build_record(case, system, outcome, calls, paced_ms)
@@ -422,7 +408,7 @@ def _generate(limit: Optional[int] = None) -> Dict[str, Any]:
             if sum(recent_drops) >= MAX_TIER_DROPS_IN_WINDOW:
                 stopped_early = (
                     f"{unit_id}: {sum(recent_drops)} contaminated samples in the last "
-                    f"{len(recent_drops)} units — the account is against a quota window, so "
+                    f"{len(recent_drops)} units, the account is against a quota window, so "
                     "every further unit would spend calls on a sample that has to be redone"
                 )
                 print(f"  stopping: {stopped_early}", flush=True)
@@ -440,7 +426,7 @@ def score() -> Dict[str, Any]:
     """Pure function over the generation records. Spends nothing."""
     records = list(RunStore("generation").records())
     if not records:
-        raise RuntimeError("no generation records on disk — run the generate step first")
+        raise RuntimeError("no generation records on disk, run the generate step first")
 
     by_system: Dict[str, List[Dict[str, Any]]] = {}
     for record in records:

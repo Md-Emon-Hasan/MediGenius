@@ -35,7 +35,7 @@ def test_figure_hiding_inside_a_larger_figure_is_stripped(answer, source, halluc
 
 
 def test_singular_plural_unit_difference_is_still_grounded():
-    """'5 year old' is supported by a source saying '5 years old' — stripping it is
+    """'5 year old' is supported by a source saying '5 years old', so stripping it is
     an over-strip, which costs the user a real answer for no safety gain."""
     answer = "Suitable for a 5 year old."
     result, removed = dosage_grounding.ground_answer(answer, ["Indicated in children 5 years old and above."])

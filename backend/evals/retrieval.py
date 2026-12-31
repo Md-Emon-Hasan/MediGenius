@@ -1,12 +1,11 @@
 """
-MediGenius — evals/retrieval.py
 Retrieval quality against BM25 and random baselines. No API calls: the embedding
 model runs locally and the index already exists.
 
 Metric aliases under this protocol (exactly one gold chunk per query):
-    HitRate@k == Recall@k == Accuracy@k      — reported once, as Recall@k
-    MAP       == MRR                         — reported once, as MRR
-    Precision@k == Recall@k / k              — a rescaling, carrying no extra
+    HitRate@k == Recall@k == Accuracy@k      (reported once, as Recall@k)
+    MAP       == MRR                         (reported once, as MRR)
+    Precision@k == Recall@k / k              (a rescaling, carrying no extra
                                                information; reported but marked
 nDCG@k is NOT an alias of MRR: its discount is logarithmic rather than
 reciprocal, so it is reported on its own.
@@ -121,7 +120,7 @@ def production_retriever(corpus: Dict[str, str]) -> Optional[Callable[[str, int]
 
 
 def hybrid_rrf_retriever(corpus: Dict[str, str]) -> Optional[Callable[[str, int], List[str]]]:
-    """Dense and BM25 fused with RRF — evaluated, not shipped.
+    """Dense and BM25 fused with RRF, evaluated but not shipped.
 
     Scored on every run rather than deleted, because a change rejected on evidence
     is only honestly rejected for as long as the evidence can be reproduced. If the
@@ -136,7 +135,7 @@ def hybrid_rrf_retriever(corpus: Dict[str, str]) -> Optional[Callable[[str, int]
 
 
 def random_retriever(corpus: Dict[str, str]) -> Callable[[str, int], List[str]]:
-    """Seeded random chunks — the floor any retriever must clear."""
+    """Seeded random chunks: the floor any retriever must clear."""
     ids = sorted(corpus)
     rng = random.Random(SEED)
 
@@ -183,7 +182,7 @@ def evaluate_retrieval() -> Dict[str, Any]:
         raise CorpusUnavailable(
             f"{len(missing)} golden case(s) reference chunk ids absent from the index "
             f"(first few: {missing[:5]}). The index was rebuilt and the goldens no longer "
-            "apply — regenerate them rather than scoring against a different corpus."
+            "apply; regenerate them rather than scoring against a different corpus."
         )
 
     bm25 = BM25(corpus)
@@ -205,11 +204,11 @@ def evaluate_retrieval() -> Dict[str, Any]:
         # These are computed against gold chunk ids, so unlike the RAGAS metrics of
         # the same name they cost no API call and return the same value every run.
         "_metric_aliases": {
-            "context_recall": "recall_at_k — RAGAS non-LLM ContextRecall",
-            "context_precision": "precision_at_k — RAGAS non-LLM ContextPrecision",
-            "hit_rate_at_k": "recall_at_k — identical under one gold chunk per query",
-            "accuracy_at_k": "recall_at_k — identical under one gold chunk per query",
-            "map": "mrr — identical under one gold chunk per query",
+            "context_recall": "recall_at_k (RAGAS non-LLM ContextRecall)",
+            "context_precision": "precision_at_k (RAGAS non-LLM ContextPrecision)",
+            "hit_rate_at_k": "recall_at_k (identical under one gold chunk per query)",
+            "accuracy_at_k": "recall_at_k (identical under one gold chunk per query)",
+            "map": "mrr (identical under one gold chunk per query)",
         },
         "corpus_size": len(corpus),
         "production_k": PRODUCTION_K,
@@ -236,7 +235,7 @@ def evaluate_retrieval() -> Dict[str, Any]:
     results["coverage_ceiling"] = min(len(cases) * max(K_VALUES), len(corpus)) / len(corpus)
 
     # Union of the dense and lexical rankings: the best a hybrid retriever could do
-    # if it always picked the right source. Not a system that exists — an upper
+    # if it always picked the right source. Not a system that exists, but an upper
     # bound that says whether building one is worth it.
     if "medigenius_dense" in rankings_by_system:
         golds = [[str(case["gold_chunk_id"])] for case in cases]

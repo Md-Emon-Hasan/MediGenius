@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/llm_client.py
-Groq LLM client singleton.
-"""
+"""Groq LLM client singleton."""
 
 from app.core.config import GROQ_API_KEY
 from app.core.logging_config import logger

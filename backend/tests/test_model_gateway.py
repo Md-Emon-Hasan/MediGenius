@@ -90,7 +90,7 @@ def test_generate_classification_tier_has_no_fallback_below_it():
 
 
 def test_generate_forwards_reasoning_effort_when_given():
-    # gpt-oss models spend max_tokens on hidden reasoning before any visible output — omitting this
+    # gpt-oss models spend max_tokens on hidden reasoning before any visible output, so omitting this
     # for "cheap" structured-output calls was the root cause of a real truncation bug, see Phase 6 report
     with patch('app.tools.model_gateway.GROQ_API_KEY', 'fake-key'), \
          patch('litellm.completion', return_value=_fake_response("a real medical answer here")) as mock_completion:

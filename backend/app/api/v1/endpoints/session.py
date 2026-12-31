@@ -1,7 +1,4 @@
-"""
-MediGenius — api/v1/endpoints/session.py
-Session management endpoints: /history, /sessions, /session/{id}.
-"""
+"""Session management endpoints: /history, /sessions, /session/{id}."""
 
 import uuid
 

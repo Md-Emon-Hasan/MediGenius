@@ -1,7 +1,4 @@
-"""
-MediGenius — api/v1/endpoints/chat.py
-Chat-related endpoints: /chat, /chat/stream, /clear, /new-chat.
-"""
+"""Chat-related endpoints: /chat, /chat/stream, /clear, /new-chat."""
 
 import json
 import uuid

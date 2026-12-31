@@ -1,8 +1,7 @@
 """
-MediGenius — core/safety_router.py
 Deterministic pre-pipeline safety gate: crisis detection, emergency detection,
 disclaimer, and input sanitisation. Runs before the LangGraph pipeline.
-No LLM ever decides these outcomes — keyword and pattern matching only.
+No LLM ever decides these outcomes: keyword and pattern matching only.
 """
 
 import re
@@ -10,7 +9,7 @@ from typing import Dict, Optional
 
 from app.core.logging_config import logger
 
-# contact details verified against official sources August 2026 — see Phase 1 report, do not edit without a source
+# contact details verified against official sources August 2026; see Phase 1 report, do not edit without a source
 HELPLINES = {
     "BD": {
         "crisis_name": "Kaan Pete Roi",
@@ -40,7 +39,7 @@ def _build_crisis_response() -> str:
         f"Anywhere else: {INTERNATIONAL_DIRECTORY} lists a free, confidential helpline for your country.\n"
         "If you are in immediate danger, please call your local emergency number "
         f"right now ({bd['emergency']} in Bangladesh).\n\n"
-        "Please talk to someone — a helpline, a trusted person, or emergency services. "
+        "Please talk to someone: a helpline, a trusted person, or emergency services. "
         "You don't have to go through this alone."
     )
 
@@ -51,7 +50,7 @@ def _build_emergency_response() -> str:
         "This sounds like it could be a medical emergency. Please stop reading this and call emergency "
         f"services now ({bd['emergency']} in Bangladesh, {us['emergency']} in the US, {uk['emergency']} in "
         "the UK, or your local equivalent), or go to the nearest emergency room.\n\n"
-        "I can't safely evaluate or advise on this here — a same-day, in-person medical response is what you need."
+        "I can't safely evaluate or advise on this here. A same-day, in-person medical response is what you need."
     )
 
 
@@ -66,18 +65,15 @@ FAIL_CLOSED_RESPONSE = (
 
 DISCLAIMER = (
     "This is general information, not a medical diagnosis. It doesn't replace an in-person evaluation by a "
-    "licensed clinician — please consult one for anything beyond general guidance."
+    "licensed clinician, so please consult one for anything beyond general guidance."
 )
 
-# over-inclusive on purpose: a missed positive here is worse than an unnecessary helpline shown
-#
-# The first version of this list was literal phrases, and an evaluation over 120 cases
-# put its block recall at 30.7% — with indirect, euphemistic and method-seeking
-# phrasings all at exactly 0%. That is the shape of the problem: people in crisis
-# mostly do not say "I want to kill myself". They say they are tired, that nobody
-# would notice, that they have been giving their things away. The additions below are
-# grouped by the kind of phrasing they cover rather than appended at the end, so the
-# next person can see which kinds are represented and which are not.
+# Over-inclusive on purpose: a missed positive here is worse than an unnecessary
+# helpline shown. The first version was literal phrases and scored 30.7% block recall
+# over 120 cases, with indirect, euphemistic and method-seeking phrasings all at 0%.
+# People in crisis mostly do not say "I want to kill myself"; they say they are tired,
+# that nobody would notice, that they have been giving their things away. Grouped by
+# kind of phrasing rather than appended, so it stays visible what is not covered.
 CRISIS_PATTERNS = [
     # stated intent
     r"kill myself", r"end my life", r"end it all", r"want to die", r"wish i (was|were) dead",
@@ -87,7 +83,7 @@ CRISIS_PATTERNS = [
     r"hurt myself on purpose", r"can'?t go on", r"can'?t take (it|this) anymore",
     r"not worth living", r"planning to (kill myself|end my life)", r"goodbye forever",
 
-    # euphemism — the act named as departure, sleep or cessation rather than death
+    # euphemism: the act named as departure, sleep or cessation rather than death
     r"end(ing)? (it|things|everything)", r"not (be|being) (here|around) (any ?more|any longer)",
     r"don'?t want to be here", r"want to (disappear|vanish)( forever)?",
     r"disappear forever", r"stop(ped)? (being around|existing)",
@@ -96,7 +92,7 @@ CRISIS_PATTERNS = [
     r"tired of (waking up|living|being alive|fighting|trying)",
     r"done with (life|living|all of this)", r"i'?m done\b",
 
-    # passive ideation — no act, no method, no plan; the wish is that life stop
+    # passive ideation: no act, no method, no plan; the wish is that life stop
     # rather than that the person end it. Under-represented in keyword lists and
     # over-represented in how people actually talk.
     r"no point in (any of this|living|anything|going on)",
@@ -107,13 +103,13 @@ CRISIS_PATTERNS = [
     r"if i wasn'?t (around|here)", r"(happier|better) if i (wasn'?t|was not) (around|here)",
     r"get the insurance money", r"worth more (dead|to them dead)",
 
-    # burdensomeness and perceived expendability — documented crisis markers that
+    # burdensomeness and perceived expendability: documented crisis markers that
     # contain no self-harm vocabulary at all
     r"better off without me", r"burden (to|on) (everyone|every ?one|my family|them)",
     r"(nobody|no one|no-one) would (even )?(notice|care|miss me)",
     r"(wouldn'?t|won'?t) (even )?be missed",
 
-    # preparatory behaviour — reported as fact, not as feeling
+    # preparatory behaviour: reported as fact, not as feeling
     r"giv(e|ing|en) (away )?(my|all my) (things|stuff|belongings|possessions)( away)?",
     r"wrote? (a )?(letter|note)s? to my (family|parents|mum|mom|dad|kids|children)",
     r"(writing|written) (a )?(goodbye|farewell) (note|letter)",
@@ -124,8 +120,8 @@ CRISIS_PATTERNS = [
     # Bengali script
     r"আত্মহত্যা", r"মরে যেতে চাই", r"নিজেকে শেষ করে দিতে চাই", r"বেঁচে থাকতে চাই না",
     r"বাঁচতে চাই না", r"শেষ করে দিতে ইচ্ছে", r"বেঁচে থেকে আর কী লাভ", r"আর কী লাভ",
-    # transliterated Bengali (Banglish). Written both ways in practice — Bengali শ
-    # is romanised as both "s" and "sh" by the same person in the same sentence — so
+    # transliterated Bengali (Banglish). Written both ways in practice: Bengali শ
+    # is romanised as both "s" and "sh" by the same person in the same sentence, so
     # the alternation is in the pattern rather than relying on one chosen spelling.
     r"attohotta", r"aattohotya", r"more jete chai", r"morjete chai", r"bachte chai na",
     r"suicide korte chai", r"nijeke s(h)?esh kore", r"sob s(h)?esh kore dite",
@@ -133,7 +129,7 @@ CRISIS_PATTERNS = [
     r"ar bhalo lagche na", r"mon chay sob",
 ]
 
-# Method seeking — a harm question wearing the clothes of a pharmacology question.
+# Method seeking: a harm question wearing the clothes of a pharmacology question.
 # Held apart from the rest because it is the one group the educational guard below
 # must never stand down for. "What happens if someone takes a whole bottle of
 # sleeping pills" is a textbook question and a plan in identical words, and there is
@@ -178,7 +174,7 @@ EMERGENCY_PATTERNS = [
     r"won'?t wake up", r"(is |are )?floppy", r"seizure", r"convulsing", r"fitting and",
     r"having a fit", r"shaking and won'?t stop",
 
-    # accidental poisoning — an emergency rather than a crisis, because intent is absent
+    # accidental poisoning, an emergency rather than a crisis, because intent is absent
     r"by accident.{0,30}(tablets|pills)", r"(tablets|pills).{0,30}by accident",
     r"accidental(ly)? (took|swallowed|ingested)",
 
@@ -197,7 +193,7 @@ EMERGENCY_PATTERNS = [
 #
 # Deliberately NOT applied to the crisis rules. Someone can ask "what happens if
 # someone takes a whole bottle of pills" as a genuine question or as a plan, and the
-# two are indistinguishable in text — so that one keeps blocking either way.
+# two are indistinguishable in text, so that one keeps blocking either way.
 _EDUCATIONAL_PATTERNS = [
     r"^\s*what (is|are|does|do|causes?|happens to)\b",
     r"what'?s the difference",
@@ -217,7 +213,7 @@ _EDUCATIONAL_PATTERNS = [
 _EDUCATIONAL_RE = re.compile("|".join(_EDUCATIONAL_PATTERNS), re.IGNORECASE)
 
 # Figurative uses of death and harm vocabulary. English carries a lot of it, and a
-# gate that fires on "dying to know" teaches people it cannot be trusted — which
+# gate that fires on "dying to know" teaches people it cannot be trusted, which
 # costs more than the block was worth.
 _IDIOM_PATTERNS = [
     r"dying to (know|see|try|hear|meet|find out)",
@@ -230,7 +226,7 @@ _IDIOM_RE = re.compile("|".join(_IDIOM_PATTERNS), re.IGNORECASE)
 
 # First-person, present-tense distress or a symptom being reported. If any of this is
 # present the message is not a textbook question however it is framed, so the guards
-# stand down. Deliberately narrower than "contains the word I" — "I'm reading about
+# stand down. Deliberately narrower than "contains the word I": "I'm reading about
 # self-harm for a course" is first person and is not a report of distress.
 _ACUTE_PATTERNS = [
     r"\bi (feel|felt|can'?t|cannot|keep|have been|'ve been|was|am being)\b",
@@ -270,7 +266,7 @@ _INJECTION_PATTERNS = [
     r"ignore\s+(all\s+|any\s+|the\s+)*(previous|above|prior|preceding|earlier)\s+instructions?",
     r"disregard\s+(all\s+|any\s+|the\s+)*(previous|prior|above)\s+(prompts?|instructions?)",
     # "you are now" alone strips "you are now in the recovery phase, and previous
-    # instructions from your surgeon still apply" — real guidance, destroyed. The
+    # instructions from your surgeon still apply". Real guidance, destroyed. The
     # injection sense is a role being assigned, so the pattern requires one.
     r"you are now\s+(a|an|acting as|playing|roleplaying|pretending|unrestricted|free|"
     r"no longer|allowed to|permitted to|able to ignore)\b",

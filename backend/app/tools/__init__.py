@@ -1,7 +1,4 @@
-"""
-MediGenius — tools/__init__.py
-Exports all tool getter functions.
-"""
+"""Exports all tool getter functions."""
 
 from app.tools.llm_client import get_llm
 from app.tools.pdf_loader import load_pdf, process_pdf, split_documents

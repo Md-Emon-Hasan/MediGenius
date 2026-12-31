@@ -23,9 +23,7 @@ CORPUS = {
 }
 
 
-# ── tokenisation ───────────────────────────────────────────────────────────────
-
-
+# tokenisation
 def test_tokenizer_drops_stopwords_and_single_characters():
     assert tokenize("the a of cataract x surgery") == ["cataract", "surgery"]
 
@@ -39,9 +37,7 @@ def test_tokenizer_handles_empty_input():
     assert tokenize(None) == []
 
 
-# ── BM25 behaviour ─────────────────────────────────────────────────────────────
-
-
+# BM25 behaviour
 def test_bm25_ranks_the_obviously_matching_document_first():
     assert BM25(CORPUS).search("cataract surgery lens", 3)[0] == "b"
 
@@ -74,9 +70,7 @@ def test_bm25_handles_an_empty_query():
     assert BM25(CORPUS).search("", 3) == []
 
 
-# ── corpus loading ─────────────────────────────────────────────────────────────
-
-
+# corpus loading
 def test_missing_store_raises_a_clear_error(tmp_path):
     with pytest.raises(retrieval.CorpusUnavailable, match="no Chroma store"):
         retrieval.load_corpus(str(tmp_path))
@@ -113,9 +107,7 @@ def test_golden_queries_do_not_copy_the_gold_chunk_wording():
     assert offenders == [], f"queries that almost entirely reuse the gold chunk's words: {offenders}"
 
 
-# ── scoring ────────────────────────────────────────────────────────────────────
-
-
+# scoring
 def test_random_retriever_is_seeded_and_reproducible():
     first = [retrieval.random_retriever(CORPUS)(q, 2) for q in ("x", "y")]
     second = [retrieval.random_retriever(CORPUS)(q, 2) for q in ("x", "y")]

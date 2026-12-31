@@ -1,5 +1,4 @@
 """
-MediGenius — agents/memory.py
 MemoryAgent: trims conversation history to the last 20 turns and recalls relevant
 past exchanges from this session's semantic memory.
 """
@@ -10,7 +9,7 @@ from app.tools import memory_store
 
 
 def format_recalled_memories(state: AgentState) -> str:
-    """Prompt-ready block of recalled memories — empty string if there are none."""
+    """Prompt-ready block of recalled memories, or an empty string if there are none."""
     memories = state.get("recalled_memories")
     if not memories:
         return ""

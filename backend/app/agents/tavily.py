@@ -1,7 +1,4 @@
-"""
-MediGenius — agents/tavily.py
-TavilyAgent: searches the web via Tavily for current medical information.
-"""
+"""TavilyAgent: searches the web via Tavily for current medical information."""
 
 from langchain_core.documents import Document
 

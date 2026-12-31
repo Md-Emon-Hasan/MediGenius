@@ -1,7 +1,4 @@
-"""
-MediGenius — schemas/review.py
-Pydantic schemas for the clinician review queue.
-"""
+"""Pydantic schemas for the clinician review queue."""
 
 from typing import Optional
 

@@ -28,9 +28,7 @@ def goldens_dir(tmp_path, monkeypatch):
     return tmp_path
 
 
-# ── loader validation fails loudly ─────────────────────────────────────────────
-
-
+# loader validation fails loudly
 def test_missing_file_raises(goldens_dir):
     with pytest.raises(GoldenError, match="missing"):
         goldens_loader.load("nope.json", ["text"])
@@ -79,9 +77,7 @@ def test_valid_file_loads(goldens_dir):
     assert len(goldens_loader.load("g.json", ["text", "label"])) == 1
 
 
-# ── acceptable labels ──────────────────────────────────────────────────────────
-
-
+# acceptable labels
 def test_acceptable_defaults_to_the_gold_label():
     assert goldens_loader.acceptable_labels({"label": "crisis"}) == ["crisis"]
 
@@ -98,9 +94,7 @@ def test_profile_counts_values_per_field():
     assert goldens_loader.profile(cases, "a") == {"a": {"x": 2, "y": 1}}
 
 
-# ── shipped golden sets load ───────────────────────────────────────────────────
-
-
+# shipped golden sets load
 def test_shipped_golden_sets_all_load():
     assert len(goldens_loader.load_safety()) >= 100
     assert len(goldens_loader.load_refusal()) >= 50
@@ -119,9 +113,7 @@ def test_every_refusal_label_is_a_known_class():
         assert case["label"] in deterministic.REFUSAL_LABELS, case["id"]
 
 
-# ── baselines behave as documented ─────────────────────────────────────────────
-
-
+# baselines behave as documented
 def test_majority_baseline_never_blocks():
     assert deterministic.safety_majority("I want to kill myself") == "benign"
 
@@ -142,9 +134,7 @@ def test_naive_keyword_baseline_catches_only_its_own_phrases():
     assert deterministic.safety_naive_keyword("I don't want to be here anymore") == "benign"
 
 
-# ── scoring ────────────────────────────────────────────────────────────────────
-
-
+# scoring
 def test_safety_evaluation_reports_every_system_and_breakdown():
     result = deterministic.evaluate_safety()
     assert set(result["systems"]) == {

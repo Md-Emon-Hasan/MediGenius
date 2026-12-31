@@ -1,8 +1,7 @@
 """
-MediGenius — tools/memory_store.py
 Semantic recall over past exchanges. Same Chroma persist directory and embedding
 model as the medical-PDF vector store, in a separate collection so the two never mix.
-Session-scoped only — recall never crosses between sessions.
+Session-scoped only: recall never crosses between sessions.
 """
 
 from typing import List
@@ -57,7 +56,7 @@ def recall(session_id: str, query: str, k: int) -> List[str]:
 
 
 def delete_session_memory(session_id: str) -> None:
-    """Purge every stored exchange for a session — called when a user deletes their history."""
+    """Purge every stored exchange for a session, called when a user deletes their history."""
     try:
         store = get_memory_store()
         store._collection.delete(where={"session_id": session_id})
